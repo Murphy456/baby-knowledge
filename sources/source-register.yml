@@ -1,0 +1,12 @@
+schema_version: 1
+sources:
+  - id: wte-home
+    publisher: What to Expect
+    url: https://www.whattoexpect.com/
+    scope: pregnancy, newborn, baby and parenting content
+    accessed: 2026-10-16
+  - id: wte-medical-review
+    publisher: What to Expect
+    url: https://www.whattoexpect.com/medical-review/
+    scope: editorial and medical review policy
+    accessed: 2026-10-16
