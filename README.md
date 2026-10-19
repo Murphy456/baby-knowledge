@@ -1,60 +1,38 @@
 # baby-knowledge
 
-面向家长的婴幼儿知识库，首期整理 What to Expect 的 **First Year** 相关主题。
+面向中文婴儿养育百科的知识内容仓库。首期范围为 0–12 个月，以可追溯的原创综合整理为基础，后续支持月龄导航、主题检索与逐条审校。
 
-> 本仓库以主题化摘要、索引和来源链接为主，不复制网站文章全文。医疗相关内容仅供健康教育参考，不能替代儿科医生的诊断或建议。
+## 从这里开始
 
-## 当前范围
+- [首年阅读导航](content/first-year/00-overview.md)
+- [新生儿详细页](content/first-year/01-month-0-newborn.md)
+- [喂养总览](content/first-year/topics/feeding.md)
+- [睡眠](content/first-year/topics/sleep.md)
+- [健康与安全](content/first-year/topics/health-and-safety.md)
+- [内容覆盖与缺口](docs/coverage.md)
+- [网站内容模型与导出方式](docs/content-model.md)
+- [来源登记](sources/source-register.yml)
+- [What to Expect 获取状态](sources/what-to-expect.md)
 
-- 孕期结束后的新生儿照护
-- 0–12 个月的喂养、睡眠、健康与发育
-- 每月龄的成长里程碑
-- 家长常见问题与就医提示
+## 当前完成情况
 
-## 目录
+已把原 13 个月龄页、5 个专题占位页全部替换为正文，并新增 6 个细分专题，共 24 篇内容正文。每篇有来源、适用月龄和审核状态，原有文件路径保留。总览作为导航页单独维护。
 
-```text
-content/
-  first-year/
-    00-overview.md       # 首年总览与阅读路径
-    01-month-0-newborn.md
-    02-month-1.md
-    03-month-2.md
-    04-month-3.md
-    05-month-4.md
-    06-month-5.md
-    07-month-6.md
-    08-month-7.md
-    09-month-8.md
-    10-month-9.md
-    11-month-10.md
-    12-month-11.md
-    13-month-12.md
-    topics/
-      feeding.md
-      sleep.md
-      health-and-safety.md
-      development.md
-      postpartum-parenting.md
-sources/
-  what-to-expect.md
-  source-register.yml
-````
+**重要的进度边界：** What to Expect First Year 本次未成功读取，尚未完成该站文章清单、全量采集或逐篇整理。当前正文以 CDC、AAP、NHS 可核实资料补充，不能署为 What to Expect 原文摘要或完整翻译。来源缺口公开记录，不虚构阅读状态。
 
-## 阅读方式
+## 可读与可开发
 
-1. 先读 `content/first-year/00-overview.md`。
-2. 按宝宝月龄阅读对应页面。
-3. 遇到主题问题时，进入 `topics/`。
-4. 需要追溯时查看 `sources/` 中的来源登记。
+Markdown 是内容主文件，JSON front matter 是有效 YAML，可用常见 Markdown 管线解析。运行：
 
-## 内容规范
+```sh
+python scripts/build_catalog.py
+```
 
-- 每篇内容标注适用月龄、主题、更新时间和来源。
-- 将“事实”“实践建议”“需要就医”分开。
-- 对有地区差异或个体差异的内容，保留原始来源并注明适用范围。
-- 不把社区用户经验当作医学结论。
+生成 `data/catalog.json`，包含元数据、来源标识、正文与检索文本。此文件供网站原型、站内搜索和内容管理导入，不代表已获准公开发布。
 
-## 版权与来源
+所有文章目前均为 `review_status: needs_clinical_review`、`publish: false`。公开构建应仅包含经审校并显式发布的文章；仓库仍保持私密。
 
-What to Expect 的原文、商标和图片归其权利人所有。本项目只保存原创整理、结构化笔记和到原站的链接。
+## 编辑原则
+
+采用原创综合表达，保留来源与地区边界，不批量复制第三方全文或图片。医学关键结论与普通家庭操作建议分开；个人病历、家庭记录和儿童身份信息不入库。本仓库不替代医疗建议，也不宣称已完成临床审校。
+

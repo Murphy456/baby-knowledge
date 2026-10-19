@@ -1,0 +1,831 @@
+{
+  "schema_version": 1,
+  "articles": [
+    {
+      "id": "month-0",
+      "title": "新生儿：把喂养、复诊和日常照护接起来",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        1
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-breastfeeding",
+        "nhs-jaundice",
+        "nhs-bathing"
+      ],
+      "path": "content/first-year/01-month-0-newborn.md",
+      "body_markdown": "# 新生儿：把喂养、复诊和日常照护接起来\n\n## 喂养要看是否有效\n\n出生后的首要任务是让宝宝有效进食。观察吞咽、含乳是否稳定、喂后状态、湿尿布和体重变化，而不是只看吃奶时长。母乳新生儿常见频率为每日约 8–12 次，体重通常在生后 10–14 天恢复到出生水平；持续下降或尿量不足时应联系医疗人员。[cdc-breastfeeding]\n\n## 出院信息放在一起\n\n把出院时的体重、黄疸复查、喂养计划和下次就诊日期保存在同一处。交接时先说明实际问题，再说明下一步。例如“明天复查黄疸”比“看起来有点黄”更能帮助家人行动。这是本项目设计的交接方法。\n\n## 黄疸不能只凭照片判断\n\n出现黄染应联系医疗人员评估。出生 24 小时内出现，或伴拒奶、难唤醒等情况尤其需要紧急处理。医生可能测量胆红素，不能把肉眼颜色当成准确数值。[nhs-jaundice]\n\n## 清洁与日常安排\n\n洗澡前备齐物品，成人全程看护。脐部受尿便污染时清水清洁并轻拍干燥，皮肤褶皱也需擦干。无需每天都泡澡，避免把清洁安排得过于复杂。[nhs-bathing]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [新生儿日常照护与黄疸观察](topics/newborn-care.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n- [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）\n- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）\n- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）",
+      "search_text": "新生儿：把喂养、复诊和日常照护接起来\n# 新生儿：把喂养、复诊和日常照护接起来\n\n## 喂养要看是否有效\n\n出生后的首要任务是让宝宝有效进食。观察吞咽、含乳是否稳定、喂后状态、湿尿布和体重变化，而不是只看吃奶时长。母乳新生儿常见频率为每日约 8–12 次，体重通常在生后 10–14 天恢复到出生水平；持续下降或尿量不足时应联系医疗人员。[cdc-breastfeeding]\n\n## 出院信息放在一起\n\n把出院时的体重、黄疸复查、喂养计划和下次就诊日期保存在同一处。交接时先说明实际问题，再说明下一步。例如“明天复查黄疸”比“看起来有点黄”更能帮助家人行动。这是本项目设计的交接方法。\n\n## 黄疸不能只凭照片判断\n\n出现黄染应联系医疗人员评估。出生 24 小时内出现，或伴拒奶、难唤醒等情况尤其需要紧急处理。医生可能测量胆红素，不能把肉眼颜色当成准确数值。[nhs-jaundice]\n\n## 清洁与日常安排\n\n洗澡前备齐物品，成人全程看护。脐部受尿便污染时清水清洁并轻拍干燥，皮肤褶皱也需擦干。无需每天都泡澡，避免把清洁安排得过于复杂。[nhs-bathing]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [新生儿日常照护与黄疸观察](topics/newborn-care.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n- [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）\n- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）\n- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-1",
+      "title": "1 个月：识别需求，让安抚能够交接",
+      "language": "zh-CN",
+      "age_months": [
+        1,
+        2
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-hunger",
+        "nhs-crying",
+        "cdc-m2"
+      ],
+      "path": "content/first-year/02-month-1.md",
+      "body_markdown": "# 1 个月：识别需求，让安抚能够交接\n\n## 先看动作信号\n\n转头找奶、舔嘴、手放到嘴边可能是饥饿信号；哭通常较晚出现。闭嘴、转头和手部放松可能表示饱了。家人统一识别方法，有助于避免一哭就喂或强迫喝完。[cdc-hunger]\n\n## 哭闹时分步检查\n\n先看呼吸、肤色和反应是否异常，再检查进食、尿布、衣着与环境。尝试轻声交流和温和安抚，不同时轮番增加大量刺激。持续无法安抚、哭声不同或伴明显不适时求助。[nhs-crying]\n\n## 观察而不考核\n\n可以记下宝宝看人脸、发声和肢体活动的情况，作为后续 2 个月保健沟通材料。1 个月不是本库单列的医学里程碑节点，不要求提前完成下一节点的能力。[cdc-m2]\n\n## 照护者需要替班\n\n本项目建议每天明确一次可执行的交接时段，写清谁负责、何时接手。记录哪种安抚方法有效即可，不把每一次哭闹变成照护能力评分。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）\n- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）",
+      "search_text": "1 个月：识别需求，让安抚能够交接\n# 1 个月：识别需求，让安抚能够交接\n\n## 先看动作信号\n\n转头找奶、舔嘴、手放到嘴边可能是饥饿信号；哭通常较晚出现。闭嘴、转头和手部放松可能表示饱了。家人统一识别方法，有助于避免一哭就喂或强迫喝完。[cdc-hunger]\n\n## 哭闹时分步检查\n\n先看呼吸、肤色和反应是否异常，再检查进食、尿布、衣着与环境。尝试轻声交流和温和安抚，不同时轮番增加大量刺激。持续无法安抚、哭声不同或伴明显不适时求助。[nhs-crying]\n\n## 观察而不考核\n\n可以记下宝宝看人脸、发声和肢体活动的情况，作为后续 2 个月保健沟通材料。1 个月不是本库单列的医学里程碑节点，不要求提前完成下一节点的能力。[cdc-m2]\n\n## 照护者需要替班\n\n本项目建议每天明确一次可执行的交接时段，写清谁负责、何时接手。记录哪种安抚方法有效即可，不把每一次哭闹变成照护能力评分。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）\n- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-2",
+      "title": "2 个月：回应微笑、声音和早期互动",
+      "language": "zh-CN",
+      "age_months": [
+        2,
+        3
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m2",
+        "cdc-bottle",
+        "cdc-milestones"
+      ],
+      "path": "content/first-year/03-month-2.md",
+      "body_markdown": "# 2 个月：回应微笑、声音和早期互动\n\n## 这个节点观察什么\n\nCDC 2 个月节点包括看人脸、对成人微笑或说话有回应、发出哭声之外的声音；俯卧时可抬头，双臂双腿都有活动。一次没有看到某个行为不能直接下诊断，但持续担忧应主动提出。[cdc-m2]\n\n## 轮流回应的小游戏\n\n宝宝发声时先听，再模仿或回应；面对面说话并停顿，给宝宝参与机会。提供安全、容易看到的物品，观察其短暂注意。宝宝回避或疲倦时暂停，不要求反复表演。[cdc-m2]\n\n## 瓶喂继续由成人参与\n\n抱着喂，观察吞咽和停顿，不垫起奶瓶让宝宝独自喝。不把谷物加入奶瓶来延长睡眠，也不因剩奶而强迫喝完。[cdc-bottle]\n\n## 怎样带着问题去就诊\n\n写清发生的场景，例如清醒时是否看脸、听声后有什么反应，而不是只写“没精神”。原有技能丢失或持续对听觉、动作、交流感到担忧，应联系儿童保健人员。[cdc-milestones]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）",
+      "search_text": "2 个月：回应微笑、声音和早期互动\n# 2 个月：回应微笑、声音和早期互动\n\n## 这个节点观察什么\n\nCDC 2 个月节点包括看人脸、对成人微笑或说话有回应、发出哭声之外的声音；俯卧时可抬头，双臂双腿都有活动。一次没有看到某个行为不能直接下诊断，但持续担忧应主动提出。[cdc-m2]\n\n## 轮流回应的小游戏\n\n宝宝发声时先听，再模仿或回应；面对面说话并停顿，给宝宝参与机会。提供安全、容易看到的物品，观察其短暂注意。宝宝回避或疲倦时暂停，不要求反复表演。[cdc-m2]\n\n## 瓶喂继续由成人参与\n\n抱着喂，观察吞咽和停顿，不垫起奶瓶让宝宝独自喝。不把谷物加入奶瓶来延长睡眠，也不因剩奶而强迫喝完。[cdc-bottle]\n\n## 怎样带着问题去就诊\n\n写清发生的场景，例如清醒时是否看脸、听声后有什么反应，而不是只写“没精神”。原有技能丢失或持续对听觉、动作、交流感到担忧，应联系儿童保健人员。[cdc-milestones]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-3",
+      "title": "3 个月：安排地面活动，建立可持续的节奏",
+      "language": "zh-CN",
+      "age_months": [
+        3,
+        4
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m4",
+        "cdc-bottle"
+      ],
+      "path": "content/first-year/04-month-3.md",
+      "body_markdown": "# 3 个月：安排地面活动，建立可持续的节奏\n\n## 给活动留下空间\n\n清醒且成人在旁时，提供安全地面活动机会，让宝宝看、触摸和尝试伸手。把短时间互动分散在一天里，不用一张精确训练表要求宝宝完成固定任务。[cdc-m4]\n\n## 日常照护也能交流\n\n穿衣、换尿布时描述正在做什么，等待宝宝发声后再回应。唱歌和看图书可以是共享注意的活动，不需要把它们变成认字或发音课程。[cdc-m4]\n\n## 睡前顺序可以稳定，时间可以灵活\n\n本项目建议先观察几天真实的困倦和进食节奏，再选一套家庭能坚持的睡前顺序。不要直接复制其他宝宝的作息，也不要为了表格中的时间打断必要喂养。安全规则见睡眠专题。\n\n## 喂养变化先记录\n\n瓶喂仍以宝宝信号为基础，不添加谷物、不强迫喝完。有反复呛咳、明显不适或持续增长疑问时，请医疗人员评估，不只是不断更换奶嘴或奶粉。[cdc-bottle]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n- [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）",
+      "search_text": "3 个月：安排地面活动，建立可持续的节奏\n# 3 个月：安排地面活动，建立可持续的节奏\n\n## 给活动留下空间\n\n清醒且成人在旁时，提供安全地面活动机会，让宝宝看、触摸和尝试伸手。把短时间互动分散在一天里，不用一张精确训练表要求宝宝完成固定任务。[cdc-m4]\n\n## 日常照护也能交流\n\n穿衣、换尿布时描述正在做什么，等待宝宝发声后再回应。唱歌和看图书可以是共享注意的活动，不需要把它们变成认字或发音课程。[cdc-m4]\n\n## 睡前顺序可以稳定，时间可以灵活\n\n本项目建议先观察几天真实的困倦和进食节奏，再选一套家庭能坚持的睡前顺序。不要直接复制其他宝宝的作息，也不要为了表格中的时间打断必要喂养。安全规则见睡眠专题。\n\n## 喂养变化先记录\n\n瓶喂仍以宝宝信号为基础，不添加谷物、不强迫喝完。有反复呛咳、明显不适或持续增长疑问时，请医疗人员评估，不只是不断更换奶嘴或奶粉。[cdc-bottle]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n- [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-4",
+      "title": "4 个月：头部控制、伸手探索与辅食准备",
+      "language": "zh-CN",
+      "age_months": [
+        4,
+        5
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m4",
+        "cdc-solids"
+      ],
+      "path": "content/first-year/05-month-4.md",
+      "body_markdown": "# 4 个月：头部控制、伸手探索与辅食准备\n\n## 观察头与手的配合\n\nCDC 节点包括被抱着时头部较稳定、握住放到手里的玩具、手放入口中以及俯卧时用前臂支撑。记录自然行为，不拉拽宝宝完成动作。[cdc-m4]\n\n## 主动交流\n\n宝宝可能通过声音、动作和微笑吸引注意，听到熟悉声音会转头。用轮流发声、唱歌和看图回应，不用屏幕代替面对面交流。[cdc-m4]\n\n## 不因食物兴趣就抢着添加辅食\n\n通常约 6 个月开始，并看头颈控制、支持坐姿和吞咽能力。CDC 不建议 4 个月前添加。单凭看大人吃饭或夜醒，不能判断准备就绪。[cdc-solids]\n\n## 安全检查提前做\n\n本项目建议从宝宝活动范围检查小零件、热饮和高处边缘，并确认所有照护者读过翻身相关睡眠规则。不要以昨天还不会翻身作为今天可以无人看护的理由。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）",
+      "search_text": "4 个月：头部控制、伸手探索与辅食准备\n# 4 个月：头部控制、伸手探索与辅食准备\n\n## 观察头与手的配合\n\nCDC 节点包括被抱着时头部较稳定、握住放到手里的玩具、手放入口中以及俯卧时用前臂支撑。记录自然行为，不拉拽宝宝完成动作。[cdc-m4]\n\n## 主动交流\n\n宝宝可能通过声音、动作和微笑吸引注意，听到熟悉声音会转头。用轮流发声、唱歌和看图回应，不用屏幕代替面对面交流。[cdc-m4]\n\n## 不因食物兴趣就抢着添加辅食\n\n通常约 6 个月开始，并看头颈控制、支持坐姿和吞咽能力。CDC 不建议 4 个月前添加。单凭看大人吃饭或夜醒，不能判断准备就绪。[cdc-solids]\n\n## 安全检查提前做\n\n本项目建议从宝宝活动范围检查小零件、热饮和高处边缘，并确认所有照护者读过翻身相关睡眠规则。不要以昨天还不会翻身作为今天可以无人看护的理由。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-5",
+      "title": "5 个月：准备辅食环境，观察实际能力",
+      "language": "zh-CN",
+      "age_months": [
+        5,
+        6
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m6",
+        "cdc-solids",
+        "cdc-choking"
+      ],
+      "path": "content/first-year/06-month-5.md",
+      "body_markdown": "# 5 个月：准备辅食环境，观察实际能力\n\n## 准备比抢进度更重要\n\n确认餐椅、餐具和成人看护安排，了解食物形状与软硬的风险。开始时间要结合约 6 个月的建议及准备信号，不仅看日历。[cdc-solids][cdc-choking]\n\n## 支持伸手与探索\n\n提供安全的物品让宝宝伸手、触摸和探索。用嘴探索是这一阶段会发展的行为，不能每次都解释为饥饿。清醒时成人在旁回应，不强迫练习。[cdc-m6]\n\n## 先整理过敏相关信息\n\n如有严重湿疹或鸡蛋过敏，花生的引入应先和医生讨论。准备食材记录，写明试过什么和具体反应，避免家人只记得“好像吃过”。[cdc-solids]\n\n## 活动安排不是发育考试\n\n本页是 4–6 个月间的照护衔接，不规定宝宝本月必须独坐、翻身或开吃辅食。家长可将担忧带到正式评估，不自行给孩子贴标签。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n- [进食防噎与照护准备](topics/choking-prevention.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）",
+      "search_text": "5 个月：准备辅食环境，观察实际能力\n# 5 个月：准备辅食环境，观察实际能力\n\n## 准备比抢进度更重要\n\n确认餐椅、餐具和成人看护安排，了解食物形状与软硬的风险。开始时间要结合约 6 个月的建议及准备信号，不仅看日历。[cdc-solids][cdc-choking]\n\n## 支持伸手与探索\n\n提供安全的物品让宝宝伸手、触摸和探索。用嘴探索是这一阶段会发展的行为，不能每次都解释为饥饿。清醒时成人在旁回应，不强迫练习。[cdc-m6]\n\n## 先整理过敏相关信息\n\n如有严重湿疹或鸡蛋过敏，花生的引入应先和医生讨论。准备食材记录，写明试过什么和具体反应，避免家人只记得“好像吃过”。[cdc-solids]\n\n## 活动安排不是发育考试\n\n本页是 4–6 个月间的照护衔接，不规定宝宝本月必须独坐、翻身或开吃辅食。家长可将担忧带到正式评估，不自行给孩子贴标签。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n- [进食防噎与照护准备](topics/choking-prevention.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-6",
+      "title": "6 个月：开始辅食学习，保留奶类营养",
+      "language": "zh-CN",
+      "age_months": [
+        6,
+        7
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m6",
+        "cdc-solids",
+        "cdc-meals",
+        "cdc-iron"
+      ],
+      "path": "content/first-year/07-month-6.md",
+      "body_markdown": "# 6 个月：开始辅食学习，保留奶类营养\n\n## 观察交流与动作\n\nCDC 6 个月节点包括认识熟人、轮流发声、伸手取玩具、俯卧翻向仰卧以及坐着用手支撑。观察具体表现，不把同龄比较当成筛查。[cdc-m6]\n\n## 第一餐从舒适、安全开始\n\n选择宝宝清醒、舒适的时间，支持坐好，少量提供熟软食物并观察吞咽。成人全程看护，随接受能力逐步调整形态。[cdc-solids]\n\n## 奶与辅食是逐步衔接\n\n6–12 个月仍需保留母乳或婴儿配方奶，辅食逐渐增加；不因为吃了一碗泥就大幅削减奶类。记录食材、形态和反应比追求每次吃完更有用。[cdc-meals]\n\n## 菜单里要有含铁食物\n\n纳入适合形态的肉类、强化铁谷物或豆类等，而非长期只提供稀粥和水果。补铁需求尤其涉及早产等情况时，交由医生评估。[cdc-iron]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n- [进食防噎与照护准备](topics/choking-prevention.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）",
+      "search_text": "6 个月：开始辅食学习，保留奶类营养\n# 6 个月：开始辅食学习，保留奶类营养\n\n## 观察交流与动作\n\nCDC 6 个月节点包括认识熟人、轮流发声、伸手取玩具、俯卧翻向仰卧以及坐着用手支撑。观察具体表现，不把同龄比较当成筛查。[cdc-m6]\n\n## 第一餐从舒适、安全开始\n\n选择宝宝清醒、舒适的时间，支持坐好，少量提供熟软食物并观察吞咽。成人全程看护，随接受能力逐步调整形态。[cdc-solids]\n\n## 奶与辅食是逐步衔接\n\n6–12 个月仍需保留母乳或婴儿配方奶，辅食逐渐增加；不因为吃了一碗泥就大幅削减奶类。记录食材、形态和反应比追求每次吃完更有用。[cdc-meals]\n\n## 菜单里要有含铁食物\n\n纳入适合形态的肉类、强化铁谷物或豆类等，而非长期只提供稀粥和水果。补铁需求尤其涉及早产等情况时，交由医生评估。[cdc-iron]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n- [进食防噎与照护准备](topics/choking-prevention.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-7",
+      "title": "7 个月：扩大食物种类，练习稳定用餐",
+      "language": "zh-CN",
+      "age_months": [
+        7,
+        8
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-solids",
+        "cdc-hunger",
+        "cdc-m9"
+      ],
+      "path": "content/first-year/08-month-7.md",
+      "body_markdown": "# 7 个月：扩大食物种类，练习稳定用餐\n\n## 拓展食物组合\n\n在已经适应的基础上逐渐增加不同食物组和合适质地。关注熟软、安全和实际吞咽能力，不用统一克数要求所有宝宝。[cdc-solids]\n\n## 尊重停止信号\n\n闭嘴、转头或推开食物时暂停。照护者提供安全食物和环境，宝宝不需要每次清空碗；食物不作为奖惩。[cdc-hunger]\n\n## 地面探索\n\n把感兴趣的物品放在适宜位置，鼓励宝宝用已经具备的方式靠近。回应伸手与发声，不要求提前完成 9 个月观察节点里的独坐或手部技能。[cdc-m9]\n\n## 把经验写成能交接的信息\n\n本项目建议写清已经吃过的食材、可疑反应和当前可处理的质地。单写“会吃辅食”不够；例如“能吃哪种熟软形态”更便于下一位照护者操作。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）",
+      "search_text": "7 个月：扩大食物种类，练习稳定用餐\n# 7 个月：扩大食物种类，练习稳定用餐\n\n## 拓展食物组合\n\n在已经适应的基础上逐渐增加不同食物组和合适质地。关注熟软、安全和实际吞咽能力，不用统一克数要求所有宝宝。[cdc-solids]\n\n## 尊重停止信号\n\n闭嘴、转头或推开食物时暂停。照护者提供安全食物和环境，宝宝不需要每次清空碗；食物不作为奖惩。[cdc-hunger]\n\n## 地面探索\n\n把感兴趣的物品放在适宜位置，鼓励宝宝用已经具备的方式靠近。回应伸手与发声，不要求提前完成 9 个月观察节点里的独坐或手部技能。[cdc-m9]\n\n## 把经验写成能交接的信息\n\n本项目建议写清已经吃过的食材、可疑反应和当前可处理的质地。单写“会吃辅食”不够；例如“能吃哪种熟软形态”更便于下一位照护者操作。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-8",
+      "title": "8 个月：自主探索与照护交接",
+      "language": "zh-CN",
+      "age_months": [
+        8,
+        9
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m9",
+        "cdc-choking",
+        "cdc-hunger"
+      ],
+      "path": "content/first-year/09-month-8.md",
+      "body_markdown": "# 8 个月：自主探索与照护交接\n\n## 为下一节点积累观察\n\n记录宝宝对名字和熟人的反应、如何发声及怎样操作物品，而不是催促提前说出“爸爸妈妈”。本页是衔接安排，不规定本月必须达到哪些新动作。[cdc-m9]\n\n## 玩简单的轮流游戏\n\n可以一起寻找掉下的物品、玩躲猫猫，或轮流发出声音。先示范再等待回应，宝宝失去兴趣时暂停。[cdc-m9]\n\n## 抓食能力不等于可以独自吃\n\n宝宝愿意伸手取食，也仍需坐直、安全处理食物并由成人全程看护。不要边爬边吃或把零食留在推车里让宝宝自己吃。[cdc-choking]\n\n## 更换照护者时先演练\n\n本项目建议双方一起看喂食记录，确认奶类保存、安全睡眠位置和紧急联系人。对闭嘴、推开等饱足信号达成一致，减少追喂。[cdc-hunger]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [进食防噎与照护准备](topics/choking-prevention.md)\n- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）",
+      "search_text": "8 个月：自主探索与照护交接\n# 8 个月：自主探索与照护交接\n\n## 为下一节点积累观察\n\n记录宝宝对名字和熟人的反应、如何发声及怎样操作物品，而不是催促提前说出“爸爸妈妈”。本页是衔接安排，不规定本月必须达到哪些新动作。[cdc-m9]\n\n## 玩简单的轮流游戏\n\n可以一起寻找掉下的物品、玩躲猫猫，或轮流发出声音。先示范再等待回应，宝宝失去兴趣时暂停。[cdc-m9]\n\n## 抓食能力不等于可以独自吃\n\n宝宝愿意伸手取食，也仍需坐直、安全处理食物并由成人全程看护。不要边爬边吃或把零食留在推车里让宝宝自己吃。[cdc-choking]\n\n## 更换照护者时先演练\n\n本项目建议双方一起看喂食记录，确认奶类保存、安全睡眠位置和紧急联系人。对闭嘴、推开等饱足信号达成一致，减少追喂。[cdc-hunger]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [进食防噎与照护准备](topics/choking-prevention.md)\n- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-9",
+      "title": "9 个月：坐姿、交流与物品探索",
+      "language": "zh-CN",
+      "age_months": [
+        9,
+        10
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m9",
+        "cdc-milestones",
+        "cdc-meals"
+      ],
+      "path": "content/first-year/10-month-9.md",
+      "body_markdown": "# 9 个月：坐姿、交流与物品探索\n\n## 具体看哪些行为\n\nCDC 9 个月节点包括自己转入坐位、独坐、换手拿物和用手指扒取食物；也包括叫名字时看过来、发出多样重复音节、寻找掉出视线的物品。[cdc-m9]\n\n## 依恋反应也是观察内容\n\n面对陌生人显得黏人或害怕、照护者离开时有反应，都可以纳入记录。给宝宝熟悉环境和得到回应的机会，不轻易归结为“惯坏了”。[cdc-m9]\n\n## 和专业人员讨论筛查\n\nCDC 提到 AAP 在 9 个月等节点使用标准化工具进行一般发育筛查的建议。当地安排可能不同，有担忧时应主动提出；本库清单不能替代正式筛查。[cdc-milestones]\n\n## 保持餐食的连续性\n\n继续保留奶类，并让辅食逐渐参与日常饮食。不同日子的食量可能变化，不以一餐定结论；持续担忧摄入或增长时带记录咨询。[cdc-meals]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）",
+      "search_text": "9 个月：坐姿、交流与物品探索\n# 9 个月：坐姿、交流与物品探索\n\n## 具体看哪些行为\n\nCDC 9 个月节点包括自己转入坐位、独坐、换手拿物和用手指扒取食物；也包括叫名字时看过来、发出多样重复音节、寻找掉出视线的物品。[cdc-m9]\n\n## 依恋反应也是观察内容\n\n面对陌生人显得黏人或害怕、照护者离开时有反应，都可以纳入记录。给宝宝熟悉环境和得到回应的机会，不轻易归结为“惯坏了”。[cdc-m9]\n\n## 和专业人员讨论筛查\n\nCDC 提到 AAP 在 9 个月等节点使用标准化工具进行一般发育筛查的建议。当地安排可能不同，有担忧时应主动提出；本库清单不能替代正式筛查。[cdc-milestones]\n\n## 保持餐食的连续性\n\n继续保留奶类，并让辅食逐渐参与日常饮食。不同日子的食量可能变化，不以一餐定结论；持续担忧摄入或增长时带记录咨询。[cdc-meals]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-10",
+      "title": "10 个月：语言回应与家庭餐准备",
+      "language": "zh-CN",
+      "age_months": [
+        10,
+        11
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m12",
+        "cdc-choking",
+        "cdc-food-limits"
+      ],
+      "path": "content/first-year/11-month-10.md",
+      "body_markdown": "# 10 个月：语言回应与家庭餐准备\n\n## 给日常动作配上语言\n\n穿衣、洗手和收玩具时描述正在做的事，回应宝宝的声音与手势。示范挥手或轮流游戏，不反复逼着说对某个词。[cdc-m12]\n\n## 容器和寻找游戏\n\n用安全、大小合适的玩具示范放入容器、取出或找回藏起的物品。给宝宝时间尝试，活动用于探索，不是测试一岁能力是否提前完成。[cdc-m12]\n\n## 家庭食材分出宝宝份\n\n在重口味调味前分出食材，再按能力调整软硬和形态，仔细去骨去核。看起来软的黏团、圆球也可能有风险，不能只看是否切小。[cdc-choking][cdc-food-limits]\n\n## 累积一岁保健问题\n\n本项目建议记录饮食变化、疑似食物反应、交流和动作表现，以及最想问医生的问题。把信息持续积累到同一页，比就诊前临时回忆更容易。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [进食防噎与照护准备](topics/choking-prevention.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）",
+      "search_text": "10 个月：语言回应与家庭餐准备\n# 10 个月：语言回应与家庭餐准备\n\n## 给日常动作配上语言\n\n穿衣、洗手和收玩具时描述正在做的事，回应宝宝的声音与手势。示范挥手或轮流游戏，不反复逼着说对某个词。[cdc-m12]\n\n## 容器和寻找游戏\n\n用安全、大小合适的玩具示范放入容器、取出或找回藏起的物品。给宝宝时间尝试，活动用于探索，不是测试一岁能力是否提前完成。[cdc-m12]\n\n## 家庭食材分出宝宝份\n\n在重口味调味前分出食材，再按能力调整软硬和形态，仔细去骨去核。看起来软的黏团、圆球也可能有风险，不能只看是否切小。[cdc-choking][cdc-food-limits]\n\n## 累积一岁保健问题\n\n本项目建议记录饮食变化、疑似食物反应、交流和动作表现，以及最想问医生的问题。把信息持续积累到同一页，比就诊前临时回忆更容易。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [进食防噎与照护准备](topics/choking-prevention.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-11",
+      "title": "11 个月：准备一岁衔接，不抢进度",
+      "language": "zh-CN",
+      "age_months": [
+        11,
+        12
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m12",
+        "cdc-food-limits",
+        "cdc-iron"
+      ],
+      "path": "content/first-year/12-month-11.md",
+      "body_markdown": "# 11 个月：准备一岁衔接，不抢进度\n\n## 回顾实际进展\n\n观察互动游戏、手势、找物和移动方式的变化。这里不是要求本月独立走路；一岁的 CDC 清单本身关注拉站和扶家具移动等行为。[cdc-m12]\n\n## 饮品不要提前替换\n\n未满一岁不以普通牛奶替代母乳或婴儿配方奶作为主要饮品。酸奶等辅食与主饮品替代是不同情形。蜂蜜和果汁的未满一岁限制仍然适用。[cdc-food-limits]\n\n## 检查含铁食物是否进入菜单\n\n回顾是否长期只吃少数淀粉或水果类食物。需要时请专业人员帮助调整，不用自行增加铁剂补救所有饮食担忧。[cdc-iron]\n\n## 资料袋准备\n\n本项目建议保留近期记录、医疗史、过敏疑问、已有检查和复诊安排。挑选最重要的三件担忧，写清开始时间与变化，便于一岁保健沟通。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）",
+      "search_text": "11 个月：准备一岁衔接，不抢进度\n# 11 个月：准备一岁衔接，不抢进度\n\n## 回顾实际进展\n\n观察互动游戏、手势、找物和移动方式的变化。这里不是要求本月独立走路；一岁的 CDC 清单本身关注拉站和扶家具移动等行为。[cdc-m12]\n\n## 饮品不要提前替换\n\n未满一岁不以普通牛奶替代母乳或婴儿配方奶作为主要饮品。酸奶等辅食与主饮品替代是不同情形。蜂蜜和果汁的未满一岁限制仍然适用。[cdc-food-limits]\n\n## 检查含铁食物是否进入菜单\n\n回顾是否长期只吃少数淀粉或水果类食物。需要时请专业人员帮助调整，不用自行增加铁剂补救所有饮食担忧。[cdc-iron]\n\n## 资料袋准备\n\n本项目建议保留近期记录、医疗史、过敏疑问、已有检查和复诊安排。挑选最重要的三件担忧，写清开始时间与变化，便于一岁保健沟通。\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）"
+    },
+    {
+      "id": "month-12",
+      "title": "12 个月：从婴儿期走向幼儿期",
+      "language": "zh-CN",
+      "age_months": [
+        12,
+        13
+      ],
+      "tags": [
+        "monthly-guide"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-m12",
+        "cdc-meals",
+        "cdc-iron",
+        "cdc-food-limits"
+      ],
+      "path": "content/first-year/13-month-12.md",
+      "body_markdown": "# 12 个月：从婴儿期走向幼儿期\n\n## 观察交流和动作\n\nCDC 一岁节点包括挥手告别、用特别称呼叫家长、对“不”有短暂回应、把物品放进容器、找藏起的东西、拉站和扶家具移动。独立走路不是该节点的必备条目。[cdc-m12]\n\n## 练习生活参与\n\n可在成人帮助下用开口杯，游戏中示范轻柔动作和轮流。按宝宝现有能力调整，避免把生日当成必须完成所有独立技能的期限。[cdc-m12]\n\n## 餐食逐渐接近家庭生活\n\n保留有规律的用餐机会，提供适合年龄的家庭食物。一岁后生长节奏变化可能伴随食量波动，应观察一段时间的饮食和增长，不强迫一餐吃到固定量。[cdc-meals]\n\n## 和医生讨论营养衔接\n\n讨论奶类过渡、含铁食物和贫血筛查是否适用。CDC 提到约一岁可能检查贫血，具体按本地安排。满一岁不代表果汁变得必需，也不代表高盐高糖食物可以随意吃。[cdc-iron][cdc-food-limits]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）",
+      "search_text": "12 个月：从婴儿期走向幼儿期\n# 12 个月：从婴儿期走向幼儿期\n\n## 观察交流和动作\n\nCDC 一岁节点包括挥手告别、用特别称呼叫家长、对“不”有短暂回应、把物品放进容器、找藏起的东西、拉站和扶家具移动。独立走路不是该节点的必备条目。[cdc-m12]\n\n## 练习生活参与\n\n可在成人帮助下用开口杯，游戏中示范轻柔动作和轮流。按宝宝现有能力调整，避免把生日当成必须完成所有独立技能的期限。[cdc-m12]\n\n## 餐食逐渐接近家庭生活\n\n保留有规律的用餐机会，提供适合年龄的家庭食物。一岁后生长节奏变化可能伴随食量波动，应观察一段时间的饮食和增长，不强迫一餐吃到固定量。[cdc-meals]\n\n## 和医生讨论营养衔接\n\n讨论奶类过渡、含铁食物和贫血筛查是否适用。CDC 提到约一岁可能检查贫血，具体按本地安排。满一岁不代表果汁变得必需，也不代表高盐高糖食物可以随意吃。[cdc-iron][cdc-food-limits]\n\n## 本月怎么使用这页\n\n先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。\n\n## 继续阅读\n\n- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)\n- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)\n- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)\n\n## 安全与来源\n\n急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。\n\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）"
+    },
+    {
+      "id": "choking-prevention",
+      "title": "进食防噎与照护准备",
+      "language": "zh-CN",
+      "age_months": [
+        6,
+        13
+      ],
+      "tags": [
+        "safety",
+        "feeding",
+        "choking"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-choking"
+      ],
+      "path": "content/first-year/topics/choking-prevention.md",
+      "body_markdown": "# 进食防噎与照护准备\n\n## 风险来自形态和场景\n\n同一种食材，整颗、硬块、黏团与熟软压碎后的风险不同。牙齿长出或已经能自己抓食，不代表已经能安全处理所有食物。[cdc-choking]\n\n| 风险形态 | 常见例子 | 处理方向 |\n|---|---|---|\n| 圆滑、容易整颗吞入 | 整颗葡萄、小番茄 | 不整颗提供，按发育能力切分和处理 |\n| 坚硬 | 坚果、生胡萝卜、硬苹果块 | 不直接提供硬块；选择适合的熟软形态 |\n| 黏稠成团 | 一大勺花生酱 | 不成团喂入口中 |\n| 隐藏硬物 | 鱼刺、骨头、果核 | 备餐时认真剔除 |\n| 易堵塞气道的零食 | 爆米花、硬糖 | 不作为婴幼儿食物 |\n\n## 吃饭时成人要做什么\n\n让宝宝在安全座位上坐直，保持安静、不催促的用餐环境。成人全程看护，不让宝宝在车内、推车里或边走边爬时吃东西。不要只依靠“食品包装标着婴儿可吃”判断安全。[cdc-choking]\n\n## 急救准备\n\n在开始手指食物前，安排照护者接受正规婴儿窒息急救与心肺复苏培训。本文提供预防知识，不作为现场急救操作图。出现无法呼吸、发绀或失去反应时立即呼叫当地急救，并遵从调度员或已掌握的正规急救流程。\n\n## 采购和检查清单\n\n这是本项目的应用清单：购买前看食物形态；备餐后检查硬物；上桌前确认座位；进餐时指定看护成人；结束后清理宝宝可能捡到的掉落食物。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）",
+      "search_text": "进食防噎与照护准备\n# 进食防噎与照护准备\n\n## 风险来自形态和场景\n\n同一种食材，整颗、硬块、黏团与熟软压碎后的风险不同。牙齿长出或已经能自己抓食，不代表已经能安全处理所有食物。[cdc-choking]\n\n| 风险形态 | 常见例子 | 处理方向 |\n|---|---|---|\n| 圆滑、容易整颗吞入 | 整颗葡萄、小番茄 | 不整颗提供，按发育能力切分和处理 |\n| 坚硬 | 坚果、生胡萝卜、硬苹果块 | 不直接提供硬块；选择适合的熟软形态 |\n| 黏稠成团 | 一大勺花生酱 | 不成团喂入口中 |\n| 隐藏硬物 | 鱼刺、骨头、果核 | 备餐时认真剔除 |\n| 易堵塞气道的零食 | 爆米花、硬糖 | 不作为婴幼儿食物 |\n\n## 吃饭时成人要做什么\n\n让宝宝在安全座位上坐直，保持安静、不催促的用餐环境。成人全程看护，不让宝宝在车内、推车里或边走边爬时吃东西。不要只依靠“食品包装标着婴儿可吃”判断安全。[cdc-choking]\n\n## 急救准备\n\n在开始手指食物前，安排照护者接受正规婴儿窒息急救与心肺复苏培训。本文提供预防知识，不作为现场急救操作图。出现无法呼吸、发绀或失去反应时立即呼叫当地急救，并遵从调度员或已掌握的正规急救流程。\n\n## 采购和检查清单\n\n这是本项目的应用清单：购买前看食物形态；备餐后检查硬物；上桌前确认座位；进餐时指定看护成人；结束后清理宝宝可能捡到的掉落食物。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）"
+    },
+    {
+      "id": "crying-soothing",
+      "title": "哭闹与安抚：检查需要，也照顾照护者",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "crying",
+        "parenting"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "nhs-crying",
+        "cdc-hunger"
+      ],
+      "path": "content/first-year/topics/crying-and-soothing.md",
+      "body_markdown": "# 哭闹与安抚：检查需要，也照顾照护者\n\n## 哭声是一种信息\n\n哭闹可能与饥饿、困倦、不适或需要接触有关，不能仅凭哭声判断为肠绞痛，也不能把所有哭闹都解释为奶不够。饥饿的早期动作信号可以帮助在大哭前安排喂养，见[喂养总览](feeding.md)。[cdc-hunger]\n\n## 一个可执行的安抚顺序\n\n以下为本项目根据日常照护需要整理的流程示例：\n\n1. 先看呼吸、肤色、体温和反应，有异常就停止常规安抚流程并求助。\n2. 检查饥饿、尿布和衣着是否合适。\n3. 尝试抱起、轻声说话和轻柔、有规律的安抚。\n4. 减少同时轮番尝试的刺激，观察宝宝是否缓和。\n5. 若哭声与平常不同、持续无法安抚，联系医疗人员。[nhs-crying]\n\n## 什么时候不能继续等待\n\n持续哭闹同时拒食、明显不适需要咨询。呼吸困难、发绀、抽搐或难唤醒应立即寻求急救。反复猛烈喷射性呕吐也不能只当作普通吐奶。[nhs-crying]\n\n## 照护者快撑不住时\n\n把宝宝安置在安全婴儿床中，短暂离开让自己冷静，并请可信赖成人接手。绝不摇晃或击打宝宝。求助不是照顾失败。[nhs-crying]\n\n## 用记录找规律\n\n记录“何时开始、持续多久、与进食是否相关、什么措施有效、伴随症状”，比只写“哭了一整天”更便于就诊。可以用一个表格比较几天情况，但不把记录变成责备任何照护者的依据。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）",
+      "search_text": "哭闹与安抚：检查需要，也照顾照护者\n# 哭闹与安抚：检查需要，也照顾照护者\n\n## 哭声是一种信息\n\n哭闹可能与饥饿、困倦、不适或需要接触有关，不能仅凭哭声判断为肠绞痛，也不能把所有哭闹都解释为奶不够。饥饿的早期动作信号可以帮助在大哭前安排喂养，见[喂养总览](feeding.md)。[cdc-hunger]\n\n## 一个可执行的安抚顺序\n\n以下为本项目根据日常照护需要整理的流程示例：\n\n1. 先看呼吸、肤色、体温和反应，有异常就停止常规安抚流程并求助。\n2. 检查饥饿、尿布和衣着是否合适。\n3. 尝试抱起、轻声说话和轻柔、有规律的安抚。\n4. 减少同时轮番尝试的刺激，观察宝宝是否缓和。\n5. 若哭声与平常不同、持续无法安抚，联系医疗人员。[nhs-crying]\n\n## 什么时候不能继续等待\n\n持续哭闹同时拒食、明显不适需要咨询。呼吸困难、发绀、抽搐或难唤醒应立即寻求急救。反复猛烈喷射性呕吐也不能只当作普通吐奶。[nhs-crying]\n\n## 照护者快撑不住时\n\n把宝宝安置在安全婴儿床中，短暂离开让自己冷静，并请可信赖成人接手。绝不摇晃或击打宝宝。求助不是照顾失败。[nhs-crying]\n\n## 用记录找规律\n\n记录“何时开始、持续多久、与进食是否相关、什么措施有效、伴随症状”，比只写“哭了一整天”更便于就诊。可以用一个表格比较几天情况，但不把记录变成责备任何照护者的依据。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）"
+    },
+    {
+      "id": "development",
+      "title": "发育观察：用节点帮助沟通，不用排名制造焦虑",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "development",
+        "play"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-milestones",
+        "cdc-m2",
+        "cdc-m4",
+        "cdc-m6",
+        "cdc-m9",
+        "cdc-m12"
+      ],
+      "path": "content/first-year/topics/development.md",
+      "body_markdown": "# 发育观察：用节点帮助沟通，不用排名制造焦虑\n\n## 清单的用途和局限\n\nCDC 将里程碑用于描述多数孩子在某年龄已具备的能力，其清单不是经过验证的发育筛查工具。本仓库采用 2、4、6、9、12 个月的观察节点；1、3、5、7、8、10、11 个月页面是照护安排，不另造“必须达标”标准。[cdc-milestones]\n\n## 怎样记录有用的观察\n\n每条记录写出具体行为和场景，例如“听到熟悉声音会转头”“把物品从左手换到右手”，而不是笼统写“聪明”“落后”。可以记录尚未观察到、偶尔出现和经常出现，并在保健就诊时说明是否有练习机会。\n\n| 节点 | 本库关注领域 | 详细入口 |\n|---|---|---|\n| 2 个月 | 面对面互动、非哭声发声、俯卧时头部活动 | [2 个月](../03-month-2.md) |\n| 4 个月 | 声音回应、主动注意、头部控制和伸手 | [4 个月](../05-month-4.md) |\n| 6 个月 | 熟人识别、双向发声、伸手探索和支持坐姿 | [6 个月](../07-month-6.md) |\n| 9 个月 | 名字回应、物品探索、独坐及手部操作 | [9 个月](../10-month-9.md) |\n| 12 个月 | 手势交流、理解简单语言、容器游戏及扶站 | [12 个月](../13-month-12.md) |\n\n## 游戏的目标是互动\n\n清醒、有人看护时提供安全地面活动，按宝宝兴趣说话、唱歌、看图书和轮流发声。一次只增加少量变化，发现疲倦或回避就暂停。游戏不需要昂贵课程，也不需要反复测试到宝宝烦躁。[cdc-m4][cdc-m6]\n\n## 发现担忧如何行动\n\n若宝宝失去原有能力，或家长对动作、听觉、视觉和社交交流存在担忧，应主动联系儿童保健人员，讨论正式筛查或进一步评估。早产和特殊医疗需要应在沟通时明确说明；不要直接套用普通足月宝宝的时间线。[cdc-milestones]\n\n## 网站内容的边界\n\n不生成发育排名，不把一次“未观察到”自动判定为异常，也不承诺任何训练能保证提前走路或说话。后续可提供观察记录和就诊问题清单，但不以算法代替评估。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）\n- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）\n- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）",
+      "search_text": "发育观察：用节点帮助沟通，不用排名制造焦虑\n# 发育观察：用节点帮助沟通，不用排名制造焦虑\n\n## 清单的用途和局限\n\nCDC 将里程碑用于描述多数孩子在某年龄已具备的能力，其清单不是经过验证的发育筛查工具。本仓库采用 2、4、6、9、12 个月的观察节点；1、3、5、7、8、10、11 个月页面是照护安排，不另造“必须达标”标准。[cdc-milestones]\n\n## 怎样记录有用的观察\n\n每条记录写出具体行为和场景，例如“听到熟悉声音会转头”“把物品从左手换到右手”，而不是笼统写“聪明”“落后”。可以记录尚未观察到、偶尔出现和经常出现，并在保健就诊时说明是否有练习机会。\n\n| 节点 | 本库关注领域 | 详细入口 |\n|---|---|---|\n| 2 个月 | 面对面互动、非哭声发声、俯卧时头部活动 | [2 个月](../03-month-2.md) |\n| 4 个月 | 声音回应、主动注意、头部控制和伸手 | [4 个月](../05-month-4.md) |\n| 6 个月 | 熟人识别、双向发声、伸手探索和支持坐姿 | [6 个月](../07-month-6.md) |\n| 9 个月 | 名字回应、物品探索、独坐及手部操作 | [9 个月](../10-month-9.md) |\n| 12 个月 | 手势交流、理解简单语言、容器游戏及扶站 | [12 个月](../13-month-12.md) |\n\n## 游戏的目标是互动\n\n清醒、有人看护时提供安全地面活动，按宝宝兴趣说话、唱歌、看图书和轮流发声。一次只增加少量变化，发现疲倦或回避就暂停。游戏不需要昂贵课程，也不需要反复测试到宝宝烦躁。[cdc-m4][cdc-m6]\n\n## 发现担忧如何行动\n\n若宝宝失去原有能力，或家长对动作、听觉、视觉和社交交流存在担忧，应主动联系儿童保健人员，讨论正式筛查或进一步评估。早产和特殊医疗需要应在沟通时明确说明；不要直接套用普通足月宝宝的时间线。[cdc-milestones]\n\n## 网站内容的边界\n\n不生成发育排名，不把一次“未观察到”自动判定为异常，也不承诺任何训练能保证提前走路或说话。后续可提供观察记录和就诊问题清单，但不以算法代替评估。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）\n- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）\n- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）\n- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）\n- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）"
+    },
+    {
+      "id": "feeding",
+      "title": "第一年喂养：从吃奶到家庭餐",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "feeding",
+        "nutrition"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-hunger",
+        "cdc-breastfeeding",
+        "cdc-formula",
+        "cdc-bottle",
+        "cdc-solids",
+        "cdc-food-limits",
+        "cdc-meals",
+        "cdc-iron",
+        "cdc-vitamin-d"
+      ],
+      "path": "content/first-year/topics/feeding.md",
+      "body_markdown": "# 第一年喂养：从吃奶到家庭餐\n\n## 先看阶段，再看孩子的信号\n\n出生后的主要食物是母乳或适龄婴儿配方奶。约 6 个月开始辅食，6–12 个月仍需保留母乳或配方奶，辅食逐渐增加。不能因为吃了几口米糊就停止奶类，也不要把月龄表中的奶量当成必须完成的指标。[cdc-solids][cdc-meals]\n\n喂养时先观察：小婴儿转头找奶、舔嘴、把手放到嘴边可能表示饥饿；闭嘴、转头和手掌放松可能表示饱了。较大宝宝会主动伸手取食，也会推开食物。不要以追喂、逗弄或强迫喝完奶瓶来达到固定量。[cdc-hunger]\n\n## 母乳：判断有效进食\n\n新生儿母乳喂养通常每天约 8–12 次。判断是否吃到奶应同时看吞咽、尿便和体重变化，不能只看哺乳时长。含乳时持续疼痛、乳头破损、宝宝反复滑脱或听不到吞咽，适合尽早请助产士或哺乳支持人员现场观察。出生后第 5 天仍持续掉体重、尿量不足或越来越嗜睡，应联系医疗人员。[cdc-breastfeeding]\n\n记录可以很简洁：时间、是否有吞咽、喂后状态、当天湿尿布数量。无需把每一次正常吃奶都转化为复杂的评分。\n\n## 瓶喂：让宝宝参与决定节奏\n\n抱着宝宝喂，观察吞咽和停顿，不把奶瓶垫住让宝宝独自喝。不在奶瓶中添加谷物或其他辅食来“延长睡眠”；这可能增加呛噎风险。奶瓶的剩余量不代表失败，宝宝出现饱足信号时应停下。[cdc-bottle]\n\n配方奶的量取、储存和清洁见[配方奶安全](formula-safety.md)。早产、免疫功能异常或有喂养疾病的宝宝，需要单独制定方案。\n\n## 辅食：约 6 个月开始的学习过程\n\n开始前看头颈控制、能够在支持下坐好、愿意张嘴并吞下食物等能力。单凭看大人吃饭或夜醒增加，不足以判断已准备好。CDC 不建议 4 个月前添加辅食。[cdc-solids]\n\n初期食物应熟软、易吞咽；随能力进步由细泥向较稠、带软颗粒的质地过渡。食物选择无需只按单一顺序，可逐渐覆盖蔬菜、水果、谷物和蛋白质食物。不要只长期提供稀粥和果泥；含铁食物也是重要组成，例如强化铁婴儿谷物、熟软肉类、豆类或豆腐。[cdc-solids][cdc-iron]\n\n常见致敏食物可在添加其他辅食时逐步引入，以安全形态提供；有严重湿疹或鸡蛋过敏时，花生引入方式应先与医生讨论。详细方法与防噎安排见[辅食与过敏](solids-and-allergens.md)。\n\n## 第一年的食物边界\n\n未满 12 个月不喂蜂蜜，不以普通牛奶替代母乳或婴儿配方奶作为主要饮品，不提供果汁。避免未经巴氏消毒的奶制品、高盐食物、添加糖及含咖啡因饮料。无糖酸奶等辅食与把牛奶当主要饮品是不同情形。[cdc-food-limits]\n\n## 营养补充与就医问题\n\nCDC 对纯母乳或混合喂养婴儿提出出生不久开始每日补充 400 IU 维生素 D 的建议；本文记录的是美国来源，不是针对每个家庭的处方。请核对产品浓度、配方奶摄入和当地建议，避免多个产品叠加。铁剂是否需要、如何使用由医生评估，早产儿尤其不能直接套用普通足月儿方案。[cdc-vitamin-d][cdc-iron]\n\n如果进食持续困难、体重增长不理想或经常呛咳，应带记录就诊，而不是不断更换奶粉或自行增加补剂。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）\n- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）\n- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）\n- [CDC：Vitamin D](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html)（cdc-vitamin-d；2026-10-19 查阅）",
+      "search_text": "第一年喂养：从吃奶到家庭餐\n# 第一年喂养：从吃奶到家庭餐\n\n## 先看阶段，再看孩子的信号\n\n出生后的主要食物是母乳或适龄婴儿配方奶。约 6 个月开始辅食，6–12 个月仍需保留母乳或配方奶，辅食逐渐增加。不能因为吃了几口米糊就停止奶类，也不要把月龄表中的奶量当成必须完成的指标。[cdc-solids][cdc-meals]\n\n喂养时先观察：小婴儿转头找奶、舔嘴、把手放到嘴边可能表示饥饿；闭嘴、转头和手掌放松可能表示饱了。较大宝宝会主动伸手取食，也会推开食物。不要以追喂、逗弄或强迫喝完奶瓶来达到固定量。[cdc-hunger]\n\n## 母乳：判断有效进食\n\n新生儿母乳喂养通常每天约 8–12 次。判断是否吃到奶应同时看吞咽、尿便和体重变化，不能只看哺乳时长。含乳时持续疼痛、乳头破损、宝宝反复滑脱或听不到吞咽，适合尽早请助产士或哺乳支持人员现场观察。出生后第 5 天仍持续掉体重、尿量不足或越来越嗜睡，应联系医疗人员。[cdc-breastfeeding]\n\n记录可以很简洁：时间、是否有吞咽、喂后状态、当天湿尿布数量。无需把每一次正常吃奶都转化为复杂的评分。\n\n## 瓶喂：让宝宝参与决定节奏\n\n抱着宝宝喂，观察吞咽和停顿，不把奶瓶垫住让宝宝独自喝。不在奶瓶中添加谷物或其他辅食来“延长睡眠”；这可能增加呛噎风险。奶瓶的剩余量不代表失败，宝宝出现饱足信号时应停下。[cdc-bottle]\n\n配方奶的量取、储存和清洁见[配方奶安全](formula-safety.md)。早产、免疫功能异常或有喂养疾病的宝宝，需要单独制定方案。\n\n## 辅食：约 6 个月开始的学习过程\n\n开始前看头颈控制、能够在支持下坐好、愿意张嘴并吞下食物等能力。单凭看大人吃饭或夜醒增加，不足以判断已准备好。CDC 不建议 4 个月前添加辅食。[cdc-solids]\n\n初期食物应熟软、易吞咽；随能力进步由细泥向较稠、带软颗粒的质地过渡。食物选择无需只按单一顺序，可逐渐覆盖蔬菜、水果、谷物和蛋白质食物。不要只长期提供稀粥和果泥；含铁食物也是重要组成，例如强化铁婴儿谷物、熟软肉类、豆类或豆腐。[cdc-solids][cdc-iron]\n\n常见致敏食物可在添加其他辅食时逐步引入，以安全形态提供；有严重湿疹或鸡蛋过敏时，花生引入方式应先与医生讨论。详细方法与防噎安排见[辅食与过敏](solids-and-allergens.md)。\n\n## 第一年的食物边界\n\n未满 12 个月不喂蜂蜜，不以普通牛奶替代母乳或婴儿配方奶作为主要饮品，不提供果汁。避免未经巴氏消毒的奶制品、高盐食物、添加糖及含咖啡因饮料。无糖酸奶等辅食与把牛奶当主要饮品是不同情形。[cdc-food-limits]\n\n## 营养补充与就医问题\n\nCDC 对纯母乳或混合喂养婴儿提出出生不久开始每日补充 400 IU 维生素 D 的建议；本文记录的是美国来源，不是针对每个家庭的处方。请核对产品浓度、配方奶摄入和当地建议，避免多个产品叠加。铁剂是否需要、如何使用由医生评估，早产儿尤其不能直接套用普通足月儿方案。[cdc-vitamin-d][cdc-iron]\n\n如果进食持续困难、体重增长不理想或经常呛咳，应带记录就诊，而不是不断更换奶粉或自行增加补剂。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）\n- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）\n- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）\n- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）\n- [CDC：Vitamin D](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html)（cdc-vitamin-d；2026-10-19 查阅）"
+    },
+    {
+      "id": "formula-safety",
+      "title": "配方奶冲调、存放与瓶喂安全",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "feeding",
+        "formula",
+        "safety"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-formula",
+        "cdc-bottle"
+      ],
+      "path": "content/first-year/topics/formula-safety.md",
+      "body_markdown": "# 配方奶冲调、存放与瓶喂安全\n\n## 一次冲调的操作顺序\n\n1. 清洁双手、操作台和喂养用品，确认产品在有效期内。\n2. 按包装说明量取水，再按该产品的比例加入奶粉。不同奶粉的量勺不能随意互换。\n3. 不为“更饱”而增加粉量，也不为省奶粉而多加水。\n4. 混匀后确认温度适宜再喂，不用微波炉加热。\n5. 写下冲调时间和开始喂奶时间，按较早到达的时限处理。[cdc-formula]\n\n## 奶粉不是无菌产品\n\n冲调建议会因宝宝风险和水质而不同。小于 2 个月、早产或免疫功能较弱的宝宝需要额外预防措施；不要把包装上的普通水温说明当成适用于所有婴儿的感染预防方案。请结合当地卫生部门、产品说明和医疗团队确定冲调方式。[cdc-formula]\n\n## CDC 储存时限速查\n\n| 情形 | 处理原则 |\n|---|---|\n| 已冲调、尚未入口、室温放置 | 冲调后 2 小时内使用 |\n| 已开始喂奶 | 开始后 1 小时内使用，同时仍受冲调后时限限制 |\n| 冲好后不准备立即使用 | 及时冷藏，24 小时内使用；不要等到室温时限结束才冷藏 |\n| 喂完有剩余 | 丢弃，不留到下一餐 |\n| 开封奶粉 | 密闭、阴凉干燥存放；按包装标注的开封期限使用，不放冰箱 |\n\n以上为 CDC 家庭指导，若产品或当地规则更严格，采用更严格要求。[cdc-formula]\n\n## 为什么单列这个条目\n\n配方奶、挤出的母乳和已添加的辅食不能共用一套保存规则。网站应在表格标题中显示“配方奶”，避免用户在搜索结果里把 1 小时、2 小时、24 小时混用。\n\n## 给照护者的交接记录\n\n建议记录：产品名称、量取比例、冲调时间、开始喂奶时间、是否已入口和剩余量。这是本项目设计的交接方法，不是原机构的标准表单。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）",
+      "search_text": "配方奶冲调、存放与瓶喂安全\n# 配方奶冲调、存放与瓶喂安全\n\n## 一次冲调的操作顺序\n\n1. 清洁双手、操作台和喂养用品，确认产品在有效期内。\n2. 按包装说明量取水，再按该产品的比例加入奶粉。不同奶粉的量勺不能随意互换。\n3. 不为“更饱”而增加粉量，也不为省奶粉而多加水。\n4. 混匀后确认温度适宜再喂，不用微波炉加热。\n5. 写下冲调时间和开始喂奶时间，按较早到达的时限处理。[cdc-formula]\n\n## 奶粉不是无菌产品\n\n冲调建议会因宝宝风险和水质而不同。小于 2 个月、早产或免疫功能较弱的宝宝需要额外预防措施；不要把包装上的普通水温说明当成适用于所有婴儿的感染预防方案。请结合当地卫生部门、产品说明和医疗团队确定冲调方式。[cdc-formula]\n\n## CDC 储存时限速查\n\n| 情形 | 处理原则 |\n|---|---|\n| 已冲调、尚未入口、室温放置 | 冲调后 2 小时内使用 |\n| 已开始喂奶 | 开始后 1 小时内使用，同时仍受冲调后时限限制 |\n| 冲好后不准备立即使用 | 及时冷藏，24 小时内使用；不要等到室温时限结束才冷藏 |\n| 喂完有剩余 | 丢弃，不留到下一餐 |\n| 开封奶粉 | 密闭、阴凉干燥存放；按包装标注的开封期限使用，不放冰箱 |\n\n以上为 CDC 家庭指导，若产品或当地规则更严格，采用更严格要求。[cdc-formula]\n\n## 为什么单列这个条目\n\n配方奶、挤出的母乳和已添加的辅食不能共用一套保存规则。网站应在表格标题中显示“配方奶”，避免用户在搜索结果里把 1 小时、2 小时、24 小时混用。\n\n## 给照护者的交接记录\n\n建议记录：产品名称、量取比例、冲调时间、开始喂奶时间、是否已入口和剩余量。这是本项目设计的交接方法，不是原机构的标准表单。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19 查阅）\n- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）"
+    },
+    {
+      "id": "health-safety",
+      "title": "健康与安全：先分清急症、当日咨询和日常记录",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "health",
+        "safety"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "aap-fever",
+        "nhs-crying",
+        "nhs-jaundice",
+        "nhs-bathing",
+        "cdc-milestones"
+      ],
+      "path": "content/first-year/topics/health-and-safety.md",
+      "body_markdown": "# 健康与安全：先分清急症、当日咨询和日常记录\n\n## 出现这些情况不要继续查百科\n\n宝宝呼吸明显困难、嘴唇发蓝、没有反应、难以唤醒或发生抽搐，需要立即寻求当地急救。不能用“还没到下一次喂奶”“可能只是困了”解释明显异常。[nhs-crying]\n\n小于 3 个月的婴儿体温达到 38°C 或以上，应立即联系医疗人员接受评估，不等待“发烧超过三天”。温度之外还要看反应、呼吸和进食；严重不适即使没有高温也不能忽视。[aap-fever]\n\n## 日常观察记录\n\n推荐记录以下项目，供医生理解变化；这是一份项目编辑设计的记录框架，不是自动诊断表。\n\n| 项目 | 记录什么 | 避免什么 |\n|---|---|---|\n| 体温 | 数值、时间、测量部位/方法 | 混用不同测量方式却不说明 |\n| 进食 | 与平常相比的变化、呛咳或拒食 | 只记一次奶量就判断疾病 |\n| 排泄 | 湿尿布变化、异常颜色 | 只凭网上图片自诊 |\n| 精神反应 | 是否能唤醒、互动与平常是否不同 | 把显著嗜睡当成“乖” |\n| 症状经过 | 起始时间、是否恶化、已采取措施 | 只记录最严重的一刻 |\n\n## 黄疸与新生儿异常\n\n新生儿出现黄染应联系医疗人员评估，尤其是出生 24 小时内出现、不断加深、伴拒奶或难唤醒。深色尿液和异常浅色大便也需要及时评估。是否需要治疗由胆红素测量及临床评估决定。[nhs-jaundice]\n\n参见[新生儿日常照护](newborn-care.md)，不要用晒太阳替代正规的诊疗安排。\n\n## 清洁与洗澡\n\n洗澡前备齐物品，成人全程在旁，不让哥哥姐姐单独负责看护。无需每天泡澡；温水清洁面部、颈部、手和尿布区也可以。洗完擦干皮肤褶皱。[nhs-bathing]\n\n## 体检和发育咨询\n\n按所在地儿童保健与接种安排就诊。发育清单是家长沟通工具，不等于筛查或诊断。如果原来会的技能消失，或持续担忧听力、动作、交流表现，应主动求助，不必等到下一张月龄表。[cdc-milestones]\n\n## 本版本不提供的诊疗内容\n\n暂不提供退热药剂量、疾病鉴别诊断、疫苗具体时间表、湿疹药物方案和急救操作图。它们需要对应地区的最新指南、年龄体重条件与专业审校；详细缺口在[覆盖清单](../../../docs/coverage.md)中登记。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [AAP HealthyChildren：Fever: When to Call the Pediatrician](https://www.healthychildren.org/english/health-issues/conditions/fever/pages/when-to-call-the-pediatrician.aspx)（aap-fever；2026-10-19 查阅）\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）\n- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）\n- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）",
+      "search_text": "健康与安全：先分清急症、当日咨询和日常记录\n# 健康与安全：先分清急症、当日咨询和日常记录\n\n## 出现这些情况不要继续查百科\n\n宝宝呼吸明显困难、嘴唇发蓝、没有反应、难以唤醒或发生抽搐，需要立即寻求当地急救。不能用“还没到下一次喂奶”“可能只是困了”解释明显异常。[nhs-crying]\n\n小于 3 个月的婴儿体温达到 38°C 或以上，应立即联系医疗人员接受评估，不等待“发烧超过三天”。温度之外还要看反应、呼吸和进食；严重不适即使没有高温也不能忽视。[aap-fever]\n\n## 日常观察记录\n\n推荐记录以下项目，供医生理解变化；这是一份项目编辑设计的记录框架，不是自动诊断表。\n\n| 项目 | 记录什么 | 避免什么 |\n|---|---|---|\n| 体温 | 数值、时间、测量部位/方法 | 混用不同测量方式却不说明 |\n| 进食 | 与平常相比的变化、呛咳或拒食 | 只记一次奶量就判断疾病 |\n| 排泄 | 湿尿布变化、异常颜色 | 只凭网上图片自诊 |\n| 精神反应 | 是否能唤醒、互动与平常是否不同 | 把显著嗜睡当成“乖” |\n| 症状经过 | 起始时间、是否恶化、已采取措施 | 只记录最严重的一刻 |\n\n## 黄疸与新生儿异常\n\n新生儿出现黄染应联系医疗人员评估，尤其是出生 24 小时内出现、不断加深、伴拒奶或难唤醒。深色尿液和异常浅色大便也需要及时评估。是否需要治疗由胆红素测量及临床评估决定。[nhs-jaundice]\n\n参见[新生儿日常照护](newborn-care.md)，不要用晒太阳替代正规的诊疗安排。\n\n## 清洁与洗澡\n\n洗澡前备齐物品，成人全程在旁，不让哥哥姐姐单独负责看护。无需每天泡澡；温水清洁面部、颈部、手和尿布区也可以。洗完擦干皮肤褶皱。[nhs-bathing]\n\n## 体检和发育咨询\n\n按所在地儿童保健与接种安排就诊。发育清单是家长沟通工具，不等于筛查或诊断。如果原来会的技能消失，或持续担忧听力、动作、交流表现，应主动求助，不必等到下一张月龄表。[cdc-milestones]\n\n## 本版本不提供的诊疗内容\n\n暂不提供退热药剂量、疾病鉴别诊断、疫苗具体时间表、湿疹药物方案和急救操作图。它们需要对应地区的最新指南、年龄体重条件与专业审校；详细缺口在[覆盖清单](../../../docs/coverage.md)中登记。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [AAP HealthyChildren：Fever: When to Call the Pediatrician](https://www.healthychildren.org/english/health-issues/conditions/fever/pages/when-to-call-the-pediatrician.aspx)（aap-fever；2026-10-19 查阅）\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）\n- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）\n- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）\n- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）"
+    },
+    {
+      "id": "milk-storage",
+      "title": "挤出母乳的解冻与使用",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "feeding",
+        "breastmilk",
+        "storage"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-milk-storage"
+      ],
+      "path": "content/first-year/topics/milk-storage.md",
+      "body_markdown": "# 挤出母乳的解冻与使用\n\n## 先辨认状态\n\n新鲜挤出、冷藏、冷冻、已解冻、已温热、已入口，分别对应不同条件。不要只在瓶上写“今天的奶”，建议标明挤奶时间、冻结时间和完全解冻时间。\n\n## 解冻与温热\n\n先使用较早储存的母乳。可在冰箱中解冻，也可用温水辅助解冻；不使用微波炉或直接在炉上加热。母乳不一定需要加温；如选择温热，保持容器密闭，喂前确认温度。[cdc-milk-storage]\n\n## 已解冻后的时限\n\n- 在冰箱里完全解冻后，应在 24 小时内使用，起点是“完全解冻”，不是拿出冷冻室的时间。\n- 已恢复室温或温热的母乳，在 2 小时内使用。\n- 宝宝喝剩的母乳，在喂完后 2 小时内用完，之后丢弃。\n- 完全解冻的母乳不能重新冷冻。[cdc-milk-storage]\n\n## 交给其他照护者时\n\n容器上写明宝宝身份及时间，避免与其他孩子的奶混淆。一次分装不必追求大容量，可按实际一餐需要分装，减少反复温热和浪费。\n\n本条目聚焦解冻后使用；不把保温杯、冰袋失效或室温明显偏高的情形直接视为合格冷藏。需要查询新鲜母乳的完整温度—时间表时，请打开下方 CDC 原表并按实际储存条件判断。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Breast Milk Storage and Preparation](https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html)（cdc-milk-storage；2026-10-19 查阅）",
+      "search_text": "挤出母乳的解冻与使用\n# 挤出母乳的解冻与使用\n\n## 先辨认状态\n\n新鲜挤出、冷藏、冷冻、已解冻、已温热、已入口，分别对应不同条件。不要只在瓶上写“今天的奶”，建议标明挤奶时间、冻结时间和完全解冻时间。\n\n## 解冻与温热\n\n先使用较早储存的母乳。可在冰箱中解冻，也可用温水辅助解冻；不使用微波炉或直接在炉上加热。母乳不一定需要加温；如选择温热，保持容器密闭，喂前确认温度。[cdc-milk-storage]\n\n## 已解冻后的时限\n\n- 在冰箱里完全解冻后，应在 24 小时内使用，起点是“完全解冻”，不是拿出冷冻室的时间。\n- 已恢复室温或温热的母乳，在 2 小时内使用。\n- 宝宝喝剩的母乳，在喂完后 2 小时内用完，之后丢弃。\n- 完全解冻的母乳不能重新冷冻。[cdc-milk-storage]\n\n## 交给其他照护者时\n\n容器上写明宝宝身份及时间，避免与其他孩子的奶混淆。一次分装不必追求大容量，可按实际一餐需要分装，减少反复温热和浪费。\n\n本条目聚焦解冻后使用；不把保温杯、冰袋失效或室温明显偏高的情形直接视为合格冷藏。需要查询新鲜母乳的完整温度—时间表时，请打开下方 CDC 原表并按实际储存条件判断。\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：Breast Milk Storage and Preparation](https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html)（cdc-milk-storage；2026-10-19 查阅）"
+    },
+    {
+      "id": "newborn-care",
+      "title": "新生儿日常照护与黄疸观察",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        1
+      ],
+      "tags": [
+        "newborn",
+        "hygiene",
+        "jaundice"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "nhs-bathing",
+        "nhs-jaundice",
+        "cdc-breastfeeding"
+      ],
+      "path": "content/first-year/topics/newborn-care.md",
+      "body_markdown": "# 新生儿日常照护与黄疸观察\n\n## 回家后先完成信息交接\n\n建议把出院记录、喂养计划、复诊安排及医疗联系信息放在固定位置。照护者交接时说清宝宝最后一次吃奶、最近尿便、是否有需复查的黄疸。这个交接模板是本项目设计的实用安排。\n\n## 清洁：少而稳定的步骤\n\n提前准备温水、干净毛巾、尿布和衣物。清洁面部、颈部、手和尿布区后轻轻擦干，不把棉签伸进耳道。脐部被尿便污染时用清水清洁并轻拍干燥。洗澡全程由成人看护，不能为拿东西短暂离开。[nhs-bathing]\n\n## 怎样看待黄疸\n\n黄疸与胆红素积聚有关，很多宝宝会出现，但“常见”不等于可以不评估。观察皮肤之外也留意眼白及口腔；深肤色宝宝的皮肤黄染可能不明显。出生后 24 小时内出现黄疸或黄疸伴异常状态，需要紧急评估。[nhs-jaundice]\n\n如果黄疸加深、没有改善，或出现深色尿液、浅色大便，应尽快联系医疗人员。宝宝难唤醒、拒奶或呼吸异常时直接按急症处理。医院可能测量经皮或血液胆红素，根据结果决定是否需要光疗；不要凭照片自己判断数值。[nhs-jaundice]\n\n## 喂养与排泄连着看\n\n新生儿能否有效吃奶、是否有足够尿便和体重是否恢复，需要一起判断。频繁含乳并不必然代表有足够奶进入。出现持续喂养疼痛、含乳不稳或体重问题，尽早寻求现场支持，见[喂养总览](feeding.md)。[cdc-breastfeeding]\n\n## 家庭观察表\n\n建议每次交接只填一行：时间／进食情况／湿尿布变化／肤色或精神变化／下次复诊事项。无需在没有异常时反复拍照和测量。记录帮助沟通，不能替代检查。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）\n- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）\n- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）",
+      "search_text": "新生儿日常照护与黄疸观察\n# 新生儿日常照护与黄疸观察\n\n## 回家后先完成信息交接\n\n建议把出院记录、喂养计划、复诊安排及医疗联系信息放在固定位置。照护者交接时说清宝宝最后一次吃奶、最近尿便、是否有需复查的黄疸。这个交接模板是本项目设计的实用安排。\n\n## 清洁：少而稳定的步骤\n\n提前准备温水、干净毛巾、尿布和衣物。清洁面部、颈部、手和尿布区后轻轻擦干，不把棉签伸进耳道。脐部被尿便污染时用清水清洁并轻拍干燥。洗澡全程由成人看护，不能为拿东西短暂离开。[nhs-bathing]\n\n## 怎样看待黄疸\n\n黄疸与胆红素积聚有关，很多宝宝会出现，但“常见”不等于可以不评估。观察皮肤之外也留意眼白及口腔；深肤色宝宝的皮肤黄染可能不明显。出生后 24 小时内出现黄疸或黄疸伴异常状态，需要紧急评估。[nhs-jaundice]\n\n如果黄疸加深、没有改善，或出现深色尿液、浅色大便，应尽快联系医疗人员。宝宝难唤醒、拒奶或呼吸异常时直接按急症处理。医院可能测量经皮或血液胆红素，根据结果决定是否需要光疗；不要凭照片自己判断数值。[nhs-jaundice]\n\n## 喂养与排泄连着看\n\n新生儿能否有效吃奶、是否有足够尿便和体重是否恢复，需要一起判断。频繁含乳并不必然代表有足够奶进入。出现持续喂养疼痛、含乳不稳或体重问题，尽早寻求现场支持，见[喂养总览](feeding.md)。[cdc-breastfeeding]\n\n## 家庭观察表\n\n建议每次交接只填一行：时间／进食情况／湿尿布变化／肤色或精神变化／下次复诊事项。无需在没有异常时反复拍照和测量。记录帮助沟通，不能替代检查。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）\n- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）\n- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）"
+    },
+    {
+      "id": "postpartum-parenting",
+      "title": "产后与共同养育：让照护能够持续",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "parenting",
+        "postpartum",
+        "mental-health"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "nhs-mental",
+        "nhs-crying"
+      ],
+      "path": "content/first-year/topics/postpartum-parenting.md",
+      "body_markdown": "# 产后与共同养育：让照护能够持续\n\n## 情绪变化值得认真对待\n\n产后抑郁可能在生育后一年的不同阶段出现，伴侣也可能经历抑郁。持续低落、失去兴趣、过度自责、明显焦虑或有机会休息仍难入睡，都值得向医疗人员求助。短暂情绪波动常在两周内缓和；症状持续、加重或已难以应对时，不必等满两周才咨询。[nhs-mental]\n\n如果出现伤害自己或宝宝的想法、无法保证安全，应立即获得紧急医疗支持，并让可信赖成人陪伴、接手照护。百科网站应突出求助入口，不把这些情况归为“想开一点就好”。[nhs-mental]\n\n## 把“帮忙”变成明确分工\n\n以下为本项目原创的家庭协作方案：\n\n| 任务 | 主责人要完成什么 | 交接信息 |\n|---|---|---|\n| 喂养支持 | 准备用品、协助记录、安排清洁 | 奶的类型和使用时限 |\n| 夜间照护 | 在约定时段接手换尿布、安抚等 | 异常情况和下一次需要 |\n| 家务与采购 | 保证食物和用品可用 | 哪些用品将用完 |\n| 医疗事务 | 整理记录、预约与陪同 | 待询问的问题、复诊日期 |\n| 照护者休息 | 安排明确可用的休息时段 | 谁负责接手、何时交接 |\n\n“有空再帮”容易让一人持续承担提醒与安排。每项任务约定主责人和备份人，比只分配最后一步更容易执行。\n\n## 哭闹时的替班规则\n\n家人可提前约定一句简短的求助口令。照护者感到失控时，先安全放下宝宝并寻求接手，避免在极度疲劳时继续硬撑，详见[哭闹与安抚](crying-and-soothing.md)。[nhs-crying]\n\n## 复工或更换照护者前\n\n先统一奶的保存、睡眠环境、过敏信息和紧急联系方法，再逐步交接日常节奏。不把“谁更熟练”作为评价亲子关系的依据。涉及产后疼痛、伤口、出血或药物的问题应按产科团队计划就诊；本条目不提供产后疾病诊疗方案。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [NHS：Postnatal depression](https://www.nhs.uk/mental-health/conditions/postnatal-depression/)（nhs-mental；2026-10-19 查阅）\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）",
+      "search_text": "产后与共同养育：让照护能够持续\n# 产后与共同养育：让照护能够持续\n\n## 情绪变化值得认真对待\n\n产后抑郁可能在生育后一年的不同阶段出现，伴侣也可能经历抑郁。持续低落、失去兴趣、过度自责、明显焦虑或有机会休息仍难入睡，都值得向医疗人员求助。短暂情绪波动常在两周内缓和；症状持续、加重或已难以应对时，不必等满两周才咨询。[nhs-mental]\n\n如果出现伤害自己或宝宝的想法、无法保证安全，应立即获得紧急医疗支持，并让可信赖成人陪伴、接手照护。百科网站应突出求助入口，不把这些情况归为“想开一点就好”。[nhs-mental]\n\n## 把“帮忙”变成明确分工\n\n以下为本项目原创的家庭协作方案：\n\n| 任务 | 主责人要完成什么 | 交接信息 |\n|---|---|---|\n| 喂养支持 | 准备用品、协助记录、安排清洁 | 奶的类型和使用时限 |\n| 夜间照护 | 在约定时段接手换尿布、安抚等 | 异常情况和下一次需要 |\n| 家务与采购 | 保证食物和用品可用 | 哪些用品将用完 |\n| 医疗事务 | 整理记录、预约与陪同 | 待询问的问题、复诊日期 |\n| 照护者休息 | 安排明确可用的休息时段 | 谁负责接手、何时交接 |\n\n“有空再帮”容易让一人持续承担提醒与安排。每项任务约定主责人和备份人，比只分配最后一步更容易执行。\n\n## 哭闹时的替班规则\n\n家人可提前约定一句简短的求助口令。照护者感到失控时，先安全放下宝宝并寻求接手，避免在极度疲劳时继续硬撑，详见[哭闹与安抚](crying-and-soothing.md)。[nhs-crying]\n\n## 复工或更换照护者前\n\n先统一奶的保存、睡眠环境、过敏信息和紧急联系方法，再逐步交接日常节奏。不把“谁更熟练”作为评价亲子关系的依据。涉及产后疼痛、伤口、出血或药物的问题应按产科团队计划就诊；本条目不提供产后疾病诊疗方案。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [NHS：Postnatal depression](https://www.nhs.uk/mental-health/conditions/postnatal-depression/)（nhs-mental；2026-10-19 查阅）\n- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）"
+    },
+    {
+      "id": "sleep",
+      "title": "婴儿睡眠：先保证安全，再建立节奏",
+      "language": "zh-CN",
+      "age_months": [
+        0,
+        13
+      ],
+      "tags": [
+        "sleep",
+        "safety"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "aap-sleep",
+        "cdc-m4"
+      ],
+      "path": "content/first-year/topics/sleep.md",
+      "body_markdown": "# 婴儿睡眠：先保证安全，再建立节奏\n\n## 每次睡眠都执行的安全底线\n\nAAP 建议一岁以内每次入睡都从仰卧开始，使用坚实、平坦、无倾斜的专用睡眠表面，床上仅保留贴合床单，不放枕头、松散被褥、围挡和玩偶。至少前 6 个月同室不同床，避免抱着宝宝在沙发或扶手椅上睡着。[aap-sleep]\n\n能双向自主翻身后，不必整夜不断把宝宝翻回；仍需仰卧放下并保持床面清空。开始尝试翻身时停止襁褓包裹，不用加重襁褓或加重睡袋。坐椅、摇椅和秋千不是常规睡眠场所。[aap-sleep]\n\n## 把作息当成观察结果\n\n本项目建议先记录几天的实际入睡、醒来、进食和安抚情况，再选择容易持续的睡前步骤，例如换尿布、降低活动刺激、轻声交流、安置入床。记录的目的不是让孩子符合一张精确到分钟的作息表，而是发现家庭可以稳定执行的顺序。\n\nCDC 的 4 个月家长建议包括建立相对稳定的喂养和睡眠习惯。这里的“稳定”并不意味着每次夜醒都不回应，也不意味着所有宝宝在这个月龄都应整夜睡眠。[cdc-m4]\n\n## 夜醒时的检查顺序\n\n下面是本项目的照护流程示例，不是疾病诊断规则：\n\n1. 观察呼吸、肤色和反应是否异常；异常时优先就医。\n2. 再看是否有饥饿、不适、尿布或环境问题。\n3. 用家庭能持续的方式安抚，处理完后回到安全睡眠环境。\n4. 新出现的反复异常，记录发生时间并向医生咨询。\n\n不应为了“睡整觉”自行减少有医学需要的夜间喂养。早产、增长不理想或存在疾病的宝宝，应先按医疗团队计划照护。\n\n## 常见误区\n\n- 用枕头固定头型或垫高床垫：破坏安全睡眠环境。\n- 能翻身以后继续紧裹：应在开始尝试翻身时停止。\n- 把监测设备当成安全睡眠替代品：本项目不以消费级设备读数作为放宽床面要求的理由。\n- 用“睡眠倒退”解释一切：新出现的呼吸或进食异常需要单独评估。\n\n## 给网站的展示要求\n\n安全规则应放在正文开头，在月龄页通过链接复用；不要在每篇文章维护一份略有差别的版本。作息案例必须标注“示例”，并允许家长按实际情况调整。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [AAP HealthyChildren：Safe Sleep: 9 Ways to Reduce a Baby's Risk of SIDS & Suffocation](https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Preventing-SIDS.aspx)（aap-sleep；2026-10-19 查阅）\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）",
+      "search_text": "婴儿睡眠：先保证安全，再建立节奏\n# 婴儿睡眠：先保证安全，再建立节奏\n\n## 每次睡眠都执行的安全底线\n\nAAP 建议一岁以内每次入睡都从仰卧开始，使用坚实、平坦、无倾斜的专用睡眠表面，床上仅保留贴合床单，不放枕头、松散被褥、围挡和玩偶。至少前 6 个月同室不同床，避免抱着宝宝在沙发或扶手椅上睡着。[aap-sleep]\n\n能双向自主翻身后，不必整夜不断把宝宝翻回；仍需仰卧放下并保持床面清空。开始尝试翻身时停止襁褓包裹，不用加重襁褓或加重睡袋。坐椅、摇椅和秋千不是常规睡眠场所。[aap-sleep]\n\n## 把作息当成观察结果\n\n本项目建议先记录几天的实际入睡、醒来、进食和安抚情况，再选择容易持续的睡前步骤，例如换尿布、降低活动刺激、轻声交流、安置入床。记录的目的不是让孩子符合一张精确到分钟的作息表，而是发现家庭可以稳定执行的顺序。\n\nCDC 的 4 个月家长建议包括建立相对稳定的喂养和睡眠习惯。这里的“稳定”并不意味着每次夜醒都不回应，也不意味着所有宝宝在这个月龄都应整夜睡眠。[cdc-m4]\n\n## 夜醒时的检查顺序\n\n下面是本项目的照护流程示例，不是疾病诊断规则：\n\n1. 观察呼吸、肤色和反应是否异常；异常时优先就医。\n2. 再看是否有饥饿、不适、尿布或环境问题。\n3. 用家庭能持续的方式安抚，处理完后回到安全睡眠环境。\n4. 新出现的反复异常，记录发生时间并向医生咨询。\n\n不应为了“睡整觉”自行减少有医学需要的夜间喂养。早产、增长不理想或存在疾病的宝宝，应先按医疗团队计划照护。\n\n## 常见误区\n\n- 用枕头固定头型或垫高床垫：破坏安全睡眠环境。\n- 能翻身以后继续紧裹：应在开始尝试翻身时停止。\n- 把监测设备当成安全睡眠替代品：本项目不以消费级设备读数作为放宽床面要求的理由。\n- 用“睡眠倒退”解释一切：新出现的呼吸或进食异常需要单独评估。\n\n## 给网站的展示要求\n\n安全规则应放在正文开头，在月龄页通过链接复用；不要在每篇文章维护一份略有差别的版本。作息案例必须标注“示例”，并允许家长按实际情况调整。\n\n## 来源与适用边界\n\n原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。\n\n- [AAP HealthyChildren：Safe Sleep: 9 Ways to Reduce a Baby's Risk of SIDS & Suffocation](https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Preventing-SIDS.aspx)（aap-sleep；2026-10-19 查阅）\n- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）"
+    },
+    {
+      "id": "solids-allergens",
+      "title": "辅食开始、质地进阶与过敏观察",
+      "language": "zh-CN",
+      "age_months": [
+        4,
+        13
+      ],
+      "tags": [
+        "feeding",
+        "solids",
+        "allergens"
+      ],
+      "content_type": "original_synthesis",
+      "review_status": "needs_clinical_review",
+      "publish": false,
+      "updated": "2026-10-19",
+      "source_ids": [
+        "cdc-solids",
+        "cdc-choking",
+        "cdc-food-limits",
+        "cdc-iron"
+      ],
+      "path": "content/first-year/topics/solids-and-allergens.md",
+      "body_markdown": "# 辅食开始、质地进阶与过敏观察\n\n## 开始前检查四件事\n\n约 6 个月是常用起点，同时看宝宝能否控制头颈、在支持下坐好、张嘴接受食物并吞咽。没有准备好时应继续以奶类为主，与儿科医生讨论，不以“满某一天”为唯一标准。[cdc-solids]\n\n准备安全座位、适合婴儿的勺子、容易清理的环境，并由成人全程看护。喂食时宝宝应保持坐姿，不边爬、边玩或躺着吃。[cdc-choking]\n\n## 第一口到日常餐\n\n先提供少量熟软食物，观察吞咽和接受情况；随着能力成熟逐渐调整质地。进阶的依据是实际口腔运动和吞咽能力，不是牙齿数量。肉、豆类和强化铁谷物等应纳入选择，不能把“辅食”长期等同于水果或米汤。[cdc-solids][cdc-iron]\n\n本项目建议用简短日志记录食材、形态、提供日期和反应，方便后续回顾。一次拒绝不需要贴上“不爱吃”的标签，也无需强塞；调整时机和形态后再尝试。\n\n## 常见致敏食物\n\n引入鸡蛋、花生制品等时应使用熟透、易吞咽的合适形态，不能用整粒坚果代替。CDC 建议初期逐一尝试单一食材，在新食材之间留出观察时间；严重湿疹或鸡蛋过敏宝宝的花生引入应先获得医生建议。[cdc-solids]\n\n记录出现反应的时间、食物和表现。疑似反应时停止该食物并就医咨询；呼吸异常、发绀或反应显著变差时，按急症处理。不要在家反复“试一口”验证可疑过敏。\n\n## 质地安全\n\n硬块、圆球状食物、黏稠成团的坚果酱和未处理的葡萄都可能堵塞气道。可通过煮软、压碎和调整大小形状降低风险，但“切小”不等于一定安全；硬的小颗粒仍有风险。详见[进食防噎](choking-prevention.md)。[cdc-choking]\n\n## 家庭餐改造思路\n\n先从家庭食材中分出适合宝宝的一份，再按能力处理软硬和形态。避免直接把成人高盐调味后的菜肴作为婴儿常规餐。未满一岁仍执行蜂蜜、果汁和主饮品的限制。[cdc-food-limits]\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）",
+      "search_text": "辅食开始、质地进阶与过敏观察\n# 辅食开始、质地进阶与过敏观察\n\n## 开始前检查四件事\n\n约 6 个月是常用起点，同时看宝宝能否控制头颈、在支持下坐好、张嘴接受食物并吞咽。没有准备好时应继续以奶类为主，与儿科医生讨论，不以“满某一天”为唯一标准。[cdc-solids]\n\n准备安全座位、适合婴儿的勺子、容易清理的环境，并由成人全程看护。喂食时宝宝应保持坐姿，不边爬、边玩或躺着吃。[cdc-choking]\n\n## 第一口到日常餐\n\n先提供少量熟软食物，观察吞咽和接受情况；随着能力成熟逐渐调整质地。进阶的依据是实际口腔运动和吞咽能力，不是牙齿数量。肉、豆类和强化铁谷物等应纳入选择，不能把“辅食”长期等同于水果或米汤。[cdc-solids][cdc-iron]\n\n本项目建议用简短日志记录食材、形态、提供日期和反应，方便后续回顾。一次拒绝不需要贴上“不爱吃”的标签，也无需强塞；调整时机和形态后再尝试。\n\n## 常见致敏食物\n\n引入鸡蛋、花生制品等时应使用熟透、易吞咽的合适形态，不能用整粒坚果代替。CDC 建议初期逐一尝试单一食材，在新食材之间留出观察时间；严重湿疹或鸡蛋过敏宝宝的花生引入应先获得医生建议。[cdc-solids]\n\n记录出现反应的时间、食物和表现。疑似反应时停止该食物并就医咨询；呼吸异常、发绀或反应显著变差时，按急症处理。不要在家反复“试一口”验证可疑过敏。\n\n## 质地安全\n\n硬块、圆球状食物、黏稠成团的坚果酱和未处理的葡萄都可能堵塞气道。可通过煮软、压碎和调整大小形状降低风险，但“切小”不等于一定安全；硬的小颗粒仍有风险。详见[进食防噎](choking-prevention.md)。[cdc-choking]\n\n## 家庭餐改造思路\n\n先从家庭食材中分出适合宝宝的一份，再按能力处理软硬和形态。避免直接把成人高盐调味后的菜肴作为婴儿常规餐。未满一岁仍执行蜂蜜、果汁和主饮品的限制。[cdc-food-limits]\n\n## 来源与适用边界\n\n本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。\n\n- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）\n- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）\n- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）\n- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）"
+    }
+  ],
+  "sources": [
+    {
+      "id": "cdc-breastfeeding",
+      "publisher": "CDC",
+      "title": "Newborn Breastfeeding Basics",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-breastfeed-frequency",
+      "publisher": "CDC",
+      "title": "How Much and How Often to Breastfeed",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "search_excerpt",
+      "region": "US"
+    },
+    {
+      "id": "cdc-formula",
+      "publisher": "CDC",
+      "title": "Infant Formula Preparation and Storage",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-milk-storage",
+      "publisher": "CDC",
+      "title": "Breast Milk Storage and Preparation",
+      "url": "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-bottle",
+      "publisher": "CDC",
+      "title": "About Feeding From a Bottle",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "search_excerpt",
+      "region": "US"
+    },
+    {
+      "id": "cdc-hunger",
+      "publisher": "CDC",
+      "title": "Signs Your Child Is Hungry or Full",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-solids",
+      "publisher": "CDC",
+      "title": "When, What, and How to Introduce Solid Foods",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-food-limits",
+      "publisher": "CDC",
+      "title": "Foods and Drinks to Avoid or Limit",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-meals",
+      "publisher": "CDC",
+      "title": "How Much and How Often To Feed",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-choking",
+      "publisher": "CDC",
+      "title": "Choking Hazards",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-vitamin-d",
+      "publisher": "CDC",
+      "title": "Vitamin D",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-iron",
+      "publisher": "CDC",
+      "title": "Iron",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m2",
+      "publisher": "CDC",
+      "title": "Milestones by 2 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/2-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m4",
+      "publisher": "CDC",
+      "title": "Milestones by 4 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/4-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m6",
+      "publisher": "CDC",
+      "title": "Milestones by 6 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/6-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m9",
+      "publisher": "CDC",
+      "title": "Milestones by 9 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/9-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m12",
+      "publisher": "CDC",
+      "title": "Milestones by 12 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/1-year.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-milestones",
+      "publisher": "CDC",
+      "title": "CDC's Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "search_excerpt",
+      "region": "US"
+    },
+    {
+      "id": "aap-sleep",
+      "publisher": "AAP HealthyChildren",
+      "title": "Safe Sleep: 9 Ways to Reduce a Baby's Risk of SIDS & Suffocation",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Preventing-SIDS.aspx",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "aap-fever",
+      "publisher": "AAP HealthyChildren",
+      "title": "Fever: When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/english/health-issues/conditions/fever/pages/when-to-call-the-pediatrician.aspx",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "nhs-bathing",
+      "publisher": "NHS",
+      "title": "Washing and bathing your baby",
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "nhs-crying",
+      "publisher": "NHS",
+      "title": "Soothing a crying baby",
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "nhs-jaundice",
+      "publisher": "NHS",
+      "title": "Jaundice in babies",
+      "url": "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "nhs-mental",
+      "publisher": "NHS",
+      "title": "Postnatal depression",
+      "url": "https://www.nhs.uk/mental-health/conditions/postnatal-depression/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "wte-first-year",
+      "publisher": "What to Expect",
+      "title": "First Year",
+      "url": "https://www.whattoexpect.com/first-year/",
+      "retrieval_status": "blocked",
+      "attempted": "2026-10-19",
+      "accessed": null,
+      "used_as_evidence": false,
+      "reason": "直接读取失败；搜索返回 robots.txt 限制。未获取正文及完整目录。"
+    }
+  ]
+}

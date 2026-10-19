@@ -1,14 +1,60 @@
-# 1个月
+---
+{
+  "id": "month-1",
+  "title": "1 个月：识别需求，让安抚能够交接",
+  "language": "zh-CN",
+  "age_months": [
+    1,
+    2
+  ],
+  "tags": [
+    "monthly-guide"
+  ],
+  "content_type": "original_synthesis",
+  "review_status": "needs_clinical_review",
+  "publish": false,
+  "updated": "2026-10-19",
+  "source_ids": [
+    "cdc-hunger",
+    "nhs-crying",
+    "cdc-m2"
+  ]
+}
+---
 
-> 待根据来源登记补充结构化摘要。
+# 1 个月：识别需求，让安抚能够交接
 
-## 本阶段观察重点
+## 先看动作信号
 
-- 生长与喂养
-- 睡眠与安抚
-- 互动与发育
-- 健康和安全
+转头找奶、舔嘴、手放到嘴边可能是饥饿信号；哭通常较晚出现。闭嘴、转头和手部放松可能表示饱了。家人统一识别方法，有助于避免一哭就喂或强迫喝完。[cdc-hunger]
 
-## 来源
+## 哭闹时分步检查
 
-待补充具体 What to Expect 原文链接与访问日期。
+先看呼吸、肤色和反应是否异常，再检查进食、尿布、衣着与环境。尝试轻声交流和温和安抚，不同时轮番增加大量刺激。持续无法安抚、哭声不同或伴明显不适时求助。[nhs-crying]
+
+## 观察而不考核
+
+可以记下宝宝看人脸、发声和肢体活动的情况，作为后续 2 个月保健沟通材料。1 个月不是本库单列的医学里程碑节点，不要求提前完成下一节点的能力。[cdc-m2]
+
+## 照护者需要替班
+
+本项目建议每天明确一次可执行的交接时段，写清谁负责、何时接手。记录哪种安抚方法有效即可，不把每一次哭闹变成照护能力评分。
+
+## 本月怎么使用这页
+
+先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。
+
+## 继续阅读
+
+- [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)
+- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
+- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)
+
+## 安全与来源
+
+急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+
+- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）
+- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）
+- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）
+

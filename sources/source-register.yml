@@ -1,12 +1,233 @@
-schema_version: 1
-sources:
-  - id: wte-home
-    publisher: What to Expect
-    url: https://www.whattoexpect.com/
-    scope: pregnancy, newborn, baby and parenting content
-    accessed: 2026-10-16
-  - id: wte-medical-review
-    publisher: What to Expect
-    url: https://www.whattoexpect.com/medical-review/
-    scope: editorial and medical review policy
-    accessed: 2026-10-16
+{
+  "schema_version": 2,
+  "sources": [
+    {
+      "id": "cdc-breastfeeding",
+      "publisher": "CDC",
+      "title": "Newborn Breastfeeding Basics",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-breastfeed-frequency",
+      "publisher": "CDC",
+      "title": "How Much and How Often to Breastfeed",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "search_excerpt",
+      "region": "US"
+    },
+    {
+      "id": "cdc-formula",
+      "publisher": "CDC",
+      "title": "Infant Formula Preparation and Storage",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-milk-storage",
+      "publisher": "CDC",
+      "title": "Breast Milk Storage and Preparation",
+      "url": "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-bottle",
+      "publisher": "CDC",
+      "title": "About Feeding From a Bottle",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "search_excerpt",
+      "region": "US"
+    },
+    {
+      "id": "cdc-hunger",
+      "publisher": "CDC",
+      "title": "Signs Your Child Is Hungry or Full",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-solids",
+      "publisher": "CDC",
+      "title": "When, What, and How to Introduce Solid Foods",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-food-limits",
+      "publisher": "CDC",
+      "title": "Foods and Drinks to Avoid or Limit",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-meals",
+      "publisher": "CDC",
+      "title": "How Much and How Often To Feed",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-choking",
+      "publisher": "CDC",
+      "title": "Choking Hazards",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-vitamin-d",
+      "publisher": "CDC",
+      "title": "Vitamin D",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-iron",
+      "publisher": "CDC",
+      "title": "Iron",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m2",
+      "publisher": "CDC",
+      "title": "Milestones by 2 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/2-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m4",
+      "publisher": "CDC",
+      "title": "Milestones by 4 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/4-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m6",
+      "publisher": "CDC",
+      "title": "Milestones by 6 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/6-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m9",
+      "publisher": "CDC",
+      "title": "Milestones by 9 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/9-months.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-m12",
+      "publisher": "CDC",
+      "title": "Milestones by 12 Months",
+      "url": "https://www.cdc.gov/act-early/milestones/1-year.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "cdc-milestones",
+      "publisher": "CDC",
+      "title": "CDC's Developmental Milestones",
+      "url": "https://www.cdc.gov/act-early/milestones/index.html",
+      "accessed": "2026-10-19",
+      "retrieval_status": "search_excerpt",
+      "region": "US"
+    },
+    {
+      "id": "aap-sleep",
+      "publisher": "AAP HealthyChildren",
+      "title": "Safe Sleep: 9 Ways to Reduce a Baby's Risk of SIDS & Suffocation",
+      "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Preventing-SIDS.aspx",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "aap-fever",
+      "publisher": "AAP HealthyChildren",
+      "title": "Fever: When to Call the Pediatrician",
+      "url": "https://www.healthychildren.org/english/health-issues/conditions/fever/pages/when-to-call-the-pediatrician.aspx",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "US"
+    },
+    {
+      "id": "nhs-bathing",
+      "publisher": "NHS",
+      "title": "Washing and bathing your baby",
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "nhs-crying",
+      "publisher": "NHS",
+      "title": "Soothing a crying baby",
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "nhs-jaundice",
+      "publisher": "NHS",
+      "title": "Jaundice in babies",
+      "url": "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "nhs-mental",
+      "publisher": "NHS",
+      "title": "Postnatal depression",
+      "url": "https://www.nhs.uk/mental-health/conditions/postnatal-depression/",
+      "accessed": "2026-10-19",
+      "retrieval_status": "read",
+      "region": "GB"
+    },
+    {
+      "id": "wte-first-year",
+      "publisher": "What to Expect",
+      "title": "First Year",
+      "url": "https://www.whattoexpect.com/first-year/",
+      "retrieval_status": "blocked",
+      "attempted": "2026-10-19",
+      "accessed": null,
+      "used_as_evidence": false,
+      "reason": "直接读取失败；搜索返回 robots.txt 限制。未获取正文及完整目录。"
+    }
+  ]
+}
+
