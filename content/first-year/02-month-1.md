@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-hunger",
     "nhs-crying",
-    "cdc-m2"
+    "cdc-m2",
+    "nhs-nipple-pain"
   ]
 }
 ---
@@ -50,11 +51,17 @@
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 - [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)
 
-## 安全与来源
+## 常见问题：吃奶多、妈妈疼，先解决什么
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+每次哺乳疼痛、乳头破损或出血应尽早请专业人员观察含乳和姿势，不把疼痛看成必须忍受的阶段。[nhs-nipple-pain]
 
-- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）
-- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）
-- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）
+本库建议咨询时同时带上宝宝进食与尿便情况，以及妈妈疼痛发生的时机。这能让支持人员同时处理有效摄入和舒适问题。详见[哺乳困难](topics/breastfeeding-support.md)。有早产背景者另读[矫正年龄](topics/preterm-corrected-age.md)，不直接用实足月龄比较。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19）
+- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19）
+- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19）
+- [NHS：Sore or cracked nipples when breastfeeding](https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/sore-nipples/)（nhs-nipple-pain；2026-10-25）

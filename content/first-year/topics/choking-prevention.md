@@ -15,9 +15,10 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
-    "cdc-choking"
+    "cdc-choking",
+    "nhs-accidents"
   ]
 }
 ---
@@ -48,9 +49,19 @@
 
 这是本项目的应用清单：购买前看食物形态；备餐后检查硬物；上桌前确认座位；进餐时指定看护成人；结束后清理宝宝可能捡到的掉落食物。
 
+## 防噎之外，还要防误吞电池和磁铁
+
+食物风险与异物误吞应分开处理。怀疑吞入纽扣电池或磁铁，即使暂时没有症状，也需要立即急诊评估，不能在家等其排出或自行催吐。[nhs-accidents]
+
+## 备餐场景示例
+
+本库建议每餐上桌前口头确认三件事：“宝宝坐好了没有、这份形态是否适合、这顿由谁全程看护”。忙着接电话、拿快递或照看其他孩子时，先暂停进食并确保有人接手。
+
+想了解家中其他小物件和出行风险，见[居家与出行](home-and-travel-safety.md)。急救操作应通过正规培训掌握，本页预防清单不替代现场急救指导。
+
 ## 来源与适用边界
 
-本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）
-
+- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19）
+- [NHS：What to do if your child has an accident](https://www.nhs.uk/baby/first-aid-and-safety/first-aid/what-to-do-if-your-child-has-an-accident/)（nhs-accidents；2026-10-25）

@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-solids",
     "cdc-hunger",
-    "cdc-m9"
+    "cdc-m9",
+    "nhs-food7-9"
   ]
 }
 ---
@@ -50,11 +51,17 @@
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 - [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)
 
-## 安全与来源
+## 从“尝味道”逐步走向餐食
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+NHS 将七至九个月描述为逐步接近三餐、在能力允许时练习泥状、软颗粒和手指食物的阶段；适应新味道可能需要多次尝试。[nhs-food7-9]
 
-- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）
-- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）
-- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）
+本库建议每次只选择一个可观察的调整，例如把同一食材从细泥换为更稠熟软的形态，而不是同时增加多种陌生食物和难度。若持续进食困难，先评估，不催促赶表。另见[排便与便秘](topics/constipation-and-stools.md)。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19）
+- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19）
+- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19）
+- [NHS：7 to 9 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/7-to-9-months/)（nhs-food7-9；2026-10-25）

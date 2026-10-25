@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m12",
     "cdc-choking",
-    "cdc-food-limits"
+    "cdc-food-limits",
+    "nhs-food10-12"
   ]
 }
 ---
@@ -50,11 +51,17 @@
 - [进食防噎与照护准备](topics/choking-prevention.md)
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 
-## 安全与来源
+## 常见问题：还只能吃很细的泥怎么办
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+NHS 的十至十二个月参考强调逐渐适应更丰富的质地和自主取食，仍要保留奶类。形态应按实际能力调整；反复呛咳或持续无法进阶时应咨询，不用硬块“练嚼”。[nhs-food10-12]
 
-- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）
-- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）
-- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）
+本库建议把当前能处理的食物写成具体形态，方便家人一致操作。见[辅食](topics/solids-and-allergens.md)和[防噎](topics/choking-prevention.md)。已经长牙者，把[成人帮助刷牙](topics/teething-and-teeth.md)加入日常流程。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19）
+- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19）
+- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19）
+- [NHS：10 to 12 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/10-to-12-months/)（nhs-food10-12；2026-10-25）

@@ -13,12 +13,13 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m6",
     "cdc-solids",
     "cdc-meals",
-    "cdc-iron"
+    "cdc-iron",
+    "nhs-food6"
   ]
 }
 ---
@@ -51,12 +52,18 @@ CDC 6 个月节点包括认识熟人、轮流发声、伸手取玩具、俯卧�
 - [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)
 - [进食防噎与照护准备](topics/choking-prevention.md)
 
-## 安全与来源
+## 第一餐怎样落到实际操作
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+NHS 的约六个月建议从少量、每天一次开始，逐步接触不同味道；这不是一开始就吃满三餐的任务。[nhs-food6]
 
-- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）
-- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）
-- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）
-- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）
+本库的执行示例：先选宝宝清醒舒适的时段；确认座位和看护；提供一种合适熟软食物；观察吞咽和饱足信号；餐后记录食材、形态与反应。次数、量和菜单应按宝宝情况调整。继续阅读[喂养](topics/feeding.md)、[过敏观察](topics/solids-and-allergens.md)与[用品清洁](topics/feeding-equipment-hygiene.md)。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19）
+- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19）
+- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19）
+- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19）
+- [NHS：Around 6 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/)（nhs-food6；2026-10-25）

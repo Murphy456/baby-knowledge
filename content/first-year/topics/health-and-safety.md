@@ -14,13 +14,15 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "aap-fever",
     "nhs-crying",
     "nhs-jaundice",
     "nhs-bathing",
-    "cdc-milestones"
+    "cdc-milestones",
+    "nhs-diarrhoea",
+    "nhs-bronchiolitis"
   ]
 }
 ---
@@ -63,13 +65,27 @@
 
 暂不提供退热药剂量、疾病鉴别诊断、疫苗具体时间表、湿疹药物方案和急救操作图。它们需要对应地区的最新指南、年龄体重条件与专业审校；详细缺口在[覆盖清单](../../../docs/coverage.md)中登记。
 
+## 常见症状从这里进入
+
+- [腹泻与呕吐](diarrhoea-and-dehydration.md)：观察进食、尿量和精神变化。
+- [咳嗽与呼吸](cough-and-breathing.md)：重点看呼吸费力与吃奶下降。
+- [吐奶与反流](reflux-and-vomiting.md)：区分日常反流与异常呕吐。
+- [排便与便秘](constipation-and-stools.md)：结合性状、疼痛与整体情况。
+- [皮肤与尿布区](skin-and-diaper-care.md)、[出牙与刷牙](teething-and-teeth.md)。
+- [居家与出行](home-and-travel-safety.md)、[保健与接种](checkups-and-vaccines.md)。
+
+腹泻时一般继续母乳或正常浓度配方奶；呼吸道症状同时伴明显吃奶下降也应关注。具体症状需要整体评估，不能仅靠次数自动分流。[nhs-diarrhoea][nhs-bronchiolitis]
+
+本库就诊描述顺序：宝宝年龄与背景、最担忧表现、什么时候开始、呼吸反应、摄入尿量、已做措施。发现急症信号直接求助，不为了填完记录延误就医。
+
 ## 来源与适用边界
 
-原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [AAP HealthyChildren：Fever: When to Call the Pediatrician](https://www.healthychildren.org/english/health-issues/conditions/fever/pages/when-to-call-the-pediatrician.aspx)（aap-fever；2026-10-19 查阅）
-- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）
-- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）
-- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）
-- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）
-
+- [AAP HealthyChildren：Fever: When to Call the Pediatrician](https://www.healthychildren.org/english/health-issues/conditions/fever/pages/when-to-call-the-pediatrician.aspx)（aap-fever；2026-10-19）
+- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19）
+- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19）
+- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19）
+- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19）
+- [NHS：Diarrhoea and vomiting](https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/)（nhs-diarrhoea；2026-10-25）
+- [Cambridge University Hospitals NHS：Bronchiolitis](https://www.cuh.nhs.uk/patient-information/bronchiolitis/)（nhs-bronchiolitis；2026-10-25）

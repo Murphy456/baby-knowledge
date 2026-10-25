@@ -13,10 +13,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m4",
-    "cdc-solids"
+    "cdc-solids",
+    "nhs-eyes"
   ]
 }
 ---
@@ -49,10 +50,16 @@ CDC 节点包括被抱着时头部较稳定、握住放到手里的玩具、手�
 - [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)
 - [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)
 
-## 安全与来源
+## 观察追视，不能代替眼科检查
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+日常可以看宝宝是否注意人脸和物品；专业检查还包括眼部结构与红光反射等，手机拍照不能替代。持续担忧应咨询，不必等到会说话再处理。[nhs-eyes]
 
-- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）
-- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）
+本库建议将“什么时候注意到、在哪些场景重复出现、是否已有筛查报告”写在一起。详见[听力与视力](topics/hearing-and-vision.md)。在增加抓握玩具前，也读一遍[居家安全](topics/home-and-travel-safety.md)。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19）
+- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19）
+- [NHS：Eye tests for children](https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/)（nhs-eyes；2026-10-25）

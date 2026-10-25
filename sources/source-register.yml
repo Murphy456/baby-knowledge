@@ -33,7 +33,7 @@
       "publisher": "CDC",
       "title": "Breast Milk Storage and Preparation",
       "url": "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
-      "accessed": "2026-10-19",
+      "accessed": "2026-10-25",
       "retrieval_status": "read",
       "region": "US"
     },
@@ -227,7 +227,276 @@
       "accessed": null,
       "used_as_evidence": false,
       "reason": "直接读取失败；搜索返回 robots.txt 限制。未获取正文及完整目录。"
+    },
+    {
+      "id": "nhs-sleep-patterns",
+      "publisher": "NHS",
+      "title": "Helping your baby to sleep",
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-food6",
+      "publisher": "NHS",
+      "title": "Around 6 months",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "search_excerpt"
+    },
+    {
+      "id": "nhs-food7-9",
+      "publisher": "NHS",
+      "title": "7 to 9 months",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/7-to-9-months/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-food10-12",
+      "publisher": "NHS",
+      "title": "10 to 12 months",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/10-to-12-months/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-food12",
+      "publisher": "NHS",
+      "title": "Over 12 months",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/over-12-months/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-allergy",
+      "publisher": "NHS",
+      "title": "Food allergies in babies and young children",
+      "url": "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "cdc-feeding-clean",
+      "publisher": "CDC",
+      "title": "How to Clean, Sanitize, and Store Infant Feeding Items",
+      "url": "https://www.cdc.gov/hygiene/about/clean-sanitize-store-infant-feeding-items.html",
+      "region": "US",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "aap-preterm",
+      "publisher": "AAP HealthyChildren",
+      "title": "Your Preemie's Growth & Developmental Milestones",
+      "url": "https://www.healthychildren.org/english/ages-stages/baby/preemie/pages/preemie-milestones.aspx",
+      "region": "US",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "aap-growth",
+      "publisher": "AAP HealthyChildren",
+      "title": "Understanding Growth Charts: A Parent's Guide to Percentiles & Z-Scores",
+      "url": "https://www.healthychildren.org/english/health-issues/conditions/glands-growth-disorders/pages/growth-charts-by-the-numbers.aspx",
+      "region": "US",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-nappy-rash",
+      "publisher": "NHS",
+      "title": "Nappy rash",
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-reflux",
+      "publisher": "NHS",
+      "title": "Reflux in babies",
+      "url": "https://www.nhs.uk/conditions/reflux-in-babies/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-constipation",
+      "publisher": "NHS",
+      "title": "Constipation and bottle feeding",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-challenges/constipation-and-bottle-feeding/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-eczema",
+      "publisher": "NHS Healthier Together",
+      "title": "Eczema",
+      "url": "https://www.swlondon-healthiertogether.nhs.uk/children-and-young-people/concerned-your-child-is-unwell/eczema",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-teething",
+      "publisher": "NHS",
+      "title": "Baby teething symptoms",
+      "url": "https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-teething-help",
+      "publisher": "NHS",
+      "title": "Tips for helping your teething baby",
+      "url": "https://www.nhs.uk/baby/babys-development/teething/tips-for-helping-your-teething-baby/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-teeth",
+      "publisher": "NHS",
+      "title": "Baby and toddler tooth care",
+      "url": "https://www.nhs.uk/best-start-in-life/how-to-take-care-of-your-baby-or-toddlers-teeth/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-diarrhoea",
+      "publisher": "NHS",
+      "title": "Diarrhoea and vomiting",
+      "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-bronchiolitis",
+      "publisher": "Cambridge University Hospitals NHS",
+      "title": "Bronchiolitis",
+      "url": "https://www.cuh.nhs.uk/patient-information/bronchiolitis/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-home-safety",
+      "publisher": "NHS",
+      "title": "Baby and toddler safety",
+      "url": "https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-accidents",
+      "publisher": "NHS",
+      "title": "What to do if your child has an accident",
+      "url": "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/what-to-do-if-your-child-has-an-accident/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "search_excerpt"
+    },
+    {
+      "id": "nhtsa-seat",
+      "publisher": "NHTSA",
+      "title": "Car Seat & Booster Seat Safety, Ratings, Guidelines",
+      "url": "https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats",
+      "region": "US",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-postnatal-signs",
+      "publisher": "Cambridge University Hospitals NHS",
+      "title": "Postnatal Symptoms: When to get medical help",
+      "url": "https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-postnatal-activity",
+      "publisher": "NHS",
+      "title": "Keeping fit and healthy with a baby",
+      "url": "https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-separation",
+      "publisher": "NHS",
+      "title": "Separation anxiety",
+      "url": "https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-nipple-pain",
+      "publisher": "NHS",
+      "title": "Sore or cracked nipples when breastfeeding",
+      "url": "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/sore-nipples/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-mastitis",
+      "publisher": "NHS",
+      "title": "Mastitis",
+      "url": "https://www.nhs.uk/conditions/mastitis/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "cdc-hearing",
+      "publisher": "CDC",
+      "title": "Screening for Hearing Loss",
+      "url": "https://www.cdc.gov/hearing-loss-children/screening/",
+      "region": "US",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-eyes",
+      "publisher": "NHS",
+      "title": "Eye tests for children",
+      "url": "https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/",
+      "region": "GB",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "ndcpa-program2026",
+      "publisher": "国家疾病预防控制局",
+      "title": "2026年版国家免疫规划儿童免疫程序政策解读",
+      "url": "https://www.ndcpa.gov.cn/jbkzzx/c100013/common/content/content_2073003175839174656.html",
+      "region": "CN",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
+    },
+    {
+      "id": "ndcpa-vaccine-qa2026",
+      "publisher": "国家疾病预防控制局",
+      "title": "2026年版国家免疫规划疫苗儿童免疫程序解读问答",
+      "url": "https://www.ndcpa.gov.cn/jbkzzx/c100013/common/content/content_2073002930292035584.html",
+      "region": "CN",
+      "accessed": "2026-10-25",
+      "retrieval_status": "read"
     }
   ]
 }
-

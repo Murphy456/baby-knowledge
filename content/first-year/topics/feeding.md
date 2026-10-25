@@ -14,7 +14,7 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-hunger",
     "cdc-breastfeeding",
@@ -24,7 +24,11 @@
     "cdc-food-limits",
     "cdc-meals",
     "cdc-iron",
-    "cdc-vitamin-d"
+    "cdc-vitamin-d",
+    "nhs-food6",
+    "nhs-food7-9",
+    "nhs-food10-12",
+    "nhs-food12"
   ]
 }
 ---
@@ -67,17 +71,33 @@ CDC 对纯母乳或混合喂养婴儿提出出生不久开始每日补充 400 IU
 
 如果进食持续困难、体重增长不理想或经常呛咳，应带记录就诊，而不是不断更换奶粉或自行增加补剂。
 
+## 按阶段安排餐食：参考路径而非任务表
+
+| 阶段 | 可参考的学习重点 | 家长可做的安排 |
+|---|---|---|
+| 约六个月开始 | 少量尝试，学习吞咽与不同味道 | 选一天中方便的时段，从每天一次少量尝试起步 |
+| 七至九个月 | 食物组更丰富，质地随能力进步 | 逐渐接近三餐；保留奶类 |
+| 十至十二个月 | 更多熟软颗粒、抓食与共餐 | 在安全座位上参与家庭用餐 |
+| 满一岁后 | 家庭餐与生活节奏衔接 | 三餐并按需要安排适宜加餐 |
+
+这是对 NHS 分阶段资料的综合阅读路径，不是对所有宝宝的硬性餐数或进食量要求。[nhs-food6][nhs-food7-9][nhs-food10-12][nhs-food12]
+
+本库菜单示例仅说明组合方法：在已经接受的食材中选主食、含铁蛋白来源和蔬菜，按能力处理软硬；若其中某项尚未引入或有疑似反应，先单独评估，不为凑齐组合冒险。反复进食困难、呛咳或增长疑虑见[生长曲线](growth-charts.md)并寻求帮助。
+
 ## 来源与适用边界
 
-本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）
-- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）
-- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19 查阅）
-- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）
-- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）
-- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）
-- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）
-- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）
-- [CDC：Vitamin D](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html)（cdc-vitamin-d；2026-10-19 查阅）
-
+- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19）
+- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19）
+- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19）
+- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19）
+- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19）
+- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19）
+- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19）
+- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19）
+- [CDC：Vitamin D](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html)（cdc-vitamin-d；2026-10-19）
+- [NHS：Around 6 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/)（nhs-food6；2026-10-25）
+- [NHS：7 to 9 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/7-to-9-months/)（nhs-food7-9；2026-10-25）
+- [NHS：10 to 12 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/10-to-12-months/)（nhs-food10-12；2026-10-25）
+- [NHS：Over 12 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/over-12-months/)（nhs-food12；2026-10-25）

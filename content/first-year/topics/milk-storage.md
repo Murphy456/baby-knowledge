@@ -1,7 +1,7 @@
 ---
 {
   "id": "milk-storage",
-  "title": "挤出母乳的解冻与使用",
+  "title": "挤出母乳：储存、解冻与使用",
   "language": "zh-CN",
   "age_months": [
     0,
@@ -15,14 +15,14 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-milk-storage"
   ]
 }
 ---
 
-# 挤出母乳的解冻与使用
+# 挤出母乳：储存、解冻与使用
 
 ## 先辨认状态
 
@@ -43,11 +43,27 @@
 
 容器上写明宝宝身份及时间，避免与其他孩子的奶混淆。一次分装不必追求大容量，可按实际一餐需要分装，减少反复温热和浪费。
 
-本条目聚焦解冻后使用；不把保温杯、冰袋失效或室温明显偏高的情形直接视为合格冷藏。需要查询新鲜母乳的完整温度—时间表时，请打开下方 CDC 原表并按实际储存条件判断。
+储存时间须与温度和奶的实际状态一起判断。保温杯、失效冰袋或温度不明的环境不能直接当作合格冷藏。
+
+## 新鲜母乳的温度与时限
+
+以下是 CDC 家庭储存参考，不能用于早产儿住院或其他特别医嘱情形：
+
+| 状态与环境 | 参考时限 |
+|---|---|
+| 新鲜挤出，室温不高于 25°C | 最长 4 小时 |
+| 新鲜挤出，冰箱约 4°C | 最长 4 天 |
+| 冷冻，约 −18°C 或更低 | 6 个月内用最好，最长可至 12 个月 |
+| 冰箱里完全解冻后 | 24 小时内使用，不重新冷冻 |
+| 已温热或恢复室温 | 2 小时内使用 |
+| 宝宝喝剩 | 喂完后 2 小时内用完，否则丢弃 |
+
+不同条件不能相加来延长总时间；温度不明、冰袋失效或明显高于规定条件时，不套用理想时限。[cdc-milk-storage]
+
+本库建议标记挤出时间、是否曾冷冻、完全解冻时间和开始使用状态；先用较早储存的奶。用品处理另见[清洁与收纳](feeding-equipment-hygiene.md)。
 
 ## 来源与适用边界
 
-本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [CDC：Breast Milk Storage and Preparation](https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html)（cdc-milk-storage；2026-10-19 查阅）
-
+- [CDC：Breast Milk Storage and Preparation](https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html)（cdc-milk-storage；2026-10-25）

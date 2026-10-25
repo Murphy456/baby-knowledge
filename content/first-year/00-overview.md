@@ -1,8 +1,21 @@
-# 第一年的阅读入口
+# 第一年的知识阅读入口
 
-本库目前是面向未来中文婴儿养育百科的**正文初稿库**，不是已完成医学审核的公开百科。已覆盖新生儿至一岁月龄页和 11 个专题；这些正文来自可访问的 CDC、AAP、NHS 资料与原创照护组织建议。
+面向 0–12 个月及一岁衔接阶段，共 13 篇月龄页、26 篇专题。按眼前问题进入文章，需要追溯时查看文末来源。所有页面当前为待专业审校的中文知识初稿。
 
-What to Expect First Year 的页面未能成功读取，因此**尚未完成该站全量目录盘点与逐篇整理**。不能把当前内容标为该站抓取成果，也不能声称覆盖其全部模块。见[获取记录](../../sources/what-to-expect.md)。
+## 常用入口
+
+| 需要解决的问题 | 阅读文章 |
+|---|---|
+| 新生儿回家怎样安排 | [新生儿](01-month-0-newborn.md)、[新生儿照护](topics/newborn-care.md) |
+| 奶与辅食怎样过渡 | [喂养](topics/feeding.md)、[辅食与过敏](topics/solids-and-allergens.md) |
+| 冲奶、存奶、洗用品 | [配方奶](topics/formula-safety.md)、[母乳](topics/milk-storage.md)、[用品卫生](topics/feeding-equipment-hygiene.md) |
+| 睡眠和安抚 | [睡眠](topics/sleep.md)、[哭闹](topics/crying-and-soothing.md) |
+| 生长、发育与感官检查 | [生长曲线](topics/growth-charts.md)、[发育](topics/development.md)、[视听](topics/hearing-and-vision.md)、[矫正年龄](topics/preterm-corrected-age.md) |
+| 常见健康问题 | [健康安全总览](topics/health-and-safety.md) |
+| 皮肤与口腔 | [皮肤护理](topics/skin-and-diaper-care.md)、[出牙刷牙](topics/teething-and-teeth.md) |
+| 家中与汽车出行 | [居家与出行](topics/home-and-travel-safety.md) |
+| 妈妈与共同照护 | [产后分工](topics/postpartum-parenting.md)、[身体恢复](topics/postpartum-recovery.md)、[哺乳困难](topics/breastfeeding-support.md)、[换人照护](topics/separation-and-care-transitions.md) |
+| 中国大陆接种政策 | [保健与接种](topics/checkups-and-vaccines.md) |
 
 ## 按月龄阅读
 
@@ -20,28 +33,12 @@ What to Expect First Year 的页面未能成功读取，因此**尚未完成该�
 - [11 个月：准备一岁衔接，不抢进度](12-month-11.md)
 - [12 个月：从婴儿期走向幼儿期](13-month-12.md)
 
-## 按问题阅读
+## 所有文章与来源
 
-- [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
-- [配方奶冲调、存放与瓶喂安全](topics/formula-safety.md)
-- [挤出母乳的解冻与使用](topics/milk-storage.md)
-- [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)
-- [进食防噎与照护准备](topics/choking-prevention.md)
-- [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)
-- [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)
-- [新生儿日常照护与黄疸观察](topics/newborn-care.md)
-- [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)
-- [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)
-- [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)
+- [完整文章索引](../../docs/article-index.md)
+- [资料来源登记](../../sources/source-register.yml)
+- [覆盖范围与剩余缺口](../../docs/coverage.md)
 
-## 先处理安全，再安排日常
+月龄中的 2、4、6、9、12 个月引用 CDC 观察节点，其余页面是衔接照护建议。不要把一次未观察到的行为自动判成诊断，有持续担忧请咨询专业人员。呼吸明显困难、发绀或反应异常时直接求助，不继续等待百科查询结果。
 
-出现呼吸明显困难、发绀、没有反应等情况应寻求当地急救，具体入口见[健康与安全](topics/health-and-safety.md)。百科用于学习、观察和沟通，不能延误就诊。
-
-## 阅读约定
-
-- 2、4、6、9、12 个月引用 CDC 观察节点，其余月份是照护衔接安排。
-- 正文方括号中的标识对应本页文末来源和全库来源登记。
-- “本项目建议”的流程或表格属于编辑设计，不冒称官方标准。
-- 疫苗程序、药物剂量、急救步骤与具体疾病诊疗尚未纳入可发布正文。
-
+本库使用多来源原创整理；What to Expect 获取限制的记录单独保存在[来源说明](../../sources/what-to-expect.md)，不将现有索引冒充该站完整文章目录。

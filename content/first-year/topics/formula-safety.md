@@ -15,10 +15,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-formula",
-    "cdc-bottle"
+    "cdc-bottle",
+    "cdc-feeding-clean"
   ]
 }
 ---
@@ -57,10 +58,20 @@
 
 建议记录：产品名称、量取比例、冲调时间、开始喂奶时间、是否已入口和剩余量。这是本项目设计的交接方法，不是原机构的标准表单。
 
+## 冲奶前后怎样把清洁流程接上
+
+量好水粉之外，还要确认奶瓶各部件已清洁并干燥。奶瓶每次用后拆洗，不在只简单冲过的旧瓶里续加新奶。按产品允许的方式清洗和消毒，充分风干后再收纳。[cdc-feeding-clean]
+
+详见[喂养用品清洁](feeding-equipment-hygiene.md)。本库建议在操作台上区分“已用、正在晾干、可用”三处，减少交接错误。
+
+## 问答：安全时限为何要记两个时间
+
+“冲好时间”和“开始喂时间”不是同一回事；按本页前面的配方奶专用表采用先到达的限制。母乳有另一套条件，不能把[母乳保存](milk-storage.md)表中的喝剩时限直接套给配方奶。
+
 ## 来源与适用边界
 
-本文为原创中文整理，不是 What to Expect 原文译本。主要参考美英健康教育资料，疫苗程序、就医路径和营养补充方案需结合所在地及个体情况。尚未经儿科专业人员审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19 查阅）
-- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）
-
+- [CDC：Infant Formula Preparation and Storage](https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html)（cdc-formula；2026-10-19）
+- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19）
+- [CDC：How to Clean, Sanitize, and Store Infant Feeding Items](https://www.cdc.gov/hygiene/about/clean-sanitize-store-infant-feeding-items.html)（cdc-feeding-clean；2026-10-25）

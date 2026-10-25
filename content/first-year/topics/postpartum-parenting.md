@@ -15,10 +15,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "nhs-mental",
-    "nhs-crying"
+    "nhs-crying",
+    "nhs-postnatal-signs",
+    "nhs-postnatal-activity"
   ]
 }
 ---
@@ -53,10 +55,19 @@
 
 先统一奶的保存、睡眠环境、过敏信息和紧急联系方法，再逐步交接日常节奏。不把“谁更熟练”作为评价亲子关系的依据。涉及产后疼痛、伤口、出血或药物的问题应按产科团队计划就诊；本条目不提供产后疾病诊疗方案。
 
+## 身体恢复也应纳入照护分工
+
+产后突发大量出血、胸痛或呼吸困难等需要紧急评估；严重头痛、发热腹痛或小腿红肿等及时联系医疗人员，不能为了照顾宝宝持续硬撑。[nhs-postnatal-signs]
+
+活动从个体可耐受的轻柔安排开始，高冲击运动前先获得产后评估；剖宫产或并发症按专门方案。[nhs-postnatal-activity]
+
+本库建议家庭任务表增加两栏：“妈妈复查与休息由谁保障”“需要就医时谁接手宝宝”。详见[产后身体恢复](postpartum-recovery.md)、[哺乳困难](breastfeeding-support.md)和[换人照护](separation-and-care-transitions.md)。
+
 ## 来源与适用边界
 
-原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [NHS：Postnatal depression](https://www.nhs.uk/mental-health/conditions/postnatal-depression/)（nhs-mental；2026-10-19 查阅）
-- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19 查阅）
-
+- [NHS：Postnatal depression](https://www.nhs.uk/mental-health/conditions/postnatal-depression/)（nhs-mental；2026-10-19）
+- [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19）
+- [Cambridge University Hospitals NHS：Postnatal Symptoms: When to get medical help](https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/)（nhs-postnatal-signs；2026-10-25）
+- [NHS：Keeping fit and healthy with a baby](https://www.nhs.uk/baby/support-and-services/keeping-fit-and-healthy-with-a-baby/)（nhs-postnatal-activity；2026-10-25）

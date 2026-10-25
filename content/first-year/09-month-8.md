@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m9",
     "cdc-choking",
-    "cdc-hunger"
+    "cdc-hunger",
+    "nhs-separation"
   ]
 }
 ---
@@ -50,11 +51,17 @@
 - [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)
 - [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)
 
-## 安全与来源
+## 常见问题：换人抱就哭，要强行“练独立”吗
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+约六个月后出现分离焦虑并不少见，可先由熟悉的人短暂接手，逐渐增加时间。强烈或长期影响生活时咨询专业人员。[nhs-separation]
 
-- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）
-- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）
-- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19 查阅）
+本库建议把交接分成“共同照护—短时接手—复盘有效安抚”三个小步骤，具体见[分离与换人照护](topics/separation-and-care-transitions.md)。夜间仍保持安全睡眠环境，不能把白天安慰物直接留在婴儿床里。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19）
+- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19）
+- [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19）
+- [NHS：Separation anxiety](https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/)（nhs-separation；2026-10-25）

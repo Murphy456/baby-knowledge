@@ -15,11 +15,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "nhs-bathing",
     "nhs-jaundice",
-    "cdc-breastfeeding"
+    "cdc-breastfeeding",
+    "cdc-hearing"
   ]
 }
 ---
@@ -48,11 +49,24 @@
 
 建议每次交接只填一行：时间／进食情况／湿尿布变化／肤色或精神变化／下次复诊事项。无需在没有异常时反复拍照和测量。记录帮助沟通，不能替代检查。
 
+## 筛查与出院安排的核对表
+
+本库建议出院后把三类文件放在一起：筛查结果、医疗随访安排、喂养与用药说明。听力初筛未通过需要继续评估；CDC 的美国服务目标是早筛查、早诊断与干预，具体本地路径须向负责机构确认。[cdc-hearing]
+
+| 要核对的问题 | 如何记录 |
+|---|---|
+| 筛查是否已完成 | 写实际结果，不只写“做过” |
+| 是否需要复查 | 记录机构、日期、联系人 |
+| 当前喂养是否有特别安排 | 保留原医嘱并交给接手者 |
+| 哪些变化要立即求助 | 向出院团队确认并标在首页 |
+
+早产或住院背景见[矫正年龄](preterm-corrected-age.md)；哺乳疼痛见[哺乳支持](breastfeeding-support.md)；清洗与消毒见[用品卫生](feeding-equipment-hygiene.md)。
+
 ## 来源与适用边界
 
-原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）
-- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）
-- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）
-
+- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19）
+- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19）
+- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19）
+- [CDC：Screening for Hearing Loss](https://www.cdc.gov/hearing-loss-children/screening/)（cdc-hearing；2026-10-25）

@@ -13,12 +13,13 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m12",
     "cdc-meals",
     "cdc-iron",
-    "cdc-food-limits"
+    "cdc-food-limits",
+    "nhs-food12"
   ]
 }
 ---
@@ -51,12 +52,18 @@ CDC 一岁节点包括挥手告别、用特别称呼叫家长、对“不”有�
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 - [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)
 
-## 安全与来源
+## 满一岁后的餐食怎样衔接
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+NHS 的一岁后参考为三餐，并按需要提供适宜加餐；继续母乳可以与家庭饮食并行。饮食变得更接近家庭餐，也仍需调整份量、形态和调味。[nhs-food12]
 
-- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）
-- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）
-- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19 查阅）
-- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19 查阅）
+本库建议逐步把“共餐、杯饮、成人帮助刷牙和清理”接成生活流程，不要求生日当天突然换掉所有喂养方式。见[喂养](topics/feeding.md)、[刷牙](topics/teething-and-teeth.md)和[生长曲线](topics/growth-charts.md)。特殊营养需求先与医生讨论。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19）
+- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19）
+- [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19）
+- [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19）
+- [NHS：Over 12 months](https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/over-12-months/)（nhs-food12；2026-10-25）

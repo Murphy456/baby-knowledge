@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m2",
     "cdc-bottle",
-    "cdc-milestones"
+    "cdc-milestones",
+    "aap-growth"
   ]
 }
 ---
@@ -50,11 +51,17 @@ CDC 2 个月节点包括看人脸、对成人微笑或说话有回应、发出�
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 - [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)
 
-## 安全与来源
+## 常见问题：体重在较低百分位，要马上加奶吗
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+百分位是参考位置，不是照护成绩。应结合连续趋势、喂养与整体情况解释，不能靠一个数字自行加浓配方奶。[aap-growth]
 
-- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）
-- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）
-- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）
+本库建议把历次保健体重、身长和头围带到同一次咨询，询问下一次复测安排。见[生长曲线](topics/growth-charts.md)。如果有持续听觉或视觉疑虑，也请主动提出，见[视听观察](topics/hearing-and-vision.md)。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19）
+- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19）
+- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19）
+- [AAP HealthyChildren：Understanding Growth Charts: A Parent's Guide to Percentiles & Z-Scores](https://www.healthychildren.org/english/health-issues/conditions/glands-growth-disorders/pages/growth-charts-by-the-numbers.aspx)（aap-growth；2026-10-25）

@@ -14,10 +14,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "aap-sleep",
-    "cdc-m4"
+    "cdc-m4",
+    "nhs-sleep-patterns"
   ]
 }
 ---
@@ -58,10 +59,20 @@ CDC 的 4 个月家长建议包括建立相对稳定的喂养和睡眠习惯。�
 
 安全规则应放在正文开头，在月龄页通过链接复用；不要在每篇文章维护一份略有差别的版本。作息案例必须标注“示例”，并允许家长按实际情况调整。
 
+## 白天与夜晚如何安排
+
+NHS 建议白天保留日常光线和活动，夜间喂养换尿布时减少光线与互动刺激，帮助逐渐熟悉昼夜。不同宝宝睡眠差异很大，不必把某个小时数当成硬指标。[nhs-sleep-patterns]
+
+本库睡前顺序示例：检查是否有进食需求和不适，完成必要清洁，降低刺激，使用熟悉的轻声交流，最后回到安全床面。洗澡不是必须每晚执行的步骤，关键是家庭能持续。
+
+## 问答：夜醒多就应该立刻戒夜奶吗
+
+不能从夜醒次数直接决定。结合月龄、实际摄入、增长和医生安排判断；先记录变化，再调整照护。分离不安可另读[换人照护](separation-and-care-transitions.md)，反流疑虑见[吐奶与反流](reflux-and-vomiting.md)。
+
 ## 来源与适用边界
 
-原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [AAP HealthyChildren：Safe Sleep: 9 Ways to Reduce a Baby's Risk of SIDS & Suffocation](https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Preventing-SIDS.aspx)（aap-sleep；2026-10-19 查阅）
-- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）
-
+- [AAP HealthyChildren：Safe Sleep: 9 Ways to Reduce a Baby's Risk of SIDS & Suffocation](https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/Preventing-SIDS.aspx)（aap-sleep；2026-10-19）
+- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19）
+- [NHS：Helping your baby to sleep](https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/)（nhs-sleep-patterns；2026-10-25）

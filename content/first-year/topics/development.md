@@ -14,14 +14,17 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-milestones",
     "cdc-m2",
     "cdc-m4",
     "cdc-m6",
     "cdc-m9",
-    "cdc-m12"
+    "cdc-m12",
+    "aap-preterm",
+    "cdc-hearing",
+    "nhs-eyes"
   ]
 }
 ---
@@ -56,14 +59,28 @@ CDC 将里程碑用于描述多数孩子在某年龄已具备的能力，其清�
 
 不生成发育排名，不把一次“未观察到”自动判定为异常，也不承诺任何训练能保证提前走路或说话。后续可提供观察记录和就诊问题清单，但不以算法代替评估。
 
+## 发育观察还要考虑哪些背景
+
+早产儿需要考虑矫正年龄，见[实足与矫正年龄](preterm-corrected-age.md)。普通月龄活动不能替代出院团队的个体随访。[aap-preterm]
+
+听觉和视觉可能影响交流与探索，对这些方面有担忧应评估，不用更密集的训练去替代检查。参见[听力与视力](hearing-and-vision.md)。[cdc-hearing][nhs-eyes]
+
+## 把游戏变成可重复的小活动
+
+本库活动设计示例：先选宝宝感兴趣的物品，成人示范一次并等待；宝宝回应后再接下一轮。记录“怎样回应”和“什么时候需要休息”，不统计赢过多少同龄宝宝。若已有能力消失，优先就诊，而非增加练习量。
+
+生长记录另见[生长曲线](growth-charts.md)，它与发育行为是不同观察维度。
+
 ## 来源与适用边界
 
-原创中文整理，非 What to Expect 译本；美英健康教育资料需结合所在地及个体情况，尚未经临床审校。
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
 
-- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）
-- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19 查阅）
-- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）
-- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）
-- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）
-- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19 查阅）
-
+- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19）
+- [CDC：Milestones by 2 Months](https://www.cdc.gov/act-early/milestones/2-months.html)（cdc-m2；2026-10-19）
+- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19）
+- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19）
+- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19）
+- [CDC：Milestones by 12 Months](https://www.cdc.gov/act-early/milestones/1-year.html)（cdc-m12；2026-10-19）
+- [AAP HealthyChildren：Your Preemie's Growth & Developmental Milestones](https://www.healthychildren.org/english/ages-stages/baby/preemie/pages/preemie-milestones.aspx)（aap-preterm；2026-10-25）
+- [CDC：Screening for Hearing Loss](https://www.cdc.gov/hearing-loss-children/screening/)（cdc-hearing；2026-10-25）
+- [NHS：Eye tests for children](https://www.nhs.uk/tests-and-treatments/eye-tests-in-children/)（nhs-eyes；2026-10-25）

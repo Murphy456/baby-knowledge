@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m6",
     "cdc-solids",
-    "cdc-choking"
+    "cdc-choking",
+    "nhs-teething"
   ]
 }
 ---
@@ -50,11 +51,17 @@
 - [进食防噎与照护准备](topics/choking-prevention.md)
 - [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)
 
-## 安全与来源
+## 常见问题：流口水、啃咬是否表示应该吃辅食
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+流口水与啃咬可见于出牙期，但不能替代辅食准备信号。出牙时间差异较大，也不能用“出牙”解释腹泻或持续不适。[nhs-teething]
 
-- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19 查阅）
-- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19 查阅）
-- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19 查阅）
+本库建议先准备食物形态和安全座位，开始后再按实际吞咽能力调整。见[出牙与刷牙](topics/teething-and-teeth.md)及[辅食](topics/solids-and-allergens.md)。有湿疹或食物反应史时把相关情况先告诉专业人员。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 6 Months](https://www.cdc.gov/act-early/milestones/6-months.html)（cdc-m6；2026-10-19）
+- [CDC：When, What, and How to Introduce Solid Foods](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html)（cdc-solids；2026-10-19）
+- [CDC：Choking Hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/)（cdc-choking；2026-10-19）
+- [NHS：Baby teething symptoms](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/)（nhs-teething；2026-10-25）

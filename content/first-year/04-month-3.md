@@ -13,10 +13,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m4",
-    "cdc-bottle"
+    "cdc-bottle",
+    "nhs-sleep-patterns"
   ]
 }
 ---
@@ -49,10 +50,16 @@
 - [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)
 - [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)
 
-## 安全与来源
+## 常见问题：还会夜醒是不是照护出了问题
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+三至六个月有些宝宝会出现较长夜间睡眠，也有宝宝仍需多次醒来，不能单凭是否“睡整觉”评价照护。[nhs-sleep-patterns]
 
-- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19 查阅）
-- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19 查阅）
+本库建议用三天记录找出真实节奏：醒来时表现、是否确有饥饿、安抚后情况以及白天进食。不要为了延长睡眠自行少喂有医学需要的奶。参见[睡眠](topics/sleep.md)。若吃奶后反复呕吐或不适，另查[反流](topics/reflux-and-vomiting.md)。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 4 Months](https://www.cdc.gov/act-early/milestones/4-months.html)（cdc-m4；2026-10-19）
+- [CDC：About Feeding From a Bottle](https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html)（cdc-bottle；2026-10-19）
+- [NHS：Helping your baby to sleep](https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/)（nhs-sleep-patterns；2026-10-25）

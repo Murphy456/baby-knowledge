@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-breastfeeding",
     "nhs-jaundice",
-    "nhs-bathing"
+    "nhs-bathing",
+    "cdc-hearing"
   ]
 }
 ---
@@ -51,11 +52,17 @@
 - [婴儿睡眠：先保证安全，再建立节奏](topics/sleep.md)
 - [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)
 
-## 安全与来源
+## 出院后容易漏掉的两件事
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+**筛查做过了，还需要保存报告吗？** 需要。请保存结果、复查要求和预约日期，而不只记“查过”。听力初筛未通过需要继续诊断流程；不能用宝宝听到声音会惊一下作为复查替代。[cdc-hearing]
 
-- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19 查阅）
-- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19 查阅）
-- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19 查阅）
+本库建议每天交接时先看三项：有效进食、尿布变化、出院安排是否落实。更多方法见[哺乳支持](topics/breastfeeding-support.md)、[听力与视力](topics/hearing-and-vision.md)和[用品清洁](topics/feeding-equipment-hygiene.md)。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19）
+- [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19）
+- [NHS：Washing and bathing your baby](https://www.nhs.uk/baby/caring-for-a-newborn/washing-and-bathing-your-baby/)（nhs-bathing；2026-10-19）
+- [CDC：Screening for Hearing Loss](https://www.cdc.gov/hearing-loss-children/screening/)（cdc-hearing；2026-10-25）

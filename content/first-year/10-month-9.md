@@ -13,11 +13,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-19",
+  "updated": "2026-10-25",
   "source_ids": [
     "cdc-m9",
     "cdc-milestones",
-    "cdc-meals"
+    "cdc-meals",
+    "cdc-hearing"
   ]
 }
 ---
@@ -50,11 +51,17 @@ CDC 提到 AAP 在 9 个月等节点使用标准化工具进行一般发育筛�
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 - [健康与安全：先分清急症、当日咨询和日常记录](topics/health-and-safety.md)
 
-## 安全与来源
+## 对名字没反应，怎么整理线索
 
-急症处理入口：[健康与安全](topics/health-and-safety.md)。本文是原创中文综合整理，尚未经临床审校，不是 What to Expect 译本。过渡月份的活动由项目编辑组织，不代表新增医学里程碑。
+对听觉有担忧，即使出生听力筛查通过也可以申请评估；不要用一次在嘈杂环境中的反应作结论。[cdc-hearing]
 
-- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19 查阅）
-- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19 查阅）
-- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19 查阅）
+本库建议记录清醒时在不同安静场景的表现、是否同时看向人脸或有交流反应，并带上筛查报告。见[视听检查](topics/hearing-and-vision.md)。移动范围扩大后，把[居家安全检查](topics/home-and-travel-safety.md)加入本月交接，防护按实际能力提前安排。
 
+## 来源与适用边界
+
+本文为原创中文综合整理。家庭执行示例用于照护与就诊沟通，不能替代个体评估；地区性政策按来源适用范围理解。尚未经临床专业人员审校。
+
+- [CDC：Milestones by 9 Months](https://www.cdc.gov/act-early/milestones/9-months.html)（cdc-m9；2026-10-19）
+- [CDC：CDC's Developmental Milestones](https://www.cdc.gov/act-early/milestones/index.html)（cdc-milestones；2026-10-19）
+- [CDC：How Much and How Often To Feed](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/how-much-and-how-often-to-feed.html)（cdc-meals；2026-10-19）
+- [CDC：Screening for Hearing Loss](https://www.cdc.gov/hearing-loss-children/screening/)（cdc-hearing；2026-10-25）
