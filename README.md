@@ -34,3 +34,19 @@ python scripts/build_catalog.py
 本次按本库索引使用互联网公开资料整理，不是 What to Expect 全量归档。该站 First Year 目录与正文获取仍有缺口，见[记录](sources/what-to-expect.md)。不批量复制第三方全文或图片，不将未经读取的来源标成正文证据。
 
 中国大陆接种条目记录已核实的 2026 年政策信息；完整个体接种、诊疗和营养方案仍由当地专业人员评估。所有内容是知识初稿，尚未经临床审校，仓库保持私密。
+
+## 网站与协作后台
+
+完整网站源码位于 [website/](website/README.md)，包含月龄与专题浏览、检索、文章阅读，以及多人编辑、审核发布、来源维护、成员权限、修改记录和备份。
+
+```sh
+cd website
+npm ci
+npm test
+npm run typecheck
+npm run build
+```
+
+运行环境为 Cloudflare Workers / D1，登录接入 Sites。当前已构建并发布到 Sites，但线上地址遇到 Cloudflare 访问拦截，尚未验证为可用服务；独立部署需要配置托管环境、持久数据库和正式登录。GitHub Pages 无法运行这套服务端后台。
+
+原始资料仍保留在本仓库原目录。网站的初始导入数据保持未发布、待专业审校；后台维护后的内容存于数据库，GitHub 更新不会覆盖后台修改。

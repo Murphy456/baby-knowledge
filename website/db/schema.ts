@@ -1,0 +1,6 @@
+import {sqliteTable,text,integer,index} from 'drizzle-orm/sqlite-core';
+export const articles=sqliteTable('articles',{id:text('id').primaryKey(),data:text('data').notNull(),version:integer('version').notNull().default(1),published:integer('published').notNull().default(0),reviewStatus:text('review_status').notNull(),archived:integer('archived').notNull().default(0),lastMutation:text('last_mutation').notNull()},t=>[index('public_articles').on(t.published,t.reviewStatus,t.archived)]);
+export const sources=sqliteTable('sources',{id:text('id').primaryKey(),data:text('data').notNull()});
+export const members=sqliteTable('members',{id:text('id').primaryKey(),userId:text('user_id').unique(),email:text('email').notNull().unique(),name:text('name').notNull(),role:text('role').notNull(),active:integer('active').notNull().default(1)});
+export const settings=sqliteTable('settings',{key:text('key').primaryKey(),value:text('value').notNull()});
+export const revisions=sqliteTable('revisions',{id:text('id').primaryKey(),articleId:text('article_id').notNull(),version:integer('version').notNull(),snapshot:text('snapshot').notNull(),actor:text('actor').notNull(),action:text('action').notNull(),createdAt:text('created_at').notNull()},t=>[index('article_history').on(t.articleId,t.version)]);

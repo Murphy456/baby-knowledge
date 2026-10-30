@@ -1,0 +1,12 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {api,change} from '../../lib/client';
+import type {Actor,Member} from '../../lib/types';
+export default function Team({actor}:{actor:Actor}){
+const [members,setMembers]=useState<Member[]>([]),[email,setEmail]=useState(''),[name,setName]=useState(''),[role,setRole]=useState('editor'),[busy,setBusy]=useState(false),[error,setError]=useState(''),[note,setNote]=useState('');
+const load=async()=>setMembers((await api('members')).members);
+useEffect(()=>{load().catch(e=>setError(e.message));},[]);
+async function invite(e:React.FormEvent){e.preventDefault();setBusy(true);setError('');try{await change({action:'invite',email,name,role});setEmail('');setName('');await load();setNote('成员已添加。请分享站点链接，并在站点分享设置中允许对方访问；系统不会发送邀请邮件。');}catch(e){setError((e as Error).message);}finally{setBusy(false);}}
+async function toggle(m:Member){setBusy(true);setError('');try{await change({action:'toggleMember',id:m.id,active:!m.active});await load();}catch(e){setError((e as Error).message);}finally{setBusy(false);}}
+return <section><h1>团队成员</h1><p className="muted">管理员负责审校与发布，编辑负责整理和提交。</p>{error&&<div className="alert error" role="alert">{error}</div>}{note&&<div className="alert success" role="status">{note}</div>}<form className="panel member-form" onSubmit={invite}><fieldset className="form-lock" disabled={busy}><h3>添加协作成员</h3><div className="invite-fields"><label className="field">登录邮箱<input type="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="成员的 ChatGPT 登录邮箱"/></label><label className="field">姓名（选填）<input value={name} onChange={e=>setName(e.target.value)}/></label><label className="field">角色<select value={role} onChange={e=>setRole(e.target.value)}><option value="editor">编辑</option><option value="admin">管理员</option></select></label><button className="button dark" disabled={busy}>添加成员</button></div><p>对方首次登录后，会将此邀请绑定到其账号。</p></fieldset></form><div className="table-scroll"><table className="admin-table"><thead><tr><th>成员</th><th>角色</th><th>状态</th><th>操作</th></tr></thead><tbody>{members.map(m=><tr key={m.id}><td><b>{m.name}</b><small>{m.email}</small></td><td>{m.role==='admin'?'管理员':'编辑'}</td><td><span className="badge">{m.active?(m.user_id?'已加入':'等待首次登录'):'已停用'}</span></td><td>{m.id===actor.memberId?<span className="muted">当前账号</span>:<button className="text-button" disabled={busy} onClick={()=>toggle(m)}>{m.active?'停用':'恢复权限'}</button>}</td></tr>)}</tbody></table></div></section>;
+}
