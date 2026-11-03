@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./*"],
+      "@cms-runtime": ["./standalone/runtime.ts"],
+      "@cms-auth": ["./standalone/runtime.ts"]
+    }
+  }
+}

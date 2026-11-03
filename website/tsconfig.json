@@ -23,6 +23,8 @@
       }
     ],
     "paths": {
+      "@cms-runtime": ["./lib/sites-runtime.ts"],
+      "@cms-auth": ["./lib/sites-auth.ts"],
       "@/*": [
         "./*"
       ]
@@ -45,6 +47,8 @@
     "node_modules",
     "examples",
     "dist",
+    ".next",
+    ".next-node/standalone",
     ".vinext",
     ".wrangler",
     ".sites-runtime",

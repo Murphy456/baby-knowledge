@@ -11,3 +11,5 @@
 @media(max-width:600px){.admin-sidebar nav button{padding:10px 7px;gap:6px}.admin-sidebar nav button span{white-space:nowrap}.admin-sidebar nav button small{margin-left:0}}
 
 .form-lock{margin:0;padding:0;border:0;min-width:0}
+
+.account-card .field{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}.account-card .form-lock{display:flex;flex-direction:column;gap:8px}.account-card h1{font-size:30px}.account-help{font-size:12px;margin:22px 0 0}.invite-result{padding:22px;margin-bottom:24px}.invite-result textarea{width:100%;min-height:80px;overflow-wrap:anywhere}.member-actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}

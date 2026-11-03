@@ -56,3 +56,9 @@ jobs:
         run: npm run typecheck
       - name: Build production website
         run: npm run build
+      - name: Build independent Node website
+        run: npm run build:node
+      - name: Verify production login, roles, and restart persistence
+        run: node standalone/smoke.mjs
+      - name: Build Railway deployment container
+        run: docker build -t baby-knowledge-website:check .

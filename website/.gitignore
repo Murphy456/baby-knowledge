@@ -48,3 +48,6 @@ yarn-error.log*
 /download.cjs
 /curl-download.cjs
 /probe.txt
+
+.standalone/
+.next-node/

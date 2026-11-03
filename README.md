@@ -47,6 +47,6 @@ npm run typecheck
 npm run build
 ```
 
-运行环境为 Cloudflare Workers / D1，登录接入 Sites。当前已构建并发布到 Sites，但线上地址遇到 Cloudflare 访问拦截，尚未验证为可用服务；独立部署需要配置托管环境、持久数据库和正式登录。GitHub Pages 无法运行这套服务端后台。
+网站支持两种运行环境：Sites（Cloudflare Workers / D1 / ChatGPT 登录），以及独立 Node.js 24（Next.js / SQLite 持久卷 / 邮箱密码登录）。独立版已提供 Dockerfile、Railway 配置和自动检查，部署步骤见 [website/README.md](website/README.md)。初版 Sites 地址遇到 Cloudflare 访问拦截；Railway 正式部署仍需完成账户套餐和持久卷配置，尚未确认上线。GitHub Pages 无法运行这套服务端后台。
 
 原始资料仍保留在本仓库原目录。网站的初始导入数据保持未发布、待专业审校；后台维护后的内容存于数据库，GitHub 更新不会覆盖后台修改。

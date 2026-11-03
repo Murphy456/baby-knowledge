@@ -1,0 +1,16 @@
+node_modules
+.git
+.next
+.next-node
+.vinext
+.wrangler
+.sites-runtime
+.standalone
+.superpowers
+dist
+outputs
+work
+.env
+.env.*
+*.log
+*.tsbuildinfo
