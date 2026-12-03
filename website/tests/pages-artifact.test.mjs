@@ -38,3 +38,9 @@ test('all output internal document, asset and anchor links resolve within the pr
   if(url.hash&&target.endsWith('.html')){const body=fs.readFileSync(target,'utf8'),id=decodeURIComponent(url.hash.slice(1));assert.ok(body.includes('id="'+id+'"'),file+': missing anchor '+href);}
  }}
 });
+
+test('stylesheets do not block rendering on external stylesheet imports',()=>{
+ for(const name of fs.readdirSync(path.join(output,'assets')).filter(name=>name.endsWith('.css'))){
+  assert.doesNotMatch(fs.readFileSync(path.join(output,'assets',name),'utf8'),/@import\s*(?:url\(\s*)?["']?(?:https?:)?\/\//i,name);
+ }
+});
