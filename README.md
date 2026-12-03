@@ -27,26 +27,33 @@ Markdown 为主内容，JSON front matter 是有效 YAML。执行：
 python scripts/build_catalog.py
 ```
 
-输出 `data/catalog.json`，包含元数据、正文与检索文本。公开构建应只包含专业审校通过并显式发布的文章，不能用“能导出”代替内容审核。
+输出 `data/catalog.json`，包含元数据、正文与检索文本。公开范围由网站白名单控制；已获所有者批准的待审校资料可带明确状态展示，新增草稿不会自动公开。正式审校发布仍须 reviewed 和 publish=true。
 
 ## 来源与边界
 
 本次按本库索引使用互联网公开资料整理，不是 What to Expect 全量归档。该站 First Year 目录与正文获取仍有缺口，见[记录](sources/what-to-expect.md)。不批量复制第三方全文或图片，不将未经读取的来源标成正文证据。
 
-中国大陆接种条目记录已核实的 2026 年政策信息；完整个体接种、诊疗和营养方案仍由当地专业人员评估。所有内容是知识初稿，尚未经临床审校，仓库保持私密。
+中国大陆接种条目记录已核实的 2026 年政策信息；完整个体接种、诊疗和营养方案仍由当地专业人员评估。现有内容是知识初稿，尚未经临床审校。所有者于 2026-12-03 批准公开原仓库及现有 39 篇待审校资料，网站会明确标注。
 
-## 网站与协作后台
+## GitHub Pages 静态网站
 
-完整网站源码位于 [website/](website/README.md)，包含月龄与专题浏览、检索、文章阅读，以及多人编辑、审核发布、来源维护、成员权限、修改记录和备份。
+[打开养育知间](https://murphy456.github.io/baby-knowledge/) · [协作维护指南](docs/website-maintenance.md) · [网站源码](website/README.md)
+
+保留月龄与专题浏览、正文搜索、独立文章页、目录和来源引用。网站由 GitHub Pages 提供，不需要服务器或数据库。通过文章页的“在 GitHub 编辑本页”提交 Pull Request，检查和审核合并后自动更新。
+
+现有 39 篇以待专业审校状态公开，原始 publish=false 等字段保持不变。新增草稿须在 website/static-site/publication.json 的 collectionIds 中显式加入，才作为待审校资料展示；归档文章排除。
 
 ```sh
+python scripts/build_catalog.py
 cd website
 npm ci
 npm test
 npm run typecheck
-npm run build
+PAGES_CATALOG_PATH=../data/catalog.json npm run build:pages
+npm run test:pages
+npm run preview:pages
 ```
 
-网站支持两种运行环境：Sites（Cloudflare Workers / D1 / ChatGPT 登录），以及独立 Node.js 24（Next.js / SQLite 持久卷 / 邮箱密码登录）。独立版已提供 Dockerfile、Railway 配置和自动检查，部署步骤见 [website/README.md](website/README.md)。初版 Sites 地址遇到 Cloudflare 访问拦截；Railway 正式部署仍需完成账户套餐和持久卷配置，尚未确认上线。GitHub Pages 无法运行这套服务端后台。
+产物为 website/out/。GitHub Actions 的 GitHub Pages 工作流负责构建、校验与发布；Settings → Pages 选择 GitHub Actions。PR 只校验，main 才部署。
 
-原始资料仍保留在本仓库原目录。网站的初始导入数据保持未发布、待专业审校；后台维护后的内容存于数据库，GitHub 更新不会覆盖后台修改。
+此前服务端版本保留用于回溯，本次使用 GitHub 内容协作，不继续配置 Railway、Render、Turso 或网页后台。原始知识和来源文件均保留。

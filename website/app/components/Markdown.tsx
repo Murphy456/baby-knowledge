@@ -1,10 +1,12 @@
+import {useSite} from '../../lib/site-context';
 import {Fragment} from 'react';
 import {safeHref} from '../../lib/policy';
 import type {Source} from '../../lib/types';
 export function headings(body:string){return body.split('\n').filter(l=>/^##\s/.test(l)).map((l,i)=>({id:'section-'+i,title:l.replace(/^##\s+/, '')}));}
 export default function Markdown({body,path='',paths={},sources=[],preview=false}:{body:string;path?:string;paths?:Record<string,string>;sources?:Source[];preview?:boolean}){
+const {href:publicHref}=useSite();
 function inline(text:string){const parts=text.split(/(\[[^\]]+\]\([^)]+\)|\*\*.+?\*\*|\[[a-z][a-z0-9-]+\])/g);return parts.map((part,i)=>{
-const link=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);if(link){const href=safeHref(link[2],path,paths,preview);return href?<a key={i} href={href} target={/^https?:/.test(href)?'_blank':undefined} rel="noreferrer">{link[1]}</a>:<span key={i}>{link[1]}</span>;}
+const link=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);if(link){const safe=safeHref(link[2],path,paths,preview),href=safe?publicHref(safe):null;return href?<a key={i} href={href} target={/^https?:/.test(href)?'_blank':undefined} rel="noreferrer">{link[1]}</a>:<span key={i}>{link[1]}</span>;}
 if(part.startsWith('**')&&part.endsWith('**'))return <strong key={i}>{part.slice(2,-2)}</strong>;
 const id=part.match(/^\[([a-z][a-z0-9-]+)\]$/)?.[1],source=id&&sources.find(s=>s.id===id);if(source)return <a className="citation" key={i} href={safeHref(source.url)||'#'} target="_blank" rel="noreferrer" title={source.title}>{source.publisher}</a>;
 return <Fragment key={i}>{part}</Fragment>;});}

@@ -16,7 +16,10 @@
     "typecheck": "tsc --noEmit",
     "dev:node": "node standalone/run-next.mjs dev --hostname 127.0.0.1",
     "build:node": "node standalone/run-next.mjs build",
-    "start:node": "node standalone/run-next.mjs start --hostname 0.0.0.0"
+    "start:node": "node standalone/run-next.mjs start --hostname 0.0.0.0",
+    "build:pages": "node --experimental-strip-types scripts/build-pages.mjs",
+    "preview:pages": "node scripts/serve-pages.mjs",
+    "test:pages": "node --test tests/pages-artifact.test.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",
