@@ -21,4 +21,4 @@ test('unreviewed publish=true never acquires a completed review claim',()=>{
 });
 
 test('Windows source paths resolve to portable GitHub and Markdown paths',()=>{const a={...article,path:'content\\first-year\\approved.md'};assert.equal(selectPublicCatalog({articles:[a],sources:[source]},['approved']).articles[0].path,'content/first-year/approved.md');});
-test('clinical review status remains independent of collection publication',()=>{assert.equal(hasClinicalReview({...article,publish:false,review_status:'reviewed'}),true);assert.equal(hasClinicalReview(article),false);});
+test('clinical review status remains independent of collection publication',()=>{const reviewed={...article,publish:false,review_status:'reviewed'};assert.equal(hasClinicalReview(reviewed),true);assert.equal(hasClinicalReview(article),false);});
