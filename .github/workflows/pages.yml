@@ -37,6 +37,8 @@ jobs:
         run: npm test
       - name: Check TypeScript
         run: npm run typecheck
+      - name: Verify archive, empty-library and review-state exports
+        run: node --experimental-strip-types scripts/check-pages-scenarios.mjs
       - name: Generate static website
         env:
           PAGES_CATALOG_PATH: ../data/catalog.json
