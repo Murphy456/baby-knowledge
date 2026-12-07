@@ -14,12 +14,15 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "nhs-crying",
     "cdc-hunger",
-    "nhs-separation"
-  ]
+    "nhs-separation",
+    "nhs-urgent-baby"
+  ],
+  "summary": "按异常检查、需求回应和安抚顺序照护宝宝，用一份简短记录帮助咨询，并为照护者撑不住时安排安全替班。",
+  "help_heading": "什么时候不能继续等待"
 }
 ---
 
@@ -41,25 +44,21 @@
 
 ## 什么时候不能继续等待
 
-持续哭闹同时拒食、明显不适需要咨询。呼吸困难、发绀、抽搐或难唤醒应立即寻求急救。反复猛烈喷射性呕吐也不能只当作普通吐奶。[nhs-crying]
+持续哭闹同时拒食、明显不适需要咨询。呼吸困难、嘴唇或舌头发蓝、发灰、抽搐或难唤醒应立即寻求急救。反复猛烈喷射性呕吐也不能只当作普通吐奶。[nhs-crying] [nhs-urgent-baby]
 
 ## 照护者快撑不住时
 
 把宝宝安置在安全婴儿床中，短暂离开让自己冷静，并请可信赖成人接手。绝不摇晃或击打宝宝。求助不是照顾失败。[nhs-crying]
 
-## 用记录找规律
+## 用一份记录帮助咨询
 
-记录“何时开始、持续多久、与进食是否相关、什么措施有效、伴随症状”，比只写“哭了一整天”更便于就诊。可以用一个表格比较几天情况，但不把记录变成责备任何照护者的依据。
+用同一份记录写清起始场景、持续多久、与进食的关系、伴随表现、哪些方式能短暂缓和，以及最近尿量和精神变化。比只写“哭了一整天”更便于咨询；记录用来寻找支持，不用于比较或责备照护者。
 
 ## 随月龄变化理解哭闹
 
 约六个月后，离开熟悉的人时哭或怕生可以是分离焦虑表现；这与新生儿因进食、疲倦等需求哭闹的照护重点不同。[nhs-separation]
 
 本库建议每次先排除异常，再看发生场景：是否刚离开熟悉的人、是否刚开始陌生照护。见[分离与换人照护](separation-and-care-transitions.md)。发热、拒食、呼吸或反应异常仍按健康问题处理，不只归因于情绪。
-
-## 用有效记录帮助咨询
-
-将“哭了三小时”拆成起始场景、是否能短暂缓和、伴随表现与使用的安抚方式。记录用于寻找支持，不是比较照护者谁更能止哭。
 
 ## 来源与适用边界
 
@@ -68,3 +67,4 @@
 - [NHS：Soothing a crying baby](https://www.nhs.uk/baby/caring-for-a-newborn/soothing-a-crying-baby/)（nhs-crying；2026-10-19）
 - [CDC：Signs Your Child Is Hungry or Full](https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html)（cdc-hunger；2026-10-19）
 - [NHS：Separation anxiety](https://www.nhs.uk/baby/babys-development/behaviour/separation-anxiety/)（nhs-separation；2026-10-25）
+- [NHS：When to get urgent medical help for babies and children under 5](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)（nhs-urgent-baby；2026-12-07）

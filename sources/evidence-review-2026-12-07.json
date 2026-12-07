@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "checks": [
+    {
+      "source_id": "cdc-breastfeed-frequency",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "按需求喂养、日内频率与个体差异；本条目前不被文章引用。"
+      ],
+      "locator": "First days; First weeks and months; 6 to 12 months",
+      "region": "US",
+      "notes": "实际读取官方正文；原查阅日期 accessed 保留。"
+    },
+    {
+      "source_id": "cdc-bottle",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "成人抱喂、不支撑奶瓶、允许停顿并尊重饱足信号。"
+      ],
+      "locator": "How to bottle feed; Things to remember",
+      "region": "US",
+      "notes": "实际读取官方正文；原查阅日期 accessed 保留。"
+    },
+    {
+      "source_id": "cdc-milestones",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "发育清单不能替代标准化筛查；技能退步或持续担忧应主动求助。"
+      ],
+      "locator": "Resources; Concerned about your child's development? Act early.",
+      "region": "US",
+      "notes": "实际读取官方正文；原查阅日期 accessed 保留。"
+    },
+    {
+      "source_id": "nhs-food6",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "约六个月开始少量每日一次；按能力处理质地，保留奶类营养；耐受的致敏食物继续纳入日常。英国特定鸡蛋标识不直接套用于中国。"
+      ],
+      "locator": "Weaning your baby; Smooth or lumpy?; Food that can trigger allergic reactions",
+      "region": "GB",
+      "notes": "实际读取官方正文；原查阅日期 accessed 保留。"
+    },
+    {
+      "source_id": "nhs-accidents",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "异常呼吸/反应、疑似吞入纽扣电池或磁铁等需紧急帮助；英国电话号码不照搬。"
+      ],
+      "locator": "If your child has an accident; If a child swallows a button battery or magnet",
+      "region": "GB",
+      "notes": "实际读取官方正文；原查阅日期 accessed 保留。"
+    },
+    {
+      "source_id": "nhs-postnatal-signs",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "严重或持续头痛、小腿红肿疼痛、突发或大量出血等列在紧急处理组；头晕不是大量出血求助的必需条件。"
+      ],
+      "locator": "Immediate action required: Emergency action; Urgent advice: Urgent action",
+      "region": "GB",
+      "notes": "实际读取官方正文；原查阅日期 accessed 保留。"
+    },
+    {
+      "source_id": "cdc-formula",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "小于两个月、早产、免疫功能较弱需额外措施；CDC说明煮沸后约等五分钟、以约70°C水混粉并冷却后喂；常规水质和特殊产品条件分别说明。"
+      ],
+      "locator": "Different recommendations; Extra precautions; Recommendations table",
+      "region": "US",
+      "notes": "实际读取官方正文；原查阅日期 accessed 保留。"
+    },
+    {
+      "source_id": "nhs-urgent-baby",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "低于36°C可能提示严重疾病；同时异常反应、肤色或呼吸时不等待复测而延误紧急帮助。"
+      ],
+      "locator": "Immediate action required; A low temperature",
+      "region": "GB",
+      "notes": "新增低体温依据。"
+    },
+    {
+      "source_id": "nhs-jaundice",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text_attempt",
+      "outcome": "unavailable",
+      "claims": [],
+      "locator": "Existing registered URL",
+      "region": "GB",
+      "notes": "本轮直接读取失败，保留此前 read 与 accessed 历史，不补造最近全文核验日期；新增低体温主张使用另已成功读取的 nhs-urgent-baby。"
+    },
+    {
+      "source_id": "nhs-jaundice",
+      "checked_at": "2026-12-07",
+      "checked_by": "Independent AI evidence reviewer (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "出生24小时内黄疸、黄疸伴难唤醒或不进食需要紧急帮助；不能只靠外观决定治疗。"
+      ],
+      "locator": "Immediate action required; Diagnosing jaundice in babies",
+      "region": "GB",
+      "notes": "独立审阅者本次成功阅读全文；保留此前主执行者读取失败的尝试记录。"
+    },
+    {
+      "source_id": "nhs-food-preparation",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "按形状、硬度与实际发育能力处理食材；成人全程看护，不能认为切小就绝对安全。"
+      ],
+      "locator": "How to serve food safely / Choking prevention",
+      "region": "GB",
+      "notes": "本轮备餐示例的官方依据；未生成现场急救操作图。"
+    },
+    {
+      "source_id": "nhs-gagging-choking",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "干呕与气道堵塞表现不同；不能正常呼吸应立即呼救。"
+      ],
+      "locator": "Is my baby choking or gagging?; Further information",
+      "region": "GB",
+      "notes": "本轮备餐示例的官方依据；未生成现场急救操作图。"
+    },
+    {
+      "source_id": "cdc-choking",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "按形状、硬度与实际发育能力处理食材；成人全程看护，不能认为切小就绝对安全。"
+      ],
+      "locator": "How to serve food safely / Choking prevention",
+      "region": "US",
+      "notes": "本轮备餐示例的官方依据；未生成现场急救操作图。"
+    },
+    {
+      "source_id": "uk-choking-table",
+      "checked_at": "2026-12-07",
+      "checked_by": "AI evidence review and independent reviewer (not clinical approval)",
+      "method": "full_text",
+      "outcome": "supports",
+      "claims": [
+        "小圆果先纵向切分再四分，避免保留圆截面；仍须按能力与看护条件选择。"
+      ],
+      "locator": "Page 1, Small fruits; official one-page table rendered and text checked",
+      "region": "GB",
+      "notes": "补足原 NHS quarters 指引的执行方向；未添加统一尺寸或月龄要求。"
+    }
+  ]
+}

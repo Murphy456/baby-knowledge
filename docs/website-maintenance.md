@@ -17,7 +17,7 @@
 
 普通新草稿保持 publish=false、review_status=needs_clinical_review，不会自动出现在网站。希望将资料作为“待审校整理”公开时，在同一 Pull Request 的 website/static-site/publication.json 的 collectionIds 中明确加入文章 id。这是公开决定，不等于完成临床审校。删除白名单 id 可撤下未正式发布的资料；archived=true 可使文章无论在哪个名单中都不进入静态站。
 
-2026-12-03 已获所有者许可公开的 39 篇初稿已列入白名单。其原始 publish=false 和待审校状态保持不变，首页、卡片和正文显示待审校说明。完成真实专业审校后，记录审校人、日期，并设置 review_status=reviewed 与 publish=true；这些文章也可按正式发布规则进入网站。修改专业结论后应撤销原审校标记重新审核。
+2026-12-03 已获所有者许可公开的 39 篇初稿已列入白名单。其原始 publish=false 和待审校状态保持不变，首页、卡片和正文显示待审校说明。完成真实专业审校后，按下方完整记录流程提交；不能只改状态和日期。修改正文、摘要、月龄、标签、关联文章、求助标题或证据依据后，应先撤销原审校记录，再重新审核。
 
 ## 数据与发布规则
 
@@ -50,3 +50,19 @@ GitHub 仓库 Settings → Pages → Build and deployment 应选择 GitHub Actio
 ## 既有服务端版本
 
 website 中保留此前的服务端源码以供回溯，但 Pages 使用独立静态入口。旧后台的数据不会自动合入 Markdown；如以后需要恢复已有数据库内容，须先从原后台导出并审核，再以 GitHub 修改提交。本次不继续创建 Render、Turso 或 Railway 资源。
+
+## 本轮编辑规范
+
+每篇维护独立 summary，说明适用情境和能完成的事。月龄页先写本月关注与今天一件事，再给主要说明和问答，继续阅读放在正文末尾。制作指令留在维护文档，安全规则和示例在专题中单点维护。related_ids 最多三条，有序且不能自引；help_heading 精确对应唯一 H2，不靠关键词猜急症。
+
+## 真实专业审校记录
+
+1. 编辑改稿时保持 review_status=needs_clinical_review、publish=false，清空旧 reviewer、reviewer_qualification、reviewed_at、review_scope 和 reviewed_content_sha256。AI 的资料比对不算专业临床审校。
+2. 合格审校人审核整篇最终内容及引用的适用地区、版本和边界，保留真实姓名、资格及审核依据。把正文自身的“尚未经专业审校”说明改为与实际审核一致的表述；这一步属于待审核的正文，不得在签署后静默改写。
+3. 在待审状态运行 python scripts/build_catalog.py，从 data/catalog.json 中找到该 id 的 content_sha256。指纹覆盖最终正文、标题、摘要、月龄、标签、求助标题、关联顺序及证据 URL、地区、evidence_version。
+4. 对同一最终版本填写 reviewer、reviewer_qualification、reviewed_at（真实日期，不晚于当前日期）、review_scope=full_article、reviewed_content_sha256（刚生成的指纹），再设置 review_status=reviewed。publish=true 是另一个公开决定；白名单中的审校文章可继续保持 publish=false。
+5. 重新运行全部检查，在同一个 Pull Request 中提交正文、完整记录及生成数据。指纹不一致、未来日期或正文仍自称待审会阻止导出。不要用虚构审核人或测试记录绕过检查。
+
+指纹协议将 CRLF/CR 统一成 LF，正文两端仅裁去 ASCII 空白 U+0009–U+000D、U+0020；保留 BOM、NEL 等其他字符。无序标签和来源 ID 按 Unicode 码点排序，关联文章保留原顺序。Python 与 Node 共用固定样例验证。
+
+来源 retrieval_status 仅允许 read、search_excerpt、blocked、unread、editor_entered。由 search_excerpt 升级为 read 时保留 original_retrieval_status，并补 verified_at 和 verification_method=full_text；首次查阅、最近核验和原文更新日期各自记录，不知道的值留空。

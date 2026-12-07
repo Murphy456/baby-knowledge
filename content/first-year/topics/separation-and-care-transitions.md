@@ -15,10 +15,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "nhs-separation"
-  ]
+  ],
+  "summary": "理解离开熟悉照护者时的不安，用小步练习、熟悉流程和具体交接建立安全感，并留意需要进一步咨询的变化。"
 }
 ---
 

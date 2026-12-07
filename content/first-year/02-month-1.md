@@ -13,17 +13,33 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "cdc-hunger",
     "nhs-crying",
     "cdc-m2",
     "nhs-nipple-pain"
+  ],
+  "summary": "从进食和哭闹场景识别宝宝需求，整理家人能接手的安抚与替班安排，避免只凭哭声判断奶量是否足够。",
+  "related_ids": [
+    "crying-soothing",
+    "breastfeeding-support",
+    "postpartum-parenting"
   ]
 }
 ---
 
 # 1 个月：识别需求，让安抚能够交接
+
+早产或有特殊医疗安排时，请先与随访团队核对本页活动、观察和喂养建议的适用方式；参见[矫正年龄](topics/preterm-corrected-age.md)。
+
+## 本月先关注
+
+先弄清哭闹场景和实际需求，同时让照护者获得替班。
+
+## 今天一件事
+
+把一次哭闹的起始场景、进食或尿布需求、尝试的安抚方式写成简短交接，并约定谁在照护者疲惫时接手。
 
 ## 先看动作信号
 
@@ -41,21 +57,17 @@
 
 本项目建议每天明确一次可执行的交接时段，写清谁负责、何时接手。记录哪种安抚方法有效即可，不把每一次哭闹变成照护能力评分。
 
-## 本月怎么使用这页
+## 常见问题：吃奶多、妈妈疼，先解决什么
 
-先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。
+每次哺乳疼痛、乳头破损或出血应尽早请专业人员观察含乳和姿势，不把疼痛看成必须忍受的阶段。[nhs-nipple-pain]
+
+本库建议咨询时同时带上宝宝进食与尿便情况，以及妈妈疼痛发生的时机。这能让支持人员同时处理有效摄入和舒适问题。详见[哺乳困难](topics/breastfeeding-support.md)。有早产背景者另读[矫正年龄](topics/preterm-corrected-age.md)，不直接用实足月龄比较。
 
 ## 继续阅读
 
 - [哭闹与安抚：检查需要，也照顾照护者](topics/crying-and-soothing.md)
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 - [产后与共同养育：让照护能够持续](topics/postpartum-parenting.md)
-
-## 常见问题：吃奶多、妈妈疼，先解决什么
-
-每次哺乳疼痛、乳头破损或出血应尽早请专业人员观察含乳和姿势，不把疼痛看成必须忍受的阶段。[nhs-nipple-pain]
-
-本库建议咨询时同时带上宝宝进食与尿便情况，以及妈妈疼痛发生的时机。这能让支持人员同时处理有效摄入和舒适问题。详见[哺乳困难](topics/breastfeeding-support.md)。有早产背景者另读[矫正年龄](topics/preterm-corrected-age.md)，不直接用实足月龄比较。
 
 ## 来源与适用边界
 

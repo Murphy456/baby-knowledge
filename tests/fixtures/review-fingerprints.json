@@ -1,0 +1,63 @@
+{
+  "article": {
+    "id": "fixture",
+    "title": "睡眠示例",
+    "summary": "用于照护沟通",
+    "body_markdown": "中文正文\n第二行",
+    "age_months": [
+      0,
+      13
+    ],
+    "tags": [
+      "sleep",
+      "safety"
+    ],
+    "source_ids": [
+      "s1"
+    ],
+    "review_status": "needs_clinical_review",
+    "publish": false,
+    "updated": "2026-12-07",
+    "language": "zh-CN",
+    "content_type": "original_synthesis"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Source",
+      "publisher": "Publisher",
+      "url": "https://example.org/source",
+      "region": "US",
+      "retrieval_status": "read",
+      "accessed": "2026-12-07",
+      "evidence_version": 1
+    }
+  ],
+  "expected_sha256": "d8e7af1452c4c1f00a05cc5df6d8a5d5b1170f886ebbbe765aca108c6af81c8e",
+  "variants": [
+    {
+      "name": "codepoint-order",
+      "patch": {
+        "tags": [
+          "𠀀",
+          "�"
+        ]
+      },
+      "expected_sha256": "f53c6e79da12d62662f50fa54033fd05fa75dd276d4d66d0a927a34b30780a05"
+    },
+    {
+      "name": "trailing-bom",
+      "patch": {
+        "body_markdown": "中文正文\n第二行﻿"
+      },
+      "expected_sha256": "5c42cb38043aac6968864f430ce9d913eb97a1cf3349f3bea1f65396690e1529"
+    },
+    {
+      "name": "leading-nel",
+      "patch": {
+        "body_markdown": "中文正文\n第二行"
+      },
+      "expected_sha256": "edf21edeee466a9af80c143b2700a51f38b4a5e6f8f08bc15a30488e91bf2298"
+    }
+  ]
+}

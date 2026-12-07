@@ -15,10 +15,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "nhs-diarrhoea"
-  ]
+  ],
+  "summary": "腹泻或呕吐时一起看进食、尿量与精神反应，保持正确喂养和清洁交接，了解哪些变化需要及时获得医疗帮助。",
+  "help_heading": "及时求助的情形"
 }
 ---
 

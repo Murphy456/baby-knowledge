@@ -14,10 +14,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "aap-preterm"
-  ]
+  ],
+  "summary": "区分实足年龄与矫正年龄的用途，整理出生、住院和随访资料，在医疗团队指导下使用月龄内容，避免套用统一进度。"
 }
 ---
 

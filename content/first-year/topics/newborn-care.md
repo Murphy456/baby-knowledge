@@ -15,13 +15,16 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "nhs-bathing",
     "nhs-jaundice",
     "cdc-breastfeeding",
-    "cdc-hearing"
-  ]
+    "cdc-hearing",
+    "nhs-urgent-baby"
+  ],
+  "summary": "把出院随访、黄疸、有效进食和尿布变化接起来，保存筛查结果与复诊要求，并识别需要紧急医疗帮助的异常。",
+  "help_heading": "何时立即求助"
 }
 ---
 
@@ -44,6 +47,12 @@
 ## 喂养与排泄连着看
 
 新生儿能否有效吃奶、是否有足够尿便和体重是否恢复，需要一起判断。频繁含乳并不必然代表有足够奶进入。出现持续喂养疼痛、含乳不稳或体重问题，尽早寻求现场支持，见[喂养总览](feeding.md)。[cdc-breastfeeding]
+
+## 何时立即求助
+
+出生 24 小时内出现黄染，或黄疸同时伴拒奶、难以唤醒等情况，应立即寻求紧急医疗帮助，不等待下次复诊。[nhs-jaundice]
+
+体温低于 36°C 本身就可能是严重疾病的信号，应立即寻求紧急医疗帮助或急诊评估，不需要等到同时出现其他症状。注意测量部位、方法和时间；读数可疑但宝宝状态稳定时，按体温计说明快速核对。若已难以唤醒、发软、嘴唇发蓝或灰、呼吸异常或皮肤明显冷湿，直接急救，不因复测或补记录而延误。[nhs-urgent-baby]
 
 ## 家庭观察表
 
@@ -70,3 +79,4 @@
 - [NHS：Jaundice in babies](https://www.nhs.uk/conditions/jaundice-in-babies/)（nhs-jaundice；2026-10-19）
 - [CDC：Newborn Breastfeeding Basics](https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html)（cdc-breastfeeding；2026-10-19）
 - [CDC：Screening for Hearing Loss](https://www.cdc.gov/hearing-loss-children/screening/)（cdc-hearing；2026-10-25）
+- [NHS：When to get urgent medical help for babies and children under 5](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)（nhs-urgent-baby；2026-12-07）

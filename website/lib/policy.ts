@@ -12,7 +12,7 @@ throw new CmsError(403,'你没有执行此操作的权限。');
 }
 export function editArticle<T extends Record<string,any>>(article:T,input:Record<string,any>):T{
 const next={...article};for(const key of ['title','summary','body_markdown','age_months','tags','source_ids'])if(key in input)(next as any)[key]=input[key];
-return {...next,publish:false,review_status:'needs_clinical_review',reviewer:'',reviewed_at:''};
+return {...next,publish:false,review_status:'needs_clinical_review',reviewer:'',reviewed_at:'',reviewer_qualification:'',review_scope:'',reviewed_content_sha256:'',content_sha256:''};
 }
 export function validateArticle(a:any,sources:string[]){
 if(typeof a.title!=='string'||!a.title.trim()||a.title.length>120)throw new CmsError(400,'请填写 1–120 字的标题。');

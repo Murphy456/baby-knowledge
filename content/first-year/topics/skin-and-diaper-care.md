@@ -15,11 +15,13 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "nhs-nappy-rash",
     "nhs-eczema"
-  ]
+  ],
+  "summary": "围绕尿布区清洁、皮肤屏障和湿疹观察做好基础护理，记录反复变化及可能影响因素，了解何时需要医生评估。",
+  "help_heading": "什么时候找医生"
 }
 ---
 
