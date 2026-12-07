@@ -15,12 +15,14 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "nhs-home-safety",
     "nhs-accidents",
     "nhtsa-seat"
-  ]
+  ],
+  "summary": "随翻身、移动和扶站重新检查居家风险，明确电池磁铁误吞的求助安排，并准备出行座椅与照护交接事项。",
+  "help_heading": "疑似误吞电池或磁铁"
 }
 ---
 

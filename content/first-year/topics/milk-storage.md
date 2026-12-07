@@ -15,10 +15,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "cdc-milk-storage"
-  ]
+  ],
+  "summary": "先分清新鲜、冷藏、冷冻和已解冻母乳，再按各自温度与起算时间处理，给接手照护者写清奶的状态和使用顺序。"
 }
 ---
 

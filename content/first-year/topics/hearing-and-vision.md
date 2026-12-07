@@ -15,11 +15,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "cdc-hearing",
     "nhs-eyes"
-  ]
+  ],
+  "summary": "保存筛查报告和复查安排，用自然场景描述对声音、人脸和物体的反应，避免用家庭反应测试替代专业检查。"
 }
 ---
 

@@ -35,3 +35,5 @@ test('reader links reject active URLs and resolve repository-relative articles',
  assert.equal(safeHref('https://www.cdc.gov/'), 'https://www.cdc.gov/');
  assert.equal(safeHref('feeding.md','content/first-year/topics/sleep.md',{'content/first-year/topics/feeding.md':'feeding'}),'/read/feeding');
 });
+
+test('editing clears every approval proof before a legacy admin can republish',()=>{const edited=editArticle({...base,reviewer_qualification:'Fixture',review_scope:'full_article',reviewed_content_sha256:'a'.repeat(64),content_sha256:'a'.repeat(64)},{title:'Edited'});for(const k of ['reviewer_qualification','review_scope','reviewed_content_sha256','content_sha256'])assert.ok(!(edited as Record<string,unknown>)[k],k);});

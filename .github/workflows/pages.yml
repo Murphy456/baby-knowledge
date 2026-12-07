@@ -28,6 +28,9 @@ jobs:
           node-version: '24'
           cache: npm
           cache-dependency-path: website/package-lock.json
+      - name: Check content structure and review integrity
+        working-directory: .
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Validate canonical knowledge files
         working-directory: .
         run: python3 scripts/build_catalog.py

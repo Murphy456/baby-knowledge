@@ -14,11 +14,17 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "aap-sleep",
     "cdc-m4",
     "nhs-sleep-patterns"
+  ],
+  "summary": "先落实安全床面和入睡姿势，再观察夜醒与进食需求，建立家庭能持续的睡前顺序，避免把睡整觉当作统一任务。",
+  "related_ids": [
+    "crying-soothing",
+    "separation-and-care-transitions",
+    "reflux-and-vomiting"
   ]
 }
 ---
@@ -54,10 +60,6 @@ CDC 的 4 个月家长建议包括建立相对稳定的喂养和睡眠习惯。�
 - 能翻身以后继续紧裹：应在开始尝试翻身时停止。
 - 把监测设备当成安全睡眠替代品：本项目不以消费级设备读数作为放宽床面要求的理由。
 - 用“睡眠倒退”解释一切：新出现的呼吸或进食异常需要单独评估。
-
-## 给网站的展示要求
-
-安全规则应放在正文开头，在月龄页通过链接复用；不要在每篇文章维护一份略有差别的版本。作息案例必须标注“示例”，并允许家长按实际情况调整。
 
 ## 白天与夜晚如何安排
 

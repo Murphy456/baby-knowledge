@@ -15,10 +15,13 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
-    "nhs-reflux"
-  ]
+    "nhs-reflux",
+    "nhs-urgent-baby"
+  ],
+  "summary": "把吐奶发生时间、外观和宝宝状态描述清楚，区分日常照护讨论与异常呕吐的求助信号，避免自行增稠或用药。",
+  "help_heading": "这些情况不按普通吐奶等待"
 }
 ---
 
@@ -34,7 +37,7 @@
 
 ## 这些情况不按普通吐奶等待
 
-绿色或带血的呕吐、反复喷射性呕吐、腹部明显肿胀或疼痛、拒食、脱水或体重增长不佳，需要及时医疗评估。伴呼吸异常、发绀或难唤醒时按急症处理。[nhs-reflux]
+绿色或带血的呕吐、反复喷射性呕吐、腹部明显肿胀或疼痛、拒食、脱水或体重增长不佳，需要及时医疗评估。伴呼吸异常、嘴唇或舌头发蓝、发灰或难唤醒时按急症处理。[nhs-reflux] [nhs-urgent-baby]
 
 ## 增稠和用药由谁决定
 
@@ -49,3 +52,4 @@
 本文为原创中文综合整理，涉及美国、英国或中国大陆的服务安排与政策时，以文内地区说明为准。操作示例为编辑设计，尚未经临床专业人员审校。紧急情况联系所在地急救服务。
 
 - [NHS：Reflux in babies](https://www.nhs.uk/conditions/reflux-in-babies/)（nhs-reflux；2026-10-25）
+- [NHS：When to get urgent medical help for babies and children under 5](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)（nhs-urgent-baby；2026-12-07）

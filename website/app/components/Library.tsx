@@ -1,5 +1,5 @@
 'use client';
-import {hasClinicalReview} from '../../lib/static-publication';
+import {hasClinicalReview} from '../../lib/review-policy';
 import {useSite} from '../../lib/site-context';
 import {useEffect,useMemo,useState} from 'react';
 import {Header,Footer,Mark} from './Brand';

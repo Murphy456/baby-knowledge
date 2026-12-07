@@ -15,11 +15,12 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "ndcpa-program2026",
     "ndcpa-vaccine-qa2026"
-  ]
+  ],
+  "summary": "面向中国大陆家庭，区分儿童保健和预防接种记录，核对现行政策来源，并整理让接种门诊判断个体安排所需的信息。"
 }
 ---
 

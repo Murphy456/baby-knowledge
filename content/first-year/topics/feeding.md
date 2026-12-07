@@ -14,7 +14,7 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "cdc-hunger",
     "cdc-breastfeeding",
@@ -29,7 +29,8 @@
     "nhs-food7-9",
     "nhs-food10-12",
     "nhs-food12"
-  ]
+  ],
+  "summary": "按第一年的喂养阶段梳理奶类、辅食与家庭餐衔接，回应饥饿饱足信号，结合专题处理储存、质地和营养问题。"
 }
 ---
 
@@ -83,6 +84,10 @@ CDC 对纯母乳或混合喂养婴儿提出出生不久开始每日补充 400 IU
 这是对 NHS 分阶段资料的综合阅读路径，不是对所有宝宝的硬性餐数或进食量要求。[nhs-food6][nhs-food7-9][nhs-food10-12][nhs-food12]
 
 本库菜单示例仅说明组合方法：在已经接受的食材中选主食、含铁蛋白来源和蔬菜，按能力处理软硬；若其中某项尚未引入或有疑似反应，先单独评估，不为凑齐组合冒险。反复进食困难、呛咳或增长疑虑见[生长曲线](growth-charts.md)并寻求帮助。
+
+
+
+具体处理形态可对照[防噎备餐示例](choking-prevention.md)，再按宝宝实际能力选择，不把月份当作必须进阶的期限。
 
 ## 来源与适用边界
 

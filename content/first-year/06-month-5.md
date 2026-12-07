@@ -13,17 +13,33 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "cdc-m6",
     "cdc-solids",
     "cdc-choking",
     "nhs-teething"
+  ],
+  "summary": "先准备餐椅、食物安全和成人看护，再观察实际进食准备能力；整理过敏相关信息，不以满某个月龄作为唯一依据。",
+  "related_ids": [
+    "solids-allergens",
+    "choking-prevention",
+    "feeding-equipment-hygiene"
   ]
 }
 ---
 
 # 5 个月：准备辅食环境，观察实际能力
+
+早产或有特殊医疗安排时，请先与随访团队核对本页活动、观察和喂养建议的适用方式；参见[矫正年龄](topics/preterm-corrected-age.md)。
+
+## 本月先关注
+
+准备好用餐环境和信息，比提前开吃更有用。
+
+## 今天一件事
+
+先核对餐椅、成人看护和食物处理方式，把实际准备信号与过敏相关疑问记下来；尚未准备好时不只因为满月龄就开始辅食。
 
 ## 准备比抢进度更重要
 
@@ -41,21 +57,17 @@
 
 本页是 4–6 个月间的照护衔接，不规定宝宝本月必须独坐、翻身或开吃辅食。家长可将担忧带到正式评估，不自行给孩子贴标签。
 
-## 本月怎么使用这页
+## 常见问题：流口水、啃咬是否表示应该吃辅食
 
-先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。
+流口水与啃咬可见于出牙期，但不能替代辅食准备信号。出牙时间差异较大，也不能用“出牙”解释腹泻或持续不适。[nhs-teething]
+
+本库建议先准备食物形态和安全座位，开始后再按实际吞咽能力调整。见[出牙与刷牙](topics/teething-and-teeth.md)及[辅食](topics/solids-and-allergens.md)。有湿疹或食物反应史时把相关情况先告诉专业人员。
 
 ## 继续阅读
 
 - [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)
 - [进食防噎与照护准备](topics/choking-prevention.md)
 - [发育观察：用节点帮助沟通，不用排名制造焦虑](topics/development.md)
-
-## 常见问题：流口水、啃咬是否表示应该吃辅食
-
-流口水与啃咬可见于出牙期，但不能替代辅食准备信号。出牙时间差异较大，也不能用“出牙”解释腹泻或持续不适。[nhs-teething]
-
-本库建议先准备食物形态和安全座位，开始后再按实际吞咽能力调整。见[出牙与刷牙](topics/teething-and-teeth.md)及[辅食](topics/solids-and-allergens.md)。有湿疹或食物反应史时把相关情况先告诉专业人员。
 
 ## 来源与适用边界
 

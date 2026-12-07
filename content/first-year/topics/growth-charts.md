@@ -14,10 +14,11 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "aap-growth"
-  ]
+  ],
+  "summary": "把连续生长趋势与单次百分位区分开，整理日期、测量条件和喂养背景，带着具体问题讨论是否需要进一步评估。"
 }
 ---
 

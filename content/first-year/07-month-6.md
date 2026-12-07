@@ -13,18 +13,34 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "cdc-m6",
     "cdc-solids",
     "cdc-meals",
     "cdc-iron",
     "nhs-food6"
+  ],
+  "summary": "把第一餐拆成座位、看护、食物形态和反应记录几个步骤，逐渐引入含铁食物，同时保留奶类营养与饱足回应。",
+  "related_ids": [
+    "feeding",
+    "solids-allergens",
+    "choking-prevention"
   ]
 }
 ---
 
 # 6 个月：开始辅食学习，保留奶类营养
+
+早产或有特殊医疗安排时，请先与随访团队核对本页活动、观察和喂养建议的适用方式；参见[矫正年龄](topics/preterm-corrected-age.md)。
+
+## 本月先关注
+
+把安全第一餐与持续奶类喂养一起安排，不急着追求吃完。
+
+## 今天一件事
+
+选宝宝清醒舒适的时段，坐好并由成人全程看护，少量提供适合的熟软食物，餐后记录食材、形态和反应；闭嘴或转头时暂停。
 
 ## 观察交流与动作
 
@@ -42,21 +58,21 @@ CDC 6 个月节点包括认识熟人、轮流发声、伸手取玩具、俯卧�
 
 纳入适合形态的肉类、强化铁谷物或豆类等，而非长期只提供稀粥和水果。补铁需求尤其涉及早产等情况时，交由医生评估。[cdc-iron]
 
-## 本月怎么使用这页
+## 第一餐怎样落到实际操作
 
-先选一项当前最相关的照护任务，再读下方专题中的具体方法。把观察和疑问带到保健就诊，不用一次完成所有活动。早产或有特殊医疗需要的宝宝，应由医疗团队指导适用方案。
+NHS 的约六个月建议从少量、每天一次开始，逐步接触不同味道；这不是一开始就吃满三餐的任务。[nhs-food6]
+
+本库的执行示例：先选宝宝清醒舒适的时段；确认座位和看护；提供一种合适熟软食物；观察吞咽和饱足信号；餐后记录食材、形态与反应。次数、量和菜单应按宝宝情况调整。继续阅读[喂养](topics/feeding.md)、[过敏观察](topics/solids-and-allergens.md)与[用品清洁](topics/feeding-equipment-hygiene.md)。
+
+
+
+具体处理形态可对照[防噎备餐示例](topics/choking-prevention.md)，再按宝宝实际能力选择，不把月份当作必须进阶的期限。
 
 ## 继续阅读
 
 - [第一年喂养：从吃奶到家庭餐](topics/feeding.md)
 - [辅食开始、质地进阶与过敏观察](topics/solids-and-allergens.md)
 - [进食防噎与照护准备](topics/choking-prevention.md)
-
-## 第一餐怎样落到实际操作
-
-NHS 的约六个月建议从少量、每天一次开始，逐步接触不同味道；这不是一开始就吃满三餐的任务。[nhs-food6]
-
-本库的执行示例：先选宝宝清醒舒适的时段；确认座位和看护；提供一种合适熟软食物；观察吞咽和饱足信号；餐后记录食材、形态与反应。次数、量和菜单应按宝宝情况调整。继续阅读[喂养](topics/feeding.md)、[过敏观察](topics/solids-and-allergens.md)与[用品清洁](topics/feeding-equipment-hygiene.md)。
 
 ## 来源与适用边界
 

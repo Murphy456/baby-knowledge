@@ -16,8 +16,13 @@
       "title": "How Much and How Often to Breastfeed",
       "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
       "accessed": "2026-10-19",
-      "retrieval_status": "search_excerpt",
-      "region": "US"
+      "retrieval_status": "read",
+      "region": "US",
+      "original_retrieval_status": "search_excerpt",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2026-04-16",
+      "evidence_version": 1
     },
     {
       "id": "cdc-formula",
@@ -26,7 +31,12 @@
       "url": "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
       "accessed": "2026-10-19",
       "retrieval_status": "read",
-      "region": "US"
+      "region": "US",
+      "original_retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2026-05-14",
+      "evidence_version": 1
     },
     {
       "id": "cdc-milk-storage",
@@ -43,8 +53,13 @@
       "title": "About Feeding From a Bottle",
       "url": "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
       "accessed": "2026-10-19",
-      "retrieval_status": "search_excerpt",
-      "region": "US"
+      "retrieval_status": "read",
+      "region": "US",
+      "original_retrieval_status": "search_excerpt",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2026-03-11",
+      "evidence_version": 1
     },
     {
       "id": "cdc-hunger",
@@ -89,7 +104,12 @@
       "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html/",
       "accessed": "2026-10-19",
       "retrieval_status": "read",
-      "region": "US"
+      "region": "US",
+      "original_retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2026-03-11",
+      "evidence_version": 1
     },
     {
       "id": "cdc-vitamin-d",
@@ -160,8 +180,13 @@
       "title": "CDC's Developmental Milestones",
       "url": "https://www.cdc.gov/act-early/milestones/index.html",
       "accessed": "2026-10-19",
-      "retrieval_status": "search_excerpt",
-      "region": "US"
+      "retrieval_status": "read",
+      "region": "US",
+      "original_retrieval_status": "search_excerpt",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2026-02-17",
+      "evidence_version": 1
     },
     {
       "id": "aap-sleep",
@@ -206,7 +231,12 @@
       "url": "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "accessed": "2026-10-19",
       "retrieval_status": "read",
-      "region": "GB"
+      "region": "GB",
+      "original_retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2026-03-24",
+      "evidence_version": 1
     },
     {
       "id": "nhs-mental",
@@ -244,7 +274,12 @@
       "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/what-to-feed-your-baby/from-around-6-months/",
       "region": "GB",
       "accessed": "2026-10-25",
-      "retrieval_status": "search_excerpt"
+      "retrieval_status": "read",
+      "original_retrieval_status": "search_excerpt",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": null,
+      "evidence_version": 1
     },
     {
       "id": "nhs-food7-9",
@@ -406,7 +441,12 @@
       "url": "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/what-to-do-if-your-child-has-an-accident/",
       "region": "GB",
       "accessed": "2026-10-25",
-      "retrieval_status": "search_excerpt"
+      "retrieval_status": "read",
+      "original_retrieval_status": "search_excerpt",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2025-12-18",
+      "evidence_version": 1
     },
     {
       "id": "nhtsa-seat",
@@ -424,7 +464,12 @@
       "url": "https://www.cuh.nhs.uk/rosie-hospital/maternity/after-birth/signs-and-symptoms-and-who-to-call/",
       "region": "GB",
       "accessed": "2026-10-25",
-      "retrieval_status": "read"
+      "retrieval_status": "read",
+      "original_retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": null,
+      "evidence_version": 1
     },
     {
       "id": "nhs-postnatal-activity",
@@ -497,6 +542,58 @@
       "region": "CN",
       "accessed": "2026-10-25",
       "retrieval_status": "read"
+    },
+    {
+      "id": "nhs-urgent-baby",
+      "publisher": "NHS",
+      "title": "When to get urgent medical help for babies and children under 5",
+      "url": "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "region": "GB",
+      "accessed": "2026-12-07",
+      "retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": "2026-08-06",
+      "evidence_version": 1
+    },
+    {
+      "id": "nhs-food-preparation",
+      "publisher": "NHS",
+      "title": "Preparing food safely for babies",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/preparing-food-safely/",
+      "region": "GB",
+      "accessed": "2026-12-07",
+      "retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": null,
+      "evidence_version": 1
+    },
+    {
+      "id": "nhs-gagging-choking",
+      "publisher": "NHS",
+      "title": "Choking and gagging on food",
+      "url": "https://www.nhs.uk/best-start-in-life/baby/weaning/safe-weaning/choking-and-gagging-on-food/",
+      "region": "GB",
+      "accessed": "2026-12-07",
+      "retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": null,
+      "evidence_version": 1
+    },
+    {
+      "id": "uk-choking-table",
+      "publisher": "英国政府 GOV.UK",
+      "title": "Early years food choking hazards",
+      "url": "https://assets.publishing.service.gov.uk/media/69c544de23fcbcd838a6f799/Early_Years_Choking_Hazards_Table_English.pdf",
+      "region": "GB",
+      "accessed": "2026-12-07",
+      "retrieval_status": "read",
+      "verified_at": "2026-12-07",
+      "verification_method": "full_text",
+      "source_updated": null,
+      "evidence_version": 1
     }
   ]
 }

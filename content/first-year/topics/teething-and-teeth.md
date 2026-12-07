@@ -14,12 +14,14 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "nhs-teething",
     "nhs-teething-help",
     "nhs-teeth"
-  ]
+  ],
+  "summary": "从第一颗乳牙开始安排成人帮助刷牙，核对牙膏和饮食习惯，区分出牙不适与不能仅用出牙解释的健康变化。",
+  "help_heading": "何时需要专业人员帮助"
 }
 ---
 
@@ -42,6 +44,10 @@ NHS 建议从第一颗牙开始刷，每天两次，包括睡前一次。使用�
 ## 减少饮食带来的牙齿负担
 
 不把果汁或含糖饮料放进奶瓶；从适合阶段练习杯饮。不要让宝宝长时间吮吸辅食袋代替进餐。日常刷牙之外，按当地安排建立牙科检查。[nhs-teeth]
+
+## 何时需要专业人员帮助
+
+不要只用出牙解释发热、精神差或持续腹泻。持续疼痛或可疑牙面变化也应向医疗或牙科人员咨询；先记录表现和起始时间。紧急异常的处理另见[健康与安全](health-and-safety.md)，不为了等牙长出来而推迟求助。[nhs-teething][nhs-teeth]
 
 ## 家庭执行表
 

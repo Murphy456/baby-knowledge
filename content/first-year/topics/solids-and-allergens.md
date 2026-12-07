@@ -15,14 +15,17 @@
   "content_type": "original_synthesis",
   "review_status": "needs_clinical_review",
   "publish": false,
-  "updated": "2026-10-25",
+  "updated": "2026-12-07",
   "source_ids": [
     "cdc-solids",
     "cdc-choking",
     "cdc-food-limits",
     "cdc-iron",
-    "nhs-allergy"
-  ]
+    "nhs-allergy",
+    "nhs-urgent-baby"
+  ],
+  "summary": "结合进食准备能力开始辅食，逐步调整质地并记录新食材反应；分清防噎、过敏咨询与需要立即求助的情况。",
+  "help_heading": "何时立即求助"
 }
 ---
 
@@ -44,7 +47,9 @@
 
 引入鸡蛋、花生制品等时应使用熟透、易吞咽的合适形态，不能用整粒坚果代替。CDC 建议初期逐一尝试单一食材，在新食材之间留出观察时间；严重湿疹或鸡蛋过敏宝宝的花生引入应先获得医生建议。[cdc-solids]
 
-记录出现反应的时间、食物和表现。疑似反应时停止该食物并就医咨询；呼吸异常、发绀或反应显著变差时，按急症处理。不要在家反复“试一口”验证可疑过敏。
+## 何时立即求助
+
+记录食物、出现反应的时间和表现；疑似反应时停止该食物并咨询。若出现呼吸异常、喉舌肿胀、嘴唇或舌头发蓝、发灰或反应显著变差，立即寻求紧急医疗帮助，不在家反复试喂验证。[nhs-allergy][nhs-urgent-baby]
 
 ## 质地安全
 
@@ -56,11 +61,15 @@
 
 ## 过敏观察不止看有没有立刻起疹
 
-部分反应很快出现，也有较晚发生的情形。可能表现为面唇肿胀、皮疹、咳喘、呕吐或湿疹变化；单个症状不等于自行确诊过敏。喉舌肿胀或呼吸困难等应急救。[nhs-allergy]
+部分反应很快出现，也有较晚发生的情形。可能表现为面唇肿胀、皮疹、咳喘、呕吐或湿疹变化；单个症状不等于自行确诊过敏。[nhs-allergy]
 
 能耐受的致敏食物可作为日常饮食一部分；疑似反应后不要在家反复试喂验证。也不要未经评估就排除奶等主要食物，避免营养受到影响。[nhs-allergy]
 
 本库食材日志：日期、食材与配料、加工方式、接触量、反应起止时间、采取的措施。这个表帮助专业人员回顾，不是家庭过敏诊断工具。皮肤症状另见[皮肤护理](skin-and-diaper-care.md)。
+
+
+
+具体处理形态可对照[防噎备餐示例](choking-prevention.md)，再按宝宝实际能力选择，不把月份当作必须进阶的期限。
 
 ## 来源与适用边界
 
@@ -71,3 +80,4 @@
 - [CDC：Foods and Drinks to Avoid or Limit](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html)（cdc-food-limits；2026-10-19）
 - [CDC：Iron](https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/iron.html)（cdc-iron；2026-10-19）
 - [NHS：Food allergies in babies and young children](https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/)（nhs-allergy；2026-10-25）
+- [NHS：When to get urgent medical help for babies and children under 5](https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/)（nhs-urgent-baby；2026-12-07）
